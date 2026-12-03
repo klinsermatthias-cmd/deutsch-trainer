@@ -80,3 +80,8 @@
 
 ## 03.12.2026 – Lernpfad: Pronomen vor Nebensätzen (D-1203-1)
 - d06–d08b (Pronomen, Possessiv, Dativverben, Imperativ, Körper) stehen jetzt vor d03/d03b (als/wenn/wann, bevor/nachdem); d03 aus deren `req` entfernt. vorgriff.mjs: keine Treffer für d03-Stoff, die 12 Hinweise sind Demonstrativa („Ja, das ist meiner“); „wenn“ nur passiv in drei Lesetexten. Prüfvermerke erneuert.
+
+## 03.12.2026 – Lange Lesetexte d01–d02b (D-1203-3, Paket 1/7)
+- Je 2 neue `les`-Texte (155–174 Wörter, 5 mc-Fragen mit `x`) in d01, d01b, d02, d02b; neue Szenen/Namen/Städte, hörtauglich, Stoff nur bis zum Thema.
+- 57 neue `GLOSS_EXTRA`-Einträge (u. a. übersiedeln, Pickerl, Postkasten, Melange mit „Germany: …“).
+- Quellen: Wiktionary (en/de) für Formen, Genus, Plural und Österreich-Wörter; ohne Quelle: Bergrettung (durchsichtiges Kompositum).
