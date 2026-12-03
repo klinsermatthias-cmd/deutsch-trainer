@@ -150,22 +150,22 @@
     "h": "c160a8a857ab"
   },
   "d14": {
-    "d": "2026-10-25",
-    "q": "en/de.wiktionary, duden.de, dwds.de, lingolia, de.wikipedia (Bahnsteig)",
-    "c": "D-1025-9",
-    "h": "06ec5d19d610"
+    "d": "2026-12-03",
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "0c8c6541d614"
   },
   "d15": {
-    "d": "2026-10-25",
-    "q": "en/de.wiktionary, duden.de, dwds.de, lingolia, de.wikipedia (Bahnsteig)",
-    "c": "D-1025-9",
-    "h": "2b8dbe59cf79"
+    "d": "2026-12-03",
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "f6d011eed572"
   },
   "d16": {
-    "d": "2026-10-25",
-    "q": "en/de.wiktionary, duden.de, dwds.de, lingolia, de.wikipedia (Bahnsteig)",
-    "c": "D-1025-9",
-    "h": "f373c3cfcd52"
+    "d": "2026-12-03",
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "542d1f4a72ed"
   },
   "d34": {
     "d": "2026-12-03",
@@ -180,9 +180,9 @@
     "h": "5261c47bcca2"
   },
   "d36": {
-    "d": "2026-10-25",
-    "q": "en/de.wiktionary, duden.de, dwds.de, lingolia, de.wikipedia (Bahnsteig)",
-    "c": "D-1025-9",
-    "h": "6a2610959e6b"
+    "d": "2026-12-03",
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "aeafbc923bda"
   }
 }

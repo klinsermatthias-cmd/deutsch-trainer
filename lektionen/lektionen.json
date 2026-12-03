@@ -43762,6 +43762,132 @@
      "Ein billigeres Handy brauche ich."
     ],
     "de": "I need a cheaper phone."
+   },
+   {
+    "t": "les",
+    "q": "Auf dem Bauernmarkt in Graz (längerer Text)",
+    "txt": [
+     "Jeden Samstag fährt Lena mit dem Rad zum Bauernmarkt in Graz. Heute kommt ihr Kollege Tobias mit. Er wohnt erst seit zwei Monaten in Graz und kennt den Markt noch nicht.",
+     "„Warum kaufst du nicht im Supermarkt ein?“, fragt Tobias. Lena lacht: „Das Gemüse hier ist frischer als im Supermarkt, und oft ist es auch billiger. Außerdem kenne ich die Bauern.“",
+     "Zuerst gehen die beiden zum Stand von Frau Gruber. Ihre Paradeiser sind kleiner als die Paradeiser im Supermarkt, aber sie schmecken viel besser. „Bei Frau Gruber schmecken die Paradeiser am besten“, sagt Lena. „Und die gelben sind am süßesten.“ Ein Kilo kostet hier vier Euro, im Supermarkt nur drei Euro. Aber Lena zahlt gern ein bisschen mehr.",
+     "Dann trinken sie an einem kleinen Stand einen Kaffee. Der Kaffee ist stärker als zu Hause, und die Kipferl sind noch warm. „Hier gefällt es mir“, sagt Tobias. „Bei uns in Kärnten ist der Markt größer, aber hier ist es gemütlicher.“",
+     "Am Ende kaufen sie noch Äpfel, Brot und eine Flasche Kürbiskernöl. Tobias kauft am meisten. Seine Tasche ist am schwersten, aber zum Glück hat sein Rad einen großen Korb. „Nächsten Samstag komme ich wieder mit“, sagt er."
+    ],
+    "qs": [
+     {
+      "q": "Why does Lena like the farmers' market?",
+      "o": [
+       "The vegetables are fresher and often cheaper",
+       "It is closer than the supermarket",
+       "Her colleague works there"
+      ],
+      "a": 0,
+      "x": "„Das Gemüse hier ist frischer als im Supermarkt, und oft ist es auch billiger.“ – frisch → frischer, billig → billiger: comparative + -er; comparison with „als“."
+     },
+     {
+      "q": "How are Frau Gruber's tomatoes different from the supermarket ones?",
+      "o": [
+       "They are smaller, but taste much better",
+       "They are bigger and sweeter",
+       "They are cheaper, but not as fresh"
+      ],
+      "a": 0,
+      "x": "„Ihre Paradeiser sind kleiner als die Paradeiser im Supermarkt, aber sie schmecken viel besser.“ – gut → besser (irregular). Paradeiser (Austria) = Germany: Tomaten."
+     },
+     {
+      "q": "How much does a kilo of tomatoes cost at the market?",
+      "o": [
+       "Four euros – one euro more than in the supermarket",
+       "Three euros – the same as in the supermarket",
+       "Four euros – one euro less than in the supermarket"
+      ],
+      "a": 0,
+      "x": "„Ein Kilo kostet hier vier Euro, im Supermarkt nur drei Euro.“ – Lena pays a little more for better quality."
+     },
+     {
+      "q": "What does Tobias say about the market in Carinthia?",
+      "o": [
+       "It is bigger, but the market in Graz is cosier",
+       "It is smaller and cosier",
+       "It is cheaper and fresher"
+      ],
+      "a": 0,
+      "x": "„Bei uns in Kärnten ist der Markt größer, aber hier ist es gemütlicher.“ – groß → größer (with umlaut), gemütlich → gemütlicher."
+     },
+     {
+      "q": "Whose bag is the heaviest?",
+      "o": [
+       "Tobias's bag",
+       "Lena's bag",
+       "Frau Gruber's bag"
+      ],
+      "a": 0,
+      "x": "„Tobias kauft am meisten. Seine Tasche ist am schwersten“ – viel → am meisten (irregular), schwer → am schwersten: superlative with „am … -sten“."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Mit dem Zug oder mit dem Auto? (längerer Text)",
+    "txt": [
+     "Familie Huber wohnt in Bregenz. Die Tochter Emma studiert seit einem Jahr in Wien. Im Dezember möchten die Eltern sie besuchen. Aber wie fahren sie am besten nach Wien?",
+     "Herr Huber fährt am liebsten mit dem Auto. „Mit dem Auto sind wir freier“, sagt er. Frau Huber nimmt lieber den Zug. „Der Zug ist bequemer. Im Zug kann ich lesen oder schlafen, und im Speisewagen gibt es ein gutes Frühstück.“",
+     "Die beiden vergleichen. Mit dem Auto brauchen sie ungefähr acht Stunden, mit dem Zug nur sieben. Im Winter sind die Straßen oft gefährlicher, und auf der Autobahn gibt es viel Verkehr. Der Zug ist also schneller und sicherer.",
+     "Aber was kostet die Reise? Mit dem Auto kostet sie ungefähr hundertdreißig Euro. Zwei Fahrkarten für den Zug kosten hundertsechzig Euro. Das Auto ist also billiger. Dann findet Frau Huber im Internet ein Sparticket. Mit dem Sparticket kosten beide Fahrkarten zusammen nur achtzig Euro. So ist der Zug am günstigsten.",
+     "Am Abend ruft Emma an. „Mit dem Zug seid ihr weniger müde“, sagt sie. „Und vom Bahnhof ist es nicht weit zu meiner Wohnung.“ Herr Huber lacht: „Gut, diesmal nehmen wir den Zug.“ Also kauft Frau Huber zwei Spartickets."
+    ],
+    "qs": [
+     {
+      "q": "How does Herr Huber like to travel most?",
+      "o": [
+       "By car",
+       "By train",
+       "By plane"
+      ],
+      "a": 0,
+      "x": "„Herr Huber fährt am liebsten mit dem Auto.“ – gern → lieber → am liebsten (irregular)."
+     },
+     {
+      "q": "Why does Frau Huber prefer the train?",
+      "o": [
+       "It is more comfortable: she can read or sleep",
+       "It is cheaper without a special ticket",
+       "Her daughter works for the railway"
+      ],
+      "a": 0,
+      "x": "„Der Zug ist bequemer. Im Zug kann ich lesen oder schlafen …“ – bequem → bequemer."
+     },
+     {
+      "q": "How long does the journey take?",
+      "o": [
+       "About eight hours by car, seven by train",
+       "About seven hours by car, eight by train",
+       "About eight hours by car or by train"
+      ],
+      "a": 0,
+      "x": "„Mit dem Auto brauchen sie ungefähr acht Stunden, mit dem Zug nur sieben.“ – so the train is „schneller“."
+     },
+     {
+      "q": "Why is the train the cheapest option in the end?",
+      "o": [
+       "With a saver ticket, both tickets cost only 80 euros",
+       "Children travel for free",
+       "Petrol is very expensive in winter"
+      ],
+      "a": 0,
+      "x": "„Mit dem Sparticket kosten beide Fahrkarten zusammen nur achtzig Euro. So ist der Zug am günstigsten.“ – günstig → am günstigsten."
+     },
+     {
+      "q": "What does Emma say on the phone?",
+      "o": [
+       "They will be less tired after the train",
+       "They should come by car",
+       "Her flat is far from the station"
+      ],
+      "a": 0,
+      "x": "„Mit dem Zug seid ihr weniger müde.“ – weniger + adjective = less …"
+     }
+    ]
    }
   ],
   "steps": [
@@ -43849,7 +43975,9 @@
      57,
      62,
      63,
-     64
+     64,
+     65,
+     66
     ]
    }
   ]
@@ -45289,6 +45417,132 @@
     "a": [
      "Der neue Film im kleinen Kino ist sehr gut."
     ]
+   },
+   {
+    "t": "les",
+    "q": "Der erste Arbeitstag in Wiener Neustadt (längerer Text)",
+    "txt": [
+     "Am ersten Oktober beginnt Sara in der kleinen Buchhandlung am Hauptplatz in Wiener Neustadt. Sie ist ein bisschen nervös. Die Chefin, Frau Novak, wartet schon an der Tür.",
+     "Frau Novak zeigt ihr das ganze Geschäft. „Im ersten Raum stehen die neuen Romane, im zweiten Raum die Kinderbücher. Die alten Kochbücher sind im dritten Raum, ganz hinten.“ Die Kasse steht neben der großen Tür.",
+     "Um neun Uhr kommt der erste Kunde. Der alte Mann sucht ein Buch über die Geschichte von Wiener Neustadt. Sara sucht zuerst im falschen Regal. Dann findet sie das richtige Buch im zweiten Regal. Der alte Herr ist sehr zufrieden und kauft auch noch die neue Zeitung.",
+     "Zu Mittag isst Sara mit ihrer Kollegin Marie in der kleinen Küche. Die beiden reden viel. Sie haben dieselbe Lieblingsfarbe und dasselbe Handy. Und sie haben sogar am selben Tag Geburtstag, am zwölften Mai!",
+     "Am Nachmittag stellt Sara die neuen Bücher ins Regal. Um sechs Uhr ist der erste Arbeitstag vorbei. Sara ist müde, aber glücklich. „Bis morgen!“, sagt Frau Novak. „Bis morgen!“, sagt Sara und lacht."
+    ],
+    "qs": [
+     {
+      "q": "When does Sara start her new job?",
+      "o": [
+       "On the first of October",
+       "On the twelfth of May",
+       "On the third of October"
+      ],
+      "a": 0,
+      "x": "„Am ersten Oktober beginnt Sara …“ – dates: am + ordinal number + -en (am ersten, am zwölften)."
+     },
+     {
+      "q": "Where are the old cookbooks?",
+      "o": [
+       "In the third room, right at the back",
+       "In the first room",
+       "Next to the till"
+      ],
+      "a": 0,
+      "x": "„Die alten Kochbücher sind im dritten Raum, ganz hinten.“ – die alten (plural after die): -en; im dritten (dative): -en."
+     },
+     {
+      "q": "What is the first customer looking for?",
+      "o": [
+       "A book about the history of Wiener Neustadt",
+       "A children's book for his grandson",
+       "A cookbook"
+      ],
+      "a": 0,
+      "x": "„Der alte Mann sucht ein Buch über die Geschichte von Wiener Neustadt.“ – der alte (nominative, masculine): -e."
+     },
+     {
+      "q": "Where does Sara find the right book?",
+      "o": [
+       "On the second shelf",
+       "On the wrong shelf",
+       "At the till"
+      ],
+      "a": 0,
+      "x": "„Dann findet sie das richtige Buch im zweiten Regal.“ – das richtige (accusative, neuter): -e; im zweiten (dative): -en."
+     },
+     {
+      "q": "What do Sara and Marie have in common?",
+      "o": [
+       "The same favourite colour, the same phone and the same birthday",
+       "The same flat and the same car",
+       "The same boss in another shop"
+      ],
+      "a": 0,
+      "x": "„Sie haben dieselbe Lieblingsfarbe und dasselbe Handy … am selben Tag Geburtstag“ – derselbe / dieselbe / dasselbe = the same; am selben Tag = on the same day."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Der Flohmarkt in Leibnitz (längerer Text)",
+    "txt": [
+     "Am dritten Sonntag im Mai gibt es in Leibnitz einen großen Flohmarkt. Jakob ist gerade in eine neue Wohnung gezogen und braucht noch viele Dinge. Seine Schwester Hanna kommt mit.",
+     "Zuerst sehen sie die blauen Teller. „Die blauen Teller sind schön“, sagt Hanna. Der Verkäufer sagt: „Alle sechs Teller zusammen kosten zehn Euro.“ Jakob nimmt sie.",
+     "Dann sieht Jakob einen großen Tisch aus Holz. Aber der große Tisch ist zu schwer für das kleine Auto. Hanna zeigt auf den kleinen Tisch daneben: „Der kleine Tisch passt in die enge Küche.“ Er kostet nur fünfzehn Euro. Jakob kauft den kleinen Tisch und für zehn Euro zwei alte Sessel.",
+     "Am Ende findet Jakob noch die alte Lampe mit dem grünen Lampenschirm. Die Lampe ist perfekt für sein Wohnzimmer. Die Verkäuferin möchte zwanzig Euro, aber Jakob zahlt nur fünfzehn.",
+     "Mit den vollen Taschen gehen die beiden zum Auto. Der kleine Tisch passt gerade noch in den Kofferraum. „Das war ein guter Tag“, sagt Hanna. Jakob ist zufrieden: Für fünfzig Euro hat er fast alles für die neue Wohnung."
+    ],
+    "qs": [
+     {
+      "q": "When is the flea market in Leibnitz?",
+      "o": [
+       "On the third Sunday in May",
+       "On the first Sunday in May",
+       "On the third Saturday in March"
+      ],
+      "a": 0,
+      "x": "„Am dritten Sonntag im Mai …“ – am + ordinal number + -en: am dritten."
+     },
+     {
+      "q": "How much do the blue plates cost?",
+      "o": [
+       "Ten euros for all six",
+       "Ten euros each",
+       "Six euros for all ten"
+      ],
+      "a": 0,
+      "x": "„Alle sechs Teller zusammen kosten zehn Euro.“ – die blauen Teller (plural after die): -en."
+     },
+     {
+      "q": "Why does Jakob not buy the big table?",
+      "o": [
+       "It is too heavy for the small car",
+       "It is too expensive",
+       "Hanna does not like it"
+      ],
+      "a": 0,
+      "x": "„Aber der große Tisch ist zu schwer für das kleine Auto.“ – der große (nominative, masculine), das kleine (accusative, neuter): -e after der/das."
+     },
+     {
+      "q": "What does Hanna say about the small table?",
+      "o": [
+       "It fits into the narrow kitchen",
+       "It is too small for the living room",
+       "It is the most beautiful table"
+      ],
+      "a": 0,
+      "x": "„Der kleine Tisch passt in die enge Küche.“ – in die enge (accusative, feminine): -e."
+     },
+     {
+      "q": "What does Jakob buy for his living room?",
+      "o": [
+       "The old lamp with the green lampshade",
+       "Two old chairs",
+       "The blue plates"
+      ],
+      "a": 0,
+      "x": "„… die alte Lampe mit dem grünen Lampenschirm“ – mit dem grünen (dative): -en. Sessel (Austria) = chair; Germany: Stuhl."
+     }
+    ]
    }
   ],
   "steps": [
@@ -45376,7 +45630,9 @@
      81,
      82,
      83,
-     84
+     84,
+     85,
+     86
     ]
    }
   ]
@@ -46956,6 +47212,132 @@
      "Ich habe letzte Woche eine neue Kaffeemaschine gekauft. Leider funktioniert sie nicht. Ich möchte eine andere Maschine oder mein Geld zurück."
     ],
     "h": "3 Sätze"
+   },
+   {
+    "t": "les",
+    "q": "Ein Wochenende in Neusiedl am See (längerer Text)",
+    "txt": [
+     "Petra und ihr Mann Stefan verbringen ein langes Wochenende in Neusiedl am See. Sie wohnen in einer kleinen Pension mit einem großen Garten. Ihr Zimmer hat einen schönen Balkon mit Blick auf den See.",
+     "Am Morgen gibt es ein gutes Frühstück: frisches Brot, weiche Eier, selbst gemachte Marmelade und heißen Kaffee. „Die Marmelade ist aus unseren eigenen Marillen“, sagt die Wirtin stolz. Stefan isst drei Semmeln.",
+     "Danach fahren die beiden mit geliehenen Fahrrädern durch die Weingärten. Es ist ein heißer Tag, aber am See weht ein kühler Wind. In einem kleinen Dorf trinken sie kalten Apfelsaft. Stefan sagt: „Ich brauche ein größeres Fahrrad. Mein Fahrrad ist zu klein.“",
+     "Am Abend essen sie in einem gemütlichen Gasthaus am Hafen. Petra bestellt gebackenen Fisch mit grünem Salat. Dort treffen sie einen alten Freund aus Wien. Zu dritt trinken sie ein Glas Wein aus der Gegend.",
+     "Am Sonntag fahren Petra und Stefan mit dem Zug zurück nach Wien. Sie sind müde, aber glücklich. „Das war ein perfektes Wochenende“, sagt Petra. „Nächstes Jahr kommen wir wieder.“"
+    ],
+    "qs": [
+     {
+      "q": "Where do Petra and Stefan stay?",
+      "o": [
+       "In a small guesthouse with a big garden",
+       "In a big hotel by the lake",
+       "With friends in Vienna"
+      ],
+      "a": 0,
+      "x": "„Sie wohnen in einer kleinen Pension mit einem großen Garten.“ – in einer kleinen, mit einem großen (dative): -en after ein-words in the dative."
+     },
+     {
+      "q": "What is the jam made from?",
+      "o": [
+       "From the landlady's own apricots",
+       "From strawberries from the market",
+       "From apples"
+      ],
+      "a": 0,
+      "x": "„Die Marmelade ist aus unseren eigenen Marillen.“ – Marillen (Austria) = Germany: Aprikosen; unseren eigenen (dative plural): -en."
+     },
+     {
+      "q": "What is the weather like?",
+      "o": [
+       "Hot, but with a cool wind by the lake",
+       "Cold and rainy",
+       "Warm and without any wind"
+      ],
+      "a": 0,
+      "x": "„Es ist ein heißer Tag, aber am See weht ein kühler Wind.“ – ein heißer, ein kühler (nominative, masculine after ein): -er."
+     },
+     {
+      "q": "What is Stefan's problem?",
+      "o": [
+       "His bike is too small",
+       "His bike is broken",
+       "He cannot find a bike"
+      ],
+      "a": 0,
+      "x": "„Ich brauche ein größeres Fahrrad. Mein Fahrrad ist zu klein.“ – ein größeres (accusative, neuter after ein): comparative + -es."
+     },
+     {
+      "q": "What does Petra eat in the evening?",
+      "o": [
+       "Fried fish with green salad",
+       "Grilled fish with potatoes",
+       "Only a green salad"
+      ],
+      "a": 0,
+      "x": "„Petra bestellt gebackenen Fisch mit grünem Salat.“ – no article: gebackenen (accusative, masculine) -en, mit grünem (dative, masculine) -em. gebacken (Austria) = fried in breadcrumbs."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Auf der Hütte bei Schladming (längerer Text)",
+    "txt": [
+     "Michael ist ein begeisterter Wanderer. Am Samstag nimmt er seine Nachbarin Femke aus den Niederlanden mit auf eine Wanderung bei Schladming. In den Niederlanden gibt es keine hohen Berge, deshalb ist Femke sehr gespannt.",
+     "In seinem Rucksack hat Michael warme Socken, eine dicke Jacke, eine Flasche Wasser, eine Karte und ein kleines Messer. Femke hat nur eine leichte Jacke und alte Turnschuhe.",
+     "Der Weg ist steil und steinig. Nach zwei Stunden ist Femke sehr müde, aber oben wartet eine kleine Hütte. Von der Hütte hat man einen herrlichen Blick auf die hohen Berge. Die Hüttenwirtin bringt Kaspressknödel und frische Buttermilch.",
+     "„Etwas Besseres gibt es nicht!“, sagt Femke. Am Nachmittag regnet es plötzlich. Michael gibt Femke seine warmen Socken. Zum Glück fährt unten im Tal ein gelber Bus nach Schladming.",
+     "Am Abend sitzen die beiden müde, aber glücklich im Bus. Femke lacht: „Das nächste Mal nehme ich bessere Schuhe mit. Meine alten Turnschuhe sind ganz nass.“"
+    ],
+    "qs": [
+     {
+      "q": "Why is Femke so excited about the hike?",
+      "o": [
+       "There are no high mountains in the Netherlands",
+       "She has never been on a bus",
+       "She wants to see a lake"
+      ],
+      "a": 0,
+      "x": "„In den Niederlanden gibt es keine hohen Berge“ – keine hohen (plural after kein): -en."
+     },
+     {
+      "q": "What is in Michael's rucksack?",
+      "o": [
+       "Warm socks, a thick jacket, water, a map and a small knife",
+       "Only a bottle of water",
+       "Sandwiches and a camera"
+      ],
+      "a": 0,
+      "x": "„warme Socken, eine dicke Jacke … ein kleines Messer“ – warme (plural, no article): -e; eine dicke: -e; ein kleines (neuter): -es."
+     },
+     {
+      "q": "What is the path like?",
+      "o": [
+       "Steep and stony",
+       "Flat and easy",
+       "Short and wet"
+      ],
+      "a": 0,
+      "x": "„Der Weg ist steil und steinig.“ – after „ist“ the adjective has no ending."
+     },
+     {
+      "q": "What does Femke say about the food at the hut?",
+      "o": [
+       "There is nothing better",
+       "It is too heavy",
+       "She prefers Dutch food"
+      ],
+      "a": 0,
+      "x": "„Etwas Besseres gibt es nicht!“ – etwas + adjective as a noun: capital letter and -es."
+     },
+     {
+      "q": "What will Femke do differently next time?",
+      "o": [
+       "Take better shoes",
+       "Take a map",
+       "Take the bus up to the hut"
+      ],
+      "a": 0,
+      "x": "„Das nächste Mal nehme ich bessere Schuhe mit.“ – bessere (plural, no article): -e."
+     }
+    ]
    }
   ],
   "steps": [
@@ -47054,7 +47436,9 @@
      64,
      88,
      89,
-     90
+     90,
+     91,
+     92
     ]
    }
   ]
@@ -48661,6 +49045,135 @@
       "Give the name Virtanen."
      ]
     ]
+   },
+   {
+    "t": "les",
+    "q": "Ein Termin beim Hausarzt (längerer Text)",
+    "txt": [
+     "Daniel wohnt in Kapfenberg. Seit gestern hat er Halsschmerzen und Fieber. Am Montag in der Früh ruft er in der Ordination von Dr. Leitner an.",
+     "„Grüß Gott, Ordination Dr. Leitner“, sagt die Assistentin. „Grüß Gott, hier spricht Daniel Berger. Ich hätte gern einen Termin. Wäre heute noch etwas frei?“ – „Heute ist leider alles voll. Könnten Sie morgen um neun Uhr kommen?“",
+     "„Würde es vielleicht auch früher gehen? Mir geht es wirklich schlecht.“ Die Assistentin schaut noch einmal nach. „Sie haben Glück. Heute um halb zwölf ist ein Termin frei. Bringen Sie bitte Ihre E-Card mit.“",
+     "Um halb zwölf untersucht Dr. Leitner Daniel. „Sie haben eine Halsentzündung“, sagt die Ärztin. „Sie sollten diese Woche zu Hause bleiben und viel Tee trinken. Ich schreibe Ihnen auch ein Rezept gegen das Fieber.“",
+     "„Könnten Sie mir eine Bestätigung für die Firma geben?“, fragt Daniel. „Natürlich.“ – „Und könnte ich am Mittwoch wieder arbeiten?“ – „Nein, das wäre zu früh. Am Montag sind Sie sicher wieder gesund.“ Daniel geht in die Apotheke und dann sofort ins Bett."
+    ],
+    "qs": [
+     {
+      "q": "What does Daniel ask first?",
+      "o": [
+       "Whether there is a free appointment today",
+       "Whether the doctor makes home visits",
+       "Whether he can come next week"
+      ],
+      "a": 0,
+      "x": "„Ich hätte gern einen Termin. Wäre heute noch etwas frei?“ – ich hätte gern = I would like (polite); wäre = Konjunktiv II of sein."
+     },
+     {
+      "q": "Why does Daniel ask for an earlier appointment?",
+      "o": [
+       "He feels really ill",
+       "He has to work at nine",
+       "He is going on holiday"
+      ],
+      "a": 0,
+      "x": "„Würde es vielleicht auch früher gehen? Mir geht es wirklich schlecht.“ – würde + infinitive = polite question."
+     },
+     {
+      "q": "What should Daniel bring?",
+      "o": [
+       "His e-card",
+       "A letter from his company",
+       "His medicine"
+      ],
+      "a": 0,
+      "x": "„Bringen Sie bitte Ihre E-Card mit.“ – E-Card (Austria) = health insurance card; Germany: Gesundheitskarte. Ordination (Austria) = Germany: Arztpraxis."
+     },
+     {
+      "q": "What does the doctor advise?",
+      "o": [
+       "Stay at home this week and drink a lot of tea",
+       "Go back to work tomorrow",
+       "Come back in three days"
+      ],
+      "a": 0,
+      "x": "„Sie sollten diese Woche zu Hause bleiben und viel Tee trinken.“ – sollten = Konjunktiv II of sollen: advice."
+     },
+     {
+      "q": "Can Daniel work again on Wednesday?",
+      "o": [
+       "No, that would be too early",
+       "Yes, if he has no fever",
+       "Yes, but only in the afternoon"
+      ],
+      "a": 0,
+      "x": "„Nein, das wäre zu früh.“ – wäre = would be (Konjunktiv II of sein)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Eine E-Mail an die Volkshochschule (längerer Text)",
+    "txt": [
+     "Sehr geehrte Damen und Herren,",
+     "mein Name ist Sofia Moreno. Ich komme aus Spanien und wohne seit Jänner in Judenburg. Ich arbeite als Köchin in einem Hotel. Mein Deutsch ist schon ganz gut, aber in der Arbeit brauche ich noch mehr Deutsch.",
+     "Ich schreibe Ihnen, weil ich einen Deutschkurs suche. Im Moment habe ich das Niveau B1. Ich würde gern im Frühling einen B2-Kurs besuchen.",
+     "Ich hätte noch ein paar Fragen. Könnten Sie mir sagen, wann der nächste Kurs beginnt? Gibt es auch Kurse am Abend? Ich arbeite nämlich bis siebzehn Uhr, und am Wochenende habe ich leider keine Zeit. Außerdem würde ich gern wissen, wie viel der Kurs kostet. Könnte ich vor dem Kurs einen Einstufungstest machen? Dann weiß ich genau, welcher Kurs für mich richtig ist.",
+     "Ich wäre Ihnen sehr dankbar für eine schnelle Antwort. Am liebsten per E-Mail, aber Sie können mich auch gern anrufen.",
+     "Vielen Dank im Voraus!",
+     "Mit freundlichen Grüßen",
+     "Sofia Moreno"
+    ],
+    "qs": [
+     {
+      "q": "Why is Sofia writing to the adult education centre?",
+      "o": [
+       "She is looking for a German course",
+       "She wants to teach Spanish",
+       "She wants to cancel her course"
+      ],
+      "a": 0,
+      "x": "„Ich schreibe Ihnen, weil ich einen Deutschkurs suche.“"
+     },
+     {
+      "q": "Since when has Sofia lived in Judenburg?",
+      "o": [
+       "Since January",
+       "Since last spring",
+       "Since June"
+      ],
+      "a": 0,
+      "x": "„… wohne seit Jänner in Judenburg.“ – Jänner (Austria) = Germany: Januar."
+     },
+     {
+      "q": "When would Sofia like to take the course?",
+      "o": [
+       "In spring",
+       "In January",
+       "In autumn"
+      ],
+      "a": 0,
+      "x": "„Ich würde gern im Frühling einen B2-Kurs besuchen.“ – würde gern + infinitive = would like to."
+     },
+     {
+      "q": "Why does Sofia ask about evening courses?",
+      "o": [
+       "She works until 5 p.m.",
+       "She has small children",
+       "Evening courses are cheaper"
+      ],
+      "a": 0,
+      "x": "„Gibt es auch Kurse am Abend? Ich arbeite nämlich bis siebzehn Uhr.“ – nämlich = you see / because."
+     },
+     {
+      "q": "What would Sofia like to do before the course?",
+      "o": [
+       "Take a placement test",
+       "Visit a lesson",
+       "Meet the teacher"
+      ],
+      "a": 0,
+      "x": "„Könnte ich vor dem Kurs einen Einstufungstest machen?“ – könnte ich …? = could I …? (polite)."
+     }
+    ]
    }
   ],
   "steps": [
@@ -48750,7 +49263,9 @@
      65,
      80,
      81,
-     82
+     82,
+     83,
+     84
     ]
    }
   ]
