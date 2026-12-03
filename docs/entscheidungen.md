@@ -95,3 +95,8 @@
 - 8 neue `les`-Texte (150–200 Wörter, 4–5 mc-Fragen mit `x`), je 2 in d09, d09b, d06, d06b, im letzten Schritt: Zahnarzt in Villach, Christkindlmarkt (Eisenstadt), Daniel in Dornbirn, Samstag in Leoben, Nachhilfe in Hallein, Krimi für Frau Leitner (Gmunden), Heuriger in Baden, Umtauschen in Feldkirch; hörtauglich, Stoff nur bis zum Thema.
 - 43 neue `GLOSS_EXTRA`-Einträge (u. a. Maroni, Trafik, Schularbeit, Kassabon, Gespritzter mit „Germany: …“; Ortsnamen mit Eintrag, Personennamen ohne).
 - Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Gespritzter, Heuriger, Trafik, Maroni über de.wiktionary; Punschstand ohne eigene Seite (Punsch + Stand). Prüfvermerk gesetzt.
+
+## 03.12.2026 – Lange Lesetexte d07–d08b (D-1203-3, Paket 4/7)
+- 8 neue `les`-Texte (154–173 Wörter, 4–5 mc-Fragen mit `x`), je 2 in d07, d07b, d08, d08b, im letzten Schritt: Picknick am Bodensee, Fundbüro in Innsbruck, Fahrradkauf in Steyr, Elternsprechtag in Krems, Fahrstunde in Klagenfurt, Putzen vor dem Fest (Bad Ischl), Frühdienst in Mödling, Wandern in Zell am See; hörtauglich, Stoff nur bis zum Thema.
+- 51 neue `GLOSS_EXTRA`-Einträge (u. a. Bub, Mist, zusammenräumen, Kasnocken mit „Germany: …“; Ortsnamen mit Eintrag, Personennamen ohne).
+- Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Bub, Mist (Österreich), Kiosk, Pulli, Elternsprechtag über de.wiktionary; Kasnocken ohne eigene Seite (Kas + Nocke); ohne Quelle: Schmittenhöhe (Ortsname). Prüfvermerk gesetzt.

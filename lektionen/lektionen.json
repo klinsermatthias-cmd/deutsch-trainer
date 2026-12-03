@@ -29673,6 +29673,132 @@
      "Ich habe meine Bankomatkarte verloren und brauche wieder eine.",
      "Ich habe meine Bankomatkarte verloren. Können Sie mir bitte wieder eine schicken?"
     ]
+   },
+   {
+    "t": "les",
+    "q": "Picknick am Bodensee (längerer Text)",
+    "txt": [
+     "Am Samstag machen Jakob, Selina und Florian ein Picknick am Bodensee in Bregenz. Jeder bringt etwas mit. Das Wetter ist schön, und am Ufer ist noch ein Platz frei.",
+     "Jakob packt aus: „Ich habe Brot, Käse und Paradeiser mitgebracht.“ Selina fragt: „Hast du auch Teller?“ – „Nein, ich habe keine. Hast du welche?“ – „Ja, ich habe welche, aber nur aus Papier.“",
+     "Florian sucht eine Decke. „Hat jemand eine Decke?“ – „Ich habe schon eine“, sagt Selina. Dann findet Florian ein Messer in der Tasche. „Ist das deins, Jakob?“ – „Nein, das ist nicht meins. Meins ist rot. Das ist Selinas.“",
+     "Am Nachmittag möchte Selina Wasser trinken. Aber keiner hat eine Flasche Wasser mitgebracht. Jakob lacht: „Ich habe keine, du hast keine, Florian hat keine. Wir haben Saft, aber kein Wasser!“ Florian geht zum Kiosk und kauft zwei Flaschen.",
+     "Am Abend räumen sie zusammen. Selina hält einen Pulli hoch und fragt: „Wem gehört der Pulli? Ist das deiner, Florian?“ – „Ja, das ist meiner. Danke! Ohne meinen Pulli ist mir am Abend kalt.“"
+    ],
+    "qs": [
+     {
+      "q": "What has Jakob brought?",
+      "o": [
+       "Bread, cheese and tomatoes",
+       "Bread, cheese and water",
+       "Plates and a blanket"
+      ],
+      "a": 0,
+      "x": "„Ich habe Brot, Käse und Paradeiser mitgebracht.“ – Paradeiser (Austria) = tomatoes; Germany: Tomaten."
+     },
+     {
+      "q": "Who has plates?",
+      "o": [
+       "Selina – paper ones",
+       "Jakob",
+       "Nobody"
+      ],
+      "a": 0,
+      "x": "„Ja, ich habe welche, aber nur aus Papier.“ – welche stands for a plural noun without an article: Teller → welche."
+     },
+     {
+      "q": "Whose knife is it?",
+      "o": [
+       "Selina's",
+       "Jakob's",
+       "Florian's"
+      ],
+      "a": 0,
+      "x": "„Nein, das ist nicht meins. Meins ist rot.“ – das Messer → meins (neuter: -s)."
+     },
+     {
+      "q": "Why does Florian go to the kiosk?",
+      "o": [
+       "Nobody has brought water",
+       "They need plates",
+       "He wants an ice cream"
+      ],
+      "a": 0,
+      "x": "„Aber keiner hat eine Flasche Wasser mitgebracht.“ – keiner = nobody (used alone, without a noun)."
+     },
+     {
+      "q": "Whose pullover is it?",
+      "o": [
+       "Florian's",
+       "Selina's",
+       "Jakob's"
+      ],
+      "a": 0,
+      "x": "„Ja, das ist meiner.“ – der Pulli → meiner (masculine: -er)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Im Fundbüro in Innsbruck (längerer Text)",
+    "txt": [
+     "Frau Pichler wohnt in Innsbruck. Gestern hat sie in der Straßenbahn ihren Schirm und ihre Handschuhe vergessen. Heute geht sie zum Fundbüro.",
+     "Der Mann im Fundbüro, Herr Auer, zeigt ihr einen Schirm. „Ist das Ihrer?“ – „Nein, meiner ist grün, nicht blau.“ Dann bringt er noch einen. „Und ist das Ihrer?“ – „Ja, das ist meiner! Danke!“",
+     "„Ich habe auch Handschuhe verloren. Sie sind braun.“ Herr Auer sucht in einer Kiste und zeigt ihr zwei Paar Handschuhe. „Sind das Ihre?“ – „Nein, leider nicht. Meine sind aus Leder.“ – „Dann habe ich heute leider keine für Sie.“",
+     "„Viele Leute vergessen im Winter ihre Hauben und Handschuhe“, sagt Herr Auer. „Wir bekommen jede Woche welche. Sie können morgen noch einmal anrufen.“",
+     "Frau Pichler gibt ihm ihre Telefonnummer. Am Mittwoch ruft Herr Auer an: „Frau Pichler, heute hat ein Bub Handschuhe aus Leder gebracht. Sind das vielleicht Ihre?“ Am Nachmittag holt sie die Handschuhe ab. Ja, es sind ihre!"
+    ],
+    "qs": [
+     {
+      "q": "What did Frau Pichler forget on the tram?",
+      "o": [
+       "Her umbrella and her gloves",
+       "Her umbrella and her hat",
+       "Her bag and her gloves"
+      ],
+      "a": 0,
+      "x": "„… hat sie in der Straßenbahn ihren Schirm und ihre Handschuhe vergessen.“ – vergessen + Akkusativ: der Schirm → ihren Schirm."
+     },
+     {
+      "q": "What colour is her umbrella?",
+      "o": [
+       "Green",
+       "Blue",
+       "Brown"
+      ],
+      "a": 0,
+      "x": "„Nein, meiner ist grün, nicht blau.“ – meiner stands for mein Schirm (masculine: -er)."
+     },
+     {
+      "q": "Why are the first gloves not hers?",
+      "o": [
+       "Hers are made of leather",
+       "Hers are blue",
+       "Hers are too small"
+      ],
+      "a": 0,
+      "x": "„Nein, leider nicht. Meine sind aus Leder.“ – meine = mine (plural: die Handschuhe)."
+     },
+     {
+      "q": "What does Herr Auer say about winter?",
+      "o": [
+       "Many people forget hats and gloves",
+       "Nobody loses anything",
+       "The office is closed"
+      ],
+      "a": 0,
+      "x": "„Viele Leute vergessen im Winter ihre Hauben und Handschuhe.“ – Haube (Austria) = woolly hat; Germany: Mütze."
+     },
+     {
+      "q": "Who brought the leather gloves?",
+      "o": [
+       "A boy",
+       "Herr Auer",
+       "Frau Pichler's daughter"
+      ],
+      "a": 0,
+      "x": "„Heute hat ein Bub Handschuhe aus Leder gebracht.“ – Bub (Austria) = boy; Germany: Junge."
+     }
+    ]
    }
   ],
   "steps": [
@@ -29757,7 +29883,9 @@
      114,
      115,
      132,
-     133
+     133,
+     134,
+     135
     ]
    }
   ]
@@ -31331,6 +31459,132 @@
       "a": 0
      }
     ]
+   },
+   {
+    "t": "les",
+    "q": "Markus kauft ein Fahrrad (längerer Text)",
+    "txt": [
+     "Markus wohnt in Steyr und fährt jeden Tag mit dem Bus in die Arbeit. Jetzt möchte er lieber mit dem Fahrrad fahren. Am Samstag geht er mit seiner Freundin Tamara zu einem Fahrradgeschäft.",
+     "Im Geschäft stehen viele Fahrräder. Der Verkäufer fragt: „Was für ein Fahrrad suchen Sie?“ – „Eins für die Stadt. Es soll nicht zu teuer sein.“",
+     "Tamara zeigt auf zwei Fahrräder. „Welches gefällt dir besser? Das da oder das hier?“ – „Das da. Die Farbe gefällt mir.“ Der Verkäufer sagt: „Das kostet 450 Euro. Das hier kostet nur 380 Euro.“",
+     "Markus fährt eine Runde vor dem Geschäft. Danach sagt er: „Das ist super. Aber welcher Helm passt dazu?“ Der Verkäufer bringt drei Helme. „Mit denen fahren viele Kunden. Sie sind leicht und sicher.“",
+     "Am Ende nimmt Markus das Fahrrad um 450 Euro und einen Helm. Tamara fragt: „Und was für ein Schloss brauchst du?“ – „Eins mit Zahlen. Dann brauche ich keinen Schlüssel.“"
+    ],
+    "qs": [
+     {
+      "q": "What kind of bike is Markus looking for?",
+      "o": [
+       "One for the city",
+       "One for the mountains",
+       "One for children"
+      ],
+      "a": 0,
+      "x": "„Was für ein Fahrrad suchen Sie?“ – „Eins für die Stadt.“ – was für ein? asks what kind of thing."
+     },
+     {
+      "q": "Which bike does Markus like?",
+      "o": [
+       "The one over there",
+       "The one here",
+       "Neither of them"
+      ],
+      "a": 0,
+      "x": "„Welches gefällt dir besser? Das da oder das hier?“ – „Das da.“ – welches? (das Fahrrad); das da = that one (over there)."
+     },
+     {
+      "q": "How much does his bike cost?",
+      "o": [
+       "450 euros",
+       "380 euros",
+       "500 euros"
+      ],
+      "a": 0,
+      "x": "„… nimmt Markus das Fahrrad um 450 Euro“ – um + price = for (very common in Austria)."
+     },
+     {
+      "q": "What does the salesman say about the helmets?",
+      "o": [
+       "Many customers ride with them",
+       "They are very expensive",
+       "They are only for children"
+      ],
+      "a": 0,
+      "x": "„Mit denen fahren viele Kunden.“ – denen = them (Dativ plural of die), after mit."
+     },
+     {
+      "q": "What kind of lock does Markus want?",
+      "o": [
+       "One with numbers",
+       "One with a key",
+       "A very big one"
+      ],
+      "a": 0,
+      "x": "„Eins mit Zahlen. Dann brauche ich keinen Schlüssel.“ – eins = ein Schloss (neuter)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Elternsprechtag in Krems (längerer Text)",
+    "txt": [
+     "Valentina wohnt in Krems. Ihr Sohn Moritz ist zwölf und geht ins Gymnasium. Heute ist Elternsprechtag, und Valentina möchte mit der Mathematiklehrerin sprechen.",
+     "In der Schule ist es laut, und überall warten Eltern. Valentina fragt einen Vater: „Entschuldigung, welche Lehrerin ist Frau Kogler? Ich kenne sie noch nicht.“ – „Frau Kogler? Die da, mit der Brille.“",
+     "Frau Kogler sagt: „Moritz arbeitet gut mit. Nur bei der Schularbeit im November hat er einen Vierer bekommen. Und er macht die Hausübung nicht immer.“",
+     "Valentina fragt: „Was für ein Problem hat er denn in Mathematik?“ – „Er rechnet zu schnell und kontrolliert nichts. Und er sitzt neben Ali und Lea. Mit denen redet er die ganze Stunde.“",
+     "Am Abend spricht Valentina mit Moritz. „Ich habe heute Frau Kogler getroffen.“ – „Welche? Die Mathematiklehrerin?“ – „Ja, genau die. Sie sagt, du redest zu viel mit Ali und Lea.“ Moritz schaut auf den Boden. Dann sagt er: „Ab morgen mache ich jeden Tag die Hausübung. Versprochen!“"
+    ],
+    "qs": [
+     {
+      "q": "How does the father show Valentina which teacher is Frau Kogler?",
+      "o": [
+       "He says: that one, with the glasses",
+       "He takes her to the classroom",
+       "He phones the teacher"
+      ],
+      "a": 0,
+      "x": "„Die da, mit der Brille.“ – die da = that one (die Lehrerin)."
+     },
+     {
+      "q": "What grade did Moritz get in the November test?",
+      "o": [
+       "A four (a pass)",
+       "A one (the best grade)",
+       "A five (a fail)"
+      ],
+      "a": 0,
+      "x": "„… hat er einen Vierer bekommen.“ – Vierer (Austria) = grade 4; Germany: eine Vier. Schularbeit (Austria) = class test; Germany: Klassenarbeit."
+     },
+     {
+      "q": "What is Moritz's problem in maths?",
+      "o": [
+       "He calculates too fast and checks nothing",
+       "He doesn't understand anything",
+       "He is often ill"
+      ],
+      "a": 0,
+      "x": "„Er rechnet zu schnell und kontrolliert nichts.“ – Was für ein Problem? asks what kind of problem."
+     },
+     {
+      "q": "Who does Moritz talk to during the lessons?",
+      "o": [
+       "Ali and Lea",
+       "Frau Kogler",
+       "His mother"
+      ],
+      "a": 0,
+      "x": "„Mit denen redet er die ganze Stunde.“ – denen = them (Dativ plural of die), here Ali and Lea."
+     },
+     {
+      "q": "What does Moritz promise?",
+      "o": [
+       "To do his homework every day",
+       "To sit next to Ali",
+       "To speak with Frau Kogler"
+      ],
+      "a": 0,
+      "x": "„Ab morgen mache ich jeden Tag die Hausübung.“ – Hausübung (Austria) = homework; Germany: Hausaufgabe."
+     }
+    ]
    }
   ],
   "th": "<p class=\"tip\"><b>Recap:</b> see d35 (the four cases), section 2 – the articles in all cases.</p><p class=\"rule\"><b>The most important things</b></p><ul><li><i>der, die, das</i> can stand alone = this one, that one: <i>Welcher Bus fährt zum Bahnhof? – Der da.</i></li><li>The forms are those of the article – except the dative plural: <b>denen</b> (and the genitive <i>dessen, deren</i> – only recognise it, topic d18).</li><li><b>welcher?</b> = which? It has the endings of <i>der</i>: <i>welcher, welche, welches</i>.</li></ul><h3>1. Overview: der, die, das alone</h3><table><tr><th>Case</th><th>masculine · feminine · neuter · plural</th></tr><tr><td>Nominativ</td><td>der · die · das · die</td></tr><tr><td>Akkusativ</td><td>den · die · das · die</td></tr><tr><td>Dativ</td><td>dem · der · dem · <b>denen</b></td></tr></table><ul><li>Only the dative plural is different from the article: <i>denen</i>, article <i>den</i>.</li></ul><h3>2. How it is used</h3><ul><li>To point at something: <i>Der da.</i></li><li>To pick something up again: <i>Der Termin? Den habe ich vergessen.</i></li><li>Often at the beginning of the sentence and stressed: <i>Den nehme ich.</i></li><li>More neutral, also in writing: <i>dieser, diese, dieses</i> alone – <i>Welche Semmeln möchten Sie? – Diese hier.</i> The endings are those of <i>der</i> (d05, section 4: der-words).</li><li>Very common in speech, also for people: <i>Der ist nett.</i> For people it sounds casual – it can even sound rude. In writing, <i>er, sie, es</i> sound more neutral.</li></ul><h3>3. welcher?</h3><table><tr><th>Case</th><th>masculine · feminine · neuter · plural</th></tr><tr><td>Nominativ</td><td>welcher · welche · welches · welche</td></tr><tr><td>Akkusativ</td><td><b>welchen</b> · welche · welches · welche</td></tr><tr><td>Dativ</td><td><b>welchem · welcher · welchem · welchen</b></td></tr></table><ul><li><i>welcher</i> has the endings of <i>der</i>: <i>Welcher Bus fährt zum Bahnhof? Welchen Wein nimmst du? Welchem Kollegen gehört der Laptop?</i></li><li>Careful: the Dativ feminine is <i>welcher</i> too: <i>Welcher Kollegin gehört der Laptop?</i></li></ul><h3>4. Using it: Wem gehört …?</h3><ul><li><i>gehören</i> + dative – see d06b: <i>Wem gehört das Auto da? – Das gehört Herrn Gruber.</i></li><li><i>Gehören die Fahrräder den Bergers? – Ja, denen gehören sie.</i></li><li>Careful: <i>welche</i> alone, without a noun, can also mean <i>some / any</i>: <i>Ich kaufe welche. Hast du welche?</i> (d07)</li></ul><h3>5. welcher? or was für ein?</h3><table><tr><th>Question</th><th>Meaning</th><th>Example</th></tr><tr><td>welcher?</td><td>which one – from a choice</td><td>Welche Semmeln möchten Sie? – Die da.</td></tr><tr><td>was für ein?</td><td>what kind of</td><td>Was für eine Wohnung sucht ihr? – Eine mit Balkon.</td></tr></table><ul><li><i>ein</i> in <i>was für ein</i> has the endings of the article <i>ein</i>. The verb decides the case, not <i>für</i>: <i>Was für <b>einen</b> Job suchst du?</i> (Akkusativ) – <i>Was für <b>ein</b> Job ist das?</i> (Nominativ).</li><li>Plural: <i>was für</i> without <i>ein</i> – <i>Was für Schuhe brauchst du?</i></li><li>Alone, without a noun, like <i>einer, eins</i> (d07): <i>Ich suche eine Jacke. – Was für eine?</i> · <i>Wir haben jetzt ein Auto. – Was für eins?</i> · plural: <i>was für welche?</i></li><li>For now, answer without an adjective: <i>Eine mit Balkon. Einen im Büro.</i> (Adjective endings: d14, d15.)</li></ul><p class=\"tip\">⚠ <b>Watch out</b></p><table><tr><th>✗ wrong</th><th>✓ correct</th></tr><tr><td>Welchen Wein? – Der nehme ich.</td><td>Welchen Wein? – Den nehme ich.</td></tr><tr><td>Ja, den gehören sie.</td><td>Ja, denen gehören sie.</td></tr><tr><td>Welche Bus fährt zum Bahnhof?</td><td>Welcher Bus fährt zum Bahnhof?</td></tr></table><p class=\"tip\">🇦🇹 <b>Austria</b></p><ul><li><i>die Bim</i> = tram, informal. Germany: <i>die Straßenbahn</i>.</li><li><i>die Semmel, die Semmeln</i> = bread roll. Germany: <i>das Brötchen</i>.</li><li><i>der Paradeiser, die Paradeiser</i> = tomato. Germany: <i>die Tomate</i>.</li><li><i>der Kasten, die Kästen</i> = cupboard, wardrobe. Germany: <i>der Schrank</i>.</li></ul>",
@@ -31420,7 +31674,9 @@
      64,
      65,
      89,
-     90
+     90,
+     91,
+     92
     ]
    }
   ]
@@ -33086,6 +33342,132 @@
       "a": 0
      }
     ]
+   },
+   {
+    "t": "les",
+    "q": "Fahrstunde in Klagenfurt (längerer Text)",
+    "txt": [
+     "Elif wohnt in Klagenfurt und macht den Führerschein. Heute hat sie zum ersten Mal eine Fahrstunde. Ihr Fahrlehrer heißt Herr Wallner.",
+     "Herr Wallner sagt: „Grüß Gott, Elif! Nehmen Sie bitte Platz. Stellen Sie zuerst den Sitz richtig ein. Legen Sie den Gurt an und kontrollieren Sie die Spiegel.“ Elif macht alles langsam und genau.",
+     "„Gut. Starten Sie jetzt den Motor. Fahren Sie langsam los und blinken Sie links.“ Elif fährt los. Ihre Hände sind nass, aber sie fährt ganz ruhig.",
+     "Beim Bahnübergang ist der Schranken unten. „Bremsen Sie! Hier warten wir“, sagt Herr Wallner. Ein Zug fährt vorbei. Dann geht der Schranken hoch. „So, jetzt fahren Sie weiter. Aber schauen Sie zuerst nach links und nach rechts.“",
+     "Nach einer Stunde parkt Elif vor der Fahrschule. Herr Wallner lacht: „Das war schon sehr gut. Üben Sie am Wochenende mit Ihrem Vater. Und vergessen Sie nicht: Am Donnerstag fahren wir wieder.“ Elif ist müde, aber sehr froh."
+    ],
+    "qs": [
+     {
+      "q": "What does Elif have to do first?",
+      "o": [
+       "Adjust the seat",
+       "Start the engine",
+       "Open the window"
+      ],
+      "a": 0,
+      "x": "„Stellen Sie zuerst den Sitz richtig ein.“ – Sie-imperative: verb first, then Sie; the prefix ein goes to the end."
+     },
+     {
+      "q": "What does Herr Wallner say at the level crossing?",
+      "o": [
+       "Brake! We wait here.",
+       "Drive faster!",
+       "Turn left!"
+      ],
+      "a": 0,
+      "x": "„Bremsen Sie! Hier warten wir.“ – Sie-imperative: Bremsen Sie!"
+     },
+     {
+      "q": "Why do they have to wait?",
+      "o": [
+       "The barrier is down",
+       "The traffic light is red",
+       "A child is crossing the road"
+      ],
+      "a": 0,
+      "x": "„Beim Bahnübergang ist der Schranken unten.“ – der Schranken (Austria) = barrier; Germany: die Schranke."
+     },
+     {
+      "q": "What must Elif do before she drives on?",
+      "o": [
+       "Look left and right",
+       "Turn off the engine",
+       "Phone her father"
+      ],
+      "a": 0,
+      "x": "„Aber schauen Sie zuerst nach links und nach rechts.“ – Sie-imperative of schauen."
+     },
+     {
+      "q": "Who should Elif practise with at the weekend?",
+      "o": [
+       "Her father",
+       "Herr Wallner",
+       "Her friend"
+      ],
+      "a": 0,
+      "x": "„Üben Sie am Wochenende mit Ihrem Vater.“ – Sie-imperative; mit + Dativ: der Vater → mit Ihrem Vater."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Putzen vor dem Fest (längerer Text)",
+    "txt": [
+     "Familie Hofer wohnt in Bad Ischl. Am Samstag hat die Oma Geburtstag. Sie ist jetzt achtzig, und am Abend kommen zwölf Gäste. Am Vormittag ist die Wohnung aber noch nicht sauber.",
+     "Frau Hofer ruft: „Kinder, kommt bitte her! Leonie, räum dein Zimmer auf. Simon, bring den Mist hinunter und nimm auch die Flaschen mit.“",
+     "Simon fragt: „Muss ich das wirklich jetzt machen? Ich spiele gerade.“ – „Ja, sofort! Und nimm bitte auch den Mistkübel aus der Küche mit.“ Simon seufzt und geht.",
+     "Herr Hofer sagt: „Saugen wir zuerst das Wohnzimmer! Dann decken wir den Tisch. Leonie, hilf mir bitte dabei.“ Leonie holt die Teller und die Gläser, und Herr Hofer stellt Blumen auf den Tisch.",
+     "Um fünf ist alles fertig. Frau Hofer sagt: „Super, ihr zwei! Jetzt macht eine Pause und esst ein Stück Kuchen.“ Um sechs läutet es. Die Oma steht vor der Tür. Leonie und Simon rufen: „Alles Gute, Oma! Komm herein!“"
+    ],
+    "qs": [
+     {
+      "q": "What does Leonie have to do first?",
+      "o": [
+       "Tidy up her room",
+       "Take out the rubbish",
+       "Vacuum the living room"
+      ],
+      "a": 0,
+      "x": "„Leonie, räum dein Zimmer auf.“ – du-imperative: no du, no -st; the prefix auf goes to the end."
+     },
+     {
+      "q": "What does Simon have to take downstairs?",
+      "o": [
+       "The rubbish",
+       "The chairs",
+       "The cake"
+      ],
+      "a": 0,
+      "x": "„Simon, bring den Mist hinunter …“ – Mist (Austria) = rubbish; Germany: Müll. Mistkübel = Germany: Mülleimer."
+     },
+     {
+      "q": "What does Herr Hofer suggest?",
+      "o": [
+       "Let's vacuum the living room first",
+       "Let's buy a cake",
+       "Let's go for a walk"
+      ],
+      "a": 0,
+      "x": "„Saugen wir zuerst das Wohnzimmer!“ – wir-imperative: verb first, then wir (= let's …)."
+     },
+     {
+      "q": "Who helps Herr Hofer lay the table?",
+      "o": [
+       "Leonie",
+       "Simon",
+       "The grandmother"
+      ],
+      "a": 0,
+      "x": "„Leonie, hilf mir bitte dabei.“ – helfen → hilf: e becomes i in the du-imperative."
+     },
+     {
+      "q": "What does Frau Hofer tell the children at five o'clock?",
+      "o": [
+       "Take a break and eat some cake",
+       "Go to bed",
+       "Lay the table"
+      ],
+      "a": 0,
+      "x": "„Jetzt macht eine Pause und esst ein Stück Kuchen.“ – ihr-imperative = ihr-form without ihr: macht, esst."
+     }
+    ]
    }
   ],
   "steps": [
@@ -33177,7 +33559,9 @@
      90,
      91,
      92,
-     93
+     93,
+     94,
+     95
     ]
    }
   ]
@@ -34727,6 +35111,132 @@
      "dich"
     ],
     "h": "Reflexivpronomen (du)"
+   },
+   {
+    "t": "les",
+    "q": "Frühdienst in Mödling (längerer Text)",
+    "txt": [
+     "Theresa ist Krankenpflegerin in Mödling. Diese Woche hat sie Frühdienst. Ihr Wecker läutet um halb fünf. Sie steht sofort auf, aber sie freut sich nicht: Es ist noch dunkel.",
+     "Im Bad wäscht sie sich schnell und putzt sich die Zähne. Dann zieht sie sich an und kämmt sich die Haare. Zum Frühstück trinkt sie nur einen Kaffee.",
+     "Um sechs ist sie im Spital und zieht sich um. Herr Brunner liegt seit Montag in Zimmer 12. Er hat sich verkühlt und hat Fieber. Theresa fragt: „Guten Morgen, Herr Brunner! Wie fühlen Sie sich heute?“ – „Besser, danke. Nur der Hals tut mir noch weh.“",
+     "Am Vormittag hat Theresa viel Arbeit. Eine Kollegin ist krank, und Theresa ärgert sich: Sie muss heute fast alles allein machen. Aber die Patienten sind nett. Frau Schuster aus Zimmer 8 bedankt sich bei ihr mit einer Schokolade.",
+     "Um zwei hat Theresa frei. Zu Hause legt sie sich auf das Sofa und ruht sich aus. Am Abend trifft sie sich mit einer Freundin. Sie freut sich schon auf das Wochenende."
+    ],
+    "qs": [
+     {
+      "q": "What does Theresa do in the bathroom?",
+      "o": [
+       "She washes and brushes her teeth",
+       "She has a bath and makes coffee",
+       "She dries her hair"
+      ],
+      "a": 0,
+      "x": "„Im Bad wäscht sie sich schnell und putzt sich die Zähne.“ – sich die Zähne putzen: the body part is Akkusativ, so sich is Dativ here."
+     },
+     {
+      "q": "Why is Herr Brunner in hospital?",
+      "o": [
+       "He has caught a cold and has a fever",
+       "He has broken his leg",
+       "He has a bad back"
+      ],
+      "a": 0,
+      "x": "„Er hat sich verkühlt und hat Fieber.“ – sich verkühlen (Austria) = to catch a cold; Germany: sich erkälten. Spital (Austria) = hospital; Germany: Krankenhaus."
+     },
+     {
+      "q": "What still hurts?",
+      "o": [
+       "His throat",
+       "His head",
+       "His back"
+      ],
+      "a": 0,
+      "x": "„Nur der Hals tut mir noch weh.“ – wehtun: the person who feels the pain is Dativ (mir)."
+     },
+     {
+      "q": "Why is Theresa annoyed?",
+      "o": [
+       "She has to do almost everything alone",
+       "A patient is rude",
+       "She is late"
+      ],
+      "a": 0,
+      "x": "„… Theresa ärgert sich: Sie muss heute fast alles allein machen.“ – sich ärgern = to be annoyed."
+     },
+     {
+      "q": "What does Theresa do at home in the afternoon?",
+      "o": [
+       "She lies down on the sofa and rests",
+       "She cleans the flat",
+       "She goes shopping"
+      ],
+      "a": 0,
+      "x": "„… legt sie sich auf das Sofa und ruht sich aus.“ – sich ausruhen: sich after the verb, the prefix aus at the end."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Wandern in Zell am See (längerer Text)",
+    "txt": [
+     "Gabi und Lukas machen Urlaub in Zell am See. Am Dienstag wandern sie auf die Schmittenhöhe. Sie stehen früh auf, ziehen sich warm an und nehmen eine Jause mit: Brot, Speck und Äpfel.",
+     "Der Weg ist steil, und nach zwei Stunden setzt sich Lukas auf eine Bank. „Ich kann nicht mehr. Mir tun die Füße weh.“ Gabi lacht: „Ruh dich kurz aus! Wir sind fast oben.“",
+     "Oben auf der Hütte essen sie Kasnocken. Sie freuen sich über die Aussicht: Unten liegt der Zeller See. Sie setzen sich in die Sonne und erholen sich.",
+     "Am Mittwoch kann Lukas kaum aufstehen. „Au! Mir tut alles weh: die Beine, der Rücken, sogar die Arme!“ Gabi sagt: „Das ist nur Muskelkater. Du bewegst dich zu wenig.“",
+     "Lukas ärgert sich ein bisschen, aber dann muss er lachen. Deshalb bleiben sie heute im Ort. Sie gehen am See spazieren und ruhen sich aus. Am Donnerstag fühlt sich Lukas wieder gut. „Morgen wandern wir wieder!“, sagt er."
+    ],
+    "qs": [
+     {
+      "q": "What do Gabi and Lukas take with them?",
+      "o": [
+       "A snack: bread, bacon and apples",
+       "Only water",
+       "Cake from the hotel"
+      ],
+      "a": 0,
+      "x": "„… und nehmen eine Jause mit: Brot, Speck und Äpfel.“ – Jause (Austria) = snack; Germany: Brotzeit."
+     },
+     {
+      "q": "What does Lukas say on the way up?",
+      "o": [
+       "His feet hurt",
+       "He is hungry",
+       "He is cold"
+      ],
+      "a": 0,
+      "x": "„Mir tun die Füße weh.“ – wehtun: plural subject (die Füße) → tun; the person is Dativ (mir)."
+     },
+     {
+      "q": "What does Gabi tell him?",
+      "o": [
+       "To have a short rest",
+       "To go back down",
+       "To walk faster"
+      ],
+      "a": 0,
+      "x": "„Ruh dich kurz aus!“ – reflexive du-imperative: ruh + dich + aus."
+     },
+     {
+      "q": "Why does everything hurt on Wednesday?",
+      "o": [
+       "He has sore muscles",
+       "He has fallen",
+       "He has caught a cold"
+      ],
+      "a": 0,
+      "x": "„Das ist nur Muskelkater. Du bewegst dich zu wenig.“ – Muskelkater = sore muscles after sport; sich bewegen = to move, to exercise."
+     },
+     {
+      "q": "What do they do on Wednesday?",
+      "o": [
+       "They walk by the lake and rest",
+       "They hike up the mountain again",
+       "They drive home"
+      ],
+      "a": 0,
+      "x": "„Sie gehen am See spazieren und ruhen sich aus.“ – sich ausruhen: sich comes right after the verb."
+     }
+    ]
    }
   ],
   "steps": [
@@ -34816,7 +35326,9 @@
      75,
      76,
      84,
-     85
+     85,
+     86,
+     87
     ]
    }
   ]

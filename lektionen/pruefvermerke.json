@@ -73,27 +73,27 @@
   },
   "d07": {
     "d": "2026-12-03",
-    "q": "Inhalt unverändert seit letzter Prüfung (Duden, DWDS, Wiktionary, lingolia); nur req ohne d03 und Reihenfolge (D-1203-1), vorgriff.mjs ohne d03-Treffer",
-    "c": "D-1203-1",
-    "h": "1058fdb4bdcb"
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "6baa38bafd17"
   },
   "d07b": {
     "d": "2026-12-03",
-    "q": "Inhalt unverändert seit letzter Prüfung (Duden, DWDS, Wiktionary, lingolia); nur req ohne d03 und Reihenfolge (D-1203-1), vorgriff.mjs ohne d03-Treffer",
-    "c": "D-1203-1",
-    "h": "d158708d1f2c"
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "0ef543a864cb"
   },
   "d08": {
     "d": "2026-12-03",
-    "q": "Inhalt unverändert seit letzter Prüfung (Duden, DWDS, Wiktionary, lingolia); nur req ohne d03 und Reihenfolge (D-1203-1), vorgriff.mjs ohne d03-Treffer",
-    "c": "D-1203-1",
-    "h": "e0304a69c15d"
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "20d0b044bea1"
   },
   "d08b": {
     "d": "2026-12-03",
-    "q": "Inhalt unverändert seit letzter Prüfung (Duden, DWDS, Wiktionary, lingolia); nur req ohne d03 und Reihenfolge (D-1203-1), vorgriff.mjs ohne d03-Treffer",
-    "c": "D-1203-1",
-    "h": "ae19b007c172"
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "ced644d912fc"
   },
   "d09": {
     "d": "2026-12-03",
