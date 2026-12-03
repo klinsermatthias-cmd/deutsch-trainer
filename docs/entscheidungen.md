@@ -77,3 +77,6 @@
 
 ## 26.10.2026 – Tiefenprüfung abgeschlossen (D-1025-1 bis -29)
 - Formen (D-1025-6): 142 Verben, 304 Nomen ohne Fehler. Alle Codes erledigt außer D-1025-7 (Bericht Aurora). Schlussübersicht: `docs/archiv/pruefung-2026-10-25/stand.md`.
+
+## 03.12.2026 – Lernpfad: Pronomen vor Nebensätzen (D-1203-1)
+- d06–d08b (Pronomen, Possessiv, Dativverben, Imperativ, Körper) stehen jetzt vor d03/d03b (als/wenn/wann, bevor/nachdem); d03 aus deren `req` entfernt. vorgriff.mjs: keine Treffer für d03-Stoff, die 12 Hinweise sind Demonstrativa („Ja, das ist meiner“); „wenn“ nur passiv in drei Lesetexten. Prüfvermerke erneuert.
