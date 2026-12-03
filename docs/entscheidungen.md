@@ -85,3 +85,8 @@
 - Je 2 neue `les`-Texte (155–174 Wörter, 5 mc-Fragen mit `x`) in d01, d01b, d02, d02b; neue Szenen/Namen/Städte, hörtauglich, Stoff nur bis zum Thema.
 - 57 neue `GLOSS_EXTRA`-Einträge (u. a. übersiedeln, Pickerl, Postkasten, Melange mit „Germany: …“).
 - Quellen: Wiktionary (en/de) für Formen, Genus, Plural und Österreich-Wörter; ohne Quelle: Bergrettung (durchsichtiges Kompositum).
+
+## 03.12.2026 – Lange Lesetexte d04–d05b (D-1203-3, Paket 2/7)
+- 11 neue `les`-Texte (155–180 Wörter, 4–5 mc-Fragen mit `x`): je 2 in d04, d04b, d05, d05b, 3 in d35; neue Szenen/Namen/Städte (Wels, Grinzing, Kitzbühel, St. Pölten), hörtauglich, Stoff nur bis zum Thema.
+- 103 neue `GLOSS_EXTRA`-Einträge (u. a. Patschen, Gewand, Würstel, Semmelbrösel, Marillenknödel, Postkästen mit „Germany: …“).
+- Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Komposita ohne eigene Seite (Jackentasche, Sporttasche, Gaststube, Berghütte, Handyempfang, Packliste, Hüttenwirt, Schuhgeschäft, Stadtrad) über das Grundwort; ohne Quelle: Grinzing, St. Pölten (Ortsnamen).

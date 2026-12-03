@@ -11391,6 +11391,130 @@
       "a": 0
      }
     ]
+   },
+   {
+    "t": "les",
+    "q": "Die Wohnungsbesichtigung (längerer Text)",
+    "txt": [
+     "Katrin und Stefan suchen eine Wohnung in Linz. Stefan hat eine Annonce gefunden: zwei Zimmer, Küche, Bad und ein Balkon. Die Miete ist nicht billig, aber das Haus ist zentral, und die Straßenbahn ist nicht weit. Um fünf Uhr ist die Besichtigung.",
+     "Der Makler heißt Herr Pichler. Er ist pünktlich und sehr freundlich. Zuerst zeigt er die Küche. Die Küche ist hell und modern, aber der Herd ist alt. Das Bad ist klein, und es gibt keine Badewanne, nur eine Dusche. Katrin findet das nicht schlimm.",
+     "Dann kommt der Balkon. Die Aussicht ist wunderbar: Man sieht die Donau und die Altstadt. Stefan fragt: „Gibt es auch einen Keller?“ – „Ja. Der Keller ist klein, aber trocken. Und es gibt einen Fahrradraum.“ Ein Parkplatz ist leider nicht dabei. Aber Katrin und Stefan haben kein Auto.",
+     "Katrin fragt: „Wie hoch sind die Betriebskosten?“ Herr Pichler sagt, dass die Betriebskosten ungefähr hundertzwanzig Euro sind. Dazu kommt die Kaution: drei Monatsmieten. Abends schreibt Stefan eine E-Mail: Die Wohnung ist perfekt. Ist sie noch frei? Die Antwort kommt schnell: Ja, und der Vertrag ist schon fertig."
+    ],
+    "qs": [
+     {
+      "q": "What does the apartment have?",
+      "o": [
+       "Two rooms, a kitchen, a bathroom and a balcony",
+       "Three rooms and a garden",
+       "Two rooms and a parking space"
+      ],
+      "a": 0,
+      "x": "„zwei Zimmer, Küche, Bad und ein Balkon“ – der Balkon → ein Balkon (masculine, nominative)."
+     },
+     {
+      "q": "What is the bathroom like?",
+      "o": [
+       "Small, with a shower but no bathtub",
+       "Big, with a bathtub",
+       "Small, without a shower"
+      ],
+      "a": 0,
+      "x": "„es gibt keine Badewanne, nur eine Dusche“ – die Badewanne → keine Badewanne: kein gets -e with feminine nouns."
+     },
+     {
+      "q": "What can you see from the balcony?",
+      "o": [
+       "The Danube and the old town",
+       "The mountains",
+       "A park"
+      ],
+      "a": 0,
+      "x": "„Man sieht die Donau und die Altstadt.“ – die Donau, die Altstadt: both feminine."
+     },
+     {
+      "q": "What is not included?",
+      "o": [
+       "A parking space",
+       "A cellar",
+       "A bike room"
+      ],
+      "a": 0,
+      "x": "„Ein Parkplatz ist leider nicht dabei.“ – der Parkplatz → ein Parkplatz; das Auto → kein Auto."
+     },
+     {
+      "q": "How much are the running costs?",
+      "o": [
+       "About 120 euros",
+       "Three months' rent",
+       "About 1,200 euros"
+      ],
+      "a": 0,
+      "x": "„dass die Betriebskosten ungefähr hundertzwanzig Euro sind“ – dass-clause: the verb goes to the end. die Betriebskosten only exists in the plural."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Termin bei Doktor Hofer (längerer Text)",
+    "txt": [
+     "Lukas ist krank. Er hat Fieber und Halsweh, und der Kopf tut weh. Um acht Uhr ruft er bei Doktor Hofer an. Die Ordination ist schon offen, aber das Telefon ist besetzt. Lukas wartet zehn Minuten und probiert es noch einmal.",
+     "Jetzt meldet sich die Assistentin: „Ordination Doktor Hofer, Grüß Gott!“ Lukas erklärt das Problem. Die Assistentin fragt: „Haben Sie die E-Card?“ – „Ja, natürlich.“ – „Gut. Heute ist leider kein Termin mehr frei. Aber Sie können um elf Uhr kommen. Dann müssen Sie allerdings warten.“",
+     "Um elf Uhr ist das Wartezimmer voll. Ein Kind weint, ein Mann hustet, und eine Frau liest eine Zeitschrift. Lukas wartet fast eine Stunde. Dann ruft die Assistentin: „Herr Bauer, bitte!“",
+     "Frau Doktor Hofer ist sehr freundlich. Sie hört die Lunge ab und schaut den Hals an. „Das ist eine Grippe“, sagt sie. „Sie brauchen ein Medikament und viel Ruhe.“ Lukas bekommt ein Rezept und eine Krankmeldung für drei Tage. Die Apotheke ist gleich nebenan. Lukas ist froh: Morgen muss er nicht arbeiten, und er kann schlafen."
+    ],
+    "qs": [
+     {
+      "q": "Why does Lukas call a second time?",
+      "o": [
+       "The phone is busy",
+       "The practice is closed",
+       "He has the wrong number"
+      ],
+      "a": 0,
+      "x": "„Die Ordination ist schon offen, aber das Telefon ist besetzt.“ – die Ordination (Austria) = doctor's practice; Germany: die Praxis."
+     },
+     {
+      "q": "What does the assistant ask?",
+      "o": [
+       "Whether he has his e-card",
+       "Whether he has a fever",
+       "When he was born"
+      ],
+      "a": 0,
+      "x": "„Haben Sie die E-Card?“ – die E-Card (Austria) = health-insurance card; Germany: die Gesundheitskarte."
+     },
+     {
+      "q": "What does the assistant say about today?",
+      "o": [
+       "No appointment is free, but he can come at eleven and wait",
+       "He can come at eight",
+       "The doctor is on holiday"
+      ],
+      "a": 0,
+      "x": "„Heute ist leider kein Termin mehr frei.“ – der Termin → kein Termin (masculine, nominative)."
+     },
+     {
+      "q": "Who is in the waiting room?",
+      "o": [
+       "A child, a man and a woman",
+       "Only an old man",
+       "Nobody"
+      ],
+      "a": 0,
+      "x": "„Ein Kind weint, ein Mann hustet, und eine Frau liest eine Zeitschrift.“ – das Kind → ein Kind, der Mann → ein Mann, die Frau → eine Frau."
+     },
+     {
+      "q": "What does Lukas get?",
+      "o": [
+       "A prescription and a sick note for three days",
+       "Only a prescription",
+       "An appointment for next week"
+      ],
+      "a": 0,
+      "x": "„Lukas bekommt ein Rezept und eine Krankmeldung“ – das Rezept → ein Rezept; die Krankmeldung → eine Krankmeldung."
+     }
+    ]
    }
   ],
   "steps": [
@@ -11483,7 +11607,9 @@
      128,
      129,
      130,
-     131
+     131,
+     132,
+     133
     ]
    }
   ]
@@ -12994,6 +13120,130 @@
     ],
     "a": 0,
     "x": "Feminine measure words take the plural after a number: zwei Flaschen. Kilo, Liter, Stück stay singular."
+   },
+   {
+    "t": "les",
+    "q": "Flohmarkt in Wels (längerer Text)",
+    "txt": [
+     "Samstags gibt es in Wels einen Flohmarkt. Elena und Paul haben viele Sachen zu Hause: Bücher, Teller, Gläser, Spiele und zwei Lampen. Die Sachen brauchen sie nicht mehr. Um sechs Uhr früh fahren sie los. Der Platz für den Tisch kostet zehn Euro.",
+     "Elena schreibt Preise auf Zettel: Ein Buch kostet zwei Euro, ein Glas einen Euro, und die Lampen kosten zwölf Euro pro Stück. Paul ist skeptisch: „Zwölf Euro? Das ist zu viel.“ Elena lacht: „Wir haben keine Ahnung. Wir probieren es einfach.“",
+     "Um neun Uhr kommen schon viele Leute. Eine Frau kauft drei Bücher und vier Gläser. Ein Student fragt: „Was kosten die Spiele?“ – „Fünf Euro pro Stück.“ Er nimmt zwei Stück und zahlt zehn Euro. Ein Mann will eine Lampe, aber er sagt: „Acht Euro, nicht zwölf.“ Elena sagt Ja.",
+     "Bis eins kommen noch viele Kunden. Um eins ist der Flohmarkt aus. Elena zählt das Geld: dreiundsechzig Euro! Nur ein Teller und zwei Bücher sind noch da. Paul ist zufrieden: „Super! Und heute zahle ich das Mittagessen.“"
+    ],
+    "qs": [
+     {
+      "q": "What do Elena and Paul sell?",
+      "o": [
+       "Books, plates, glasses, games and two lamps",
+       "Clothes and shoes",
+       "Furniture"
+      ],
+      "a": 0,
+      "x": "„Bücher, Teller, Gläser, Spiele und zwei Lampen“ – plural: das Buch → die Bücher, das Glas → die Gläser, der Teller → die Teller."
+     },
+     {
+      "q": "What does Paul think about the price of the lamps?",
+      "o": [
+       "Twelve euros is too much",
+       "It is too cheap",
+       "It is fine"
+      ],
+      "a": 0,
+      "x": "„Zwölf Euro? Das ist zu viel.“ – die Lampe → die Lampen: feminine nouns ending in -e add -n."
+     },
+     {
+      "q": "What does the student buy?",
+      "o": [
+       "Two games for ten euros",
+       "Three books",
+       "A lamp for eight euros"
+      ],
+      "a": 0,
+      "x": "„Er nimmt zwei Stück und zahlt zehn Euro.“ – das Stück stays singular after a number: zwei Stück."
+     },
+     {
+      "q": "How much does the man pay for a lamp?",
+      "o": [
+       "Eight euros",
+       "Twelve euros",
+       "Ten euros"
+      ],
+      "a": 0,
+      "x": "„Acht Euro, nicht zwölf.“ – der Euro has no plural ending after numbers: acht Euro."
+     },
+     {
+      "q": "What is left at one o'clock?",
+      "o": [
+       "One plate and two books",
+       "Nothing",
+       "Two lamps"
+      ],
+      "a": 0,
+      "x": "„Nur ein Teller und zwei Bücher sind noch da.“ – der Teller, die Teller: many nouns ending in -er have no plural ending."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Marillenknödel (längerer Text)",
+    "txt": [
+     "Es ist Juli. Lisa besucht Oma Rosa in Krems. Die Marillen sind jetzt reif, und Oma Rosa macht heute Marillenknödel. Lisa will das Rezept lernen, denn Oma Rosa kocht die Knödel einfach ausgezeichnet.",
+     "Zuerst gehen sie einkaufen. Oma Rosa hat eine Liste: ein Kilo Marillen, fünfhundert Gramm Topfen, zwei Eier, zehn Deka Butter und zwanzig Deka Mehl. Außerdem braucht man Zucker und Semmelbrösel. Die Verkäuferin fragt: „Brauchen Sie ein Sackerl?“ – „Nein, danke, wir haben zwei Taschen dabei.“",
+     "Dann kochen sie. Lisa macht den Teig: Topfen, Eier, Butter und Mehl. Oma Rosa wäscht die Marillen. Ein Kilo sind ungefähr zwanzig Marillen. Für zwanzig Knödel braucht man auch zwanzig Stück Würfelzucker. Das ist das Geheimnis von Oma Rosa.",
+     "Die Knödel kochen zehn Minuten in Wasser. Dann kommen Butter, Semmelbrösel und Zucker dazu. Um sechs Uhr kommen Onkel Franz und Tante Gerti. Alle essen, und Onkel Franz isst sechs Stück! Lisa ist stolz: „Jetzt kann ich die Knödel auch zu Hause machen.“ Oma Rosa lacht: „Aber nur mit Marillen aus Krems!“"
+    ],
+    "qs": [
+     {
+      "q": "Why does Oma Rosa make apricot dumplings now?",
+      "o": [
+       "The apricots are ripe in July",
+       "It is her birthday",
+       "Lisa is ill"
+      ],
+      "a": 0,
+      "x": "„Die Marillen sind jetzt reif.“ – die Marille (Austria) = apricot; Germany: die Aprikose. Plural: die Marillen."
+     },
+     {
+      "q": "How much butter is on the list?",
+      "o": [
+       "Ten decagrams (100 g)",
+       "One kilo",
+       "Twenty decagrams"
+      ],
+      "a": 0,
+      "x": "„zehn Deka Butter“ – das Deka (Austria) = 10 grams; Germany: 100 Gramm. Measure words stay singular after numbers."
+     },
+     {
+      "q": "How many apricots are in one kilo?",
+      "o": [
+       "About twenty",
+       "About ten",
+       "About fifty"
+      ],
+      "a": 0,
+      "x": "„Ein Kilo sind ungefähr zwanzig Marillen.“ – das Kilo stays singular after numbers: zwei Kilo."
+     },
+     {
+      "q": "What does Lisa make?",
+      "o": [
+       "The dough",
+       "The shopping list",
+       "The coffee"
+      ],
+      "a": 0,
+      "x": "„Lisa macht den Teig: Topfen, Eier, Butter und Mehl.“ – der Topfen (Austria) = quark; Germany: der Quark. das Ei → die Eier."
+     },
+     {
+      "q": "How many dumplings does Onkel Franz eat?",
+      "o": [
+       "Six",
+       "Two",
+       "Twenty"
+      ],
+      "a": 0,
+      "x": "„Onkel Franz isst sechs Stück!“ – das Stück: zwei Stück, sechs Stück – no plural ending after numbers."
+     }
+    ]
    }
   ],
   "th": "<p class=\"rule\"><b>The most important things</b></p><ul><li>In the plural the article is <b>die</b> for all three genders (Nominativ and Akkusativ): <i>der Markt → die Märkte</i>.</li><li>There are five plural types. Learn every noun with its plural: <i>der Markt, die Märkte</i>.</li><li>Almost all feminine nouns: <b>-n / -en</b>.</li><li>After a number, most measure words stay singular: <i>zwei Kilo, zwanzig Deka</i>, <i>drei Stück</i>.</li></ul><p class=\"tip\"><b>Words used here</b></p><ul><li><b>¨</b> = the vowel gets an umlaut: <i>a → ä, o → ö, u → ü</i> – <i>der Markt → die Märkte</i>.</li></ul><h3>1. Overview: five plural types</h3><table><tr><th>Type</th><th>Examples</th><th>Typical for</th></tr><tr><td>-e / ¨-e</td><td>der Tag → die Tage, der Markt → die Märkte</td><td>many masculine nouns</td></tr><tr><td>-n / -en</td><td>die Zwiebel → die Zwiebeln, die Packung → die Packungen, der Kunde → die Kunden</td><td>almost all feminine nouns; masculine nouns in -e, -ent, -ant, -ist (der Student → die Studenten)</td></tr><tr><td>-er / ¨-er</td><td>das Ei → die Eier, das Buch → die Bücher</td><td>many short neuter nouns</td></tr><tr><td>no ending / ¨</td><td>der Paradeiser → die Paradeiser, der Erdapfel → die Erdäpfel</td><td>masculine and neuter nouns in -er, -el, -en, -chen, -erl</td></tr><tr><td>-s</td><td>das Auto → die Autos, das Kino → die Kinos</td><td>words ending in -a, -i, -o, -u, many foreign words</td></tr></table><ul><li>The type „no ending / ¨“ is only for <b>masculine and neuter</b> nouns. Feminine nouns in <i>-el</i> or <i>-er</i> take <i>-n</i>: <i>die Zwiebel → die Zwiebeln, die Semmel → die Semmeln, die Nummer → die Nummern</i>. Exceptions: <i>die Mutter → die Mütter, die Tochter → die Töchter</i>.</li><li>Women in <i>-in</i> double the n: <i>die Lehrerin → die Lehrerinnen, die Kassierin → die Kassierinnen</i>.</li><li>Nouns in <i>-nis</i> double the s: <i>das Ergebnis → die Ergebnisse, das Zeugnis → die Zeugnisse</i>.</li><li>Some words in <i>-a</i> are special: <i>die Kassa → die Kassen</i> (section 2).</li></ul><h3>2. Special plurals</h3><table><tr><th>Singular</th><th>Plural</th></tr><tr><td>die Kassa</td><td>die Kassen</td></tr><tr><td>das Museum</td><td>die Museen</td></tr><tr><td>das Zentrum</td><td>die Zentren</td></tr><tr><td>das Konto</td><td>die Konten (rarely: die Kontos)</td></tr><tr><td>die Wurst</td><td>die Würste</td></tr><tr><td>das Sackerl</td><td>die Sackerl or die Sackerln</td></tr></table><ul><li>Most nouns in <i>-um</i>: <i>-um → -en</i>: <i>das Museum → die Museen, das Zentrum → die Zentren</i>.</li><li><i>die Kassa → die Kassen</i> (not <i>Kassas</i>).</li><li><i>das Konto → die Konten</i> (rarely <i>Kontos</i>) – not like <i>das Auto → die Autos</i>.</li><li>A few feminine nouns take <i>¨-e</i>: <i>die Wurst → die Würste, die Hand → die Hände</i>.</li><li>Some nouns have <b>no plural</b>: <i>die Milch, das Geld</i> – <i>zwei Liter Milch</i>, not <i>zwei Milche</i>.</li><li>Some nouns are <b>only plural</b>: <i>die Leute, die Eltern, die Ferien</i>.</li></ul><h3>3. Plural and articles</h3><ul><li>The article is <i>die</i> for all three genders (Nominativ and Akkusativ): <i>der Markt → die Märkte</i>.</li><li>No plural of <i>ein</i>: <i>Das sind Erdäpfel.</i></li><li><i>kein</i> in the plural: <i>keine</i> – <i>Es gibt keine Semmeln.</i></li><li><i>no … any more</i> = <i>kein … mehr</i>: <i>Es gibt keine Eier mehr. Es gibt keine Semmeln mehr, aber es gibt noch Brot.</i></li></ul><p class=\"tip\">Later – topic d35: in the Dativ the plural article is <i>den</i> and the noun gets -n: <i>mit den Kindern</i>.</p><h3>4. Numbers and measure words</h3><ul><li>After a number, <b>Kilo, Deka, Gramm, Liter, Stück, Glas</b> stay singular: <i>zwei Kilo Erdäpfel, zwanzig Deka Schinken, drei Stück, zwei Liter Milch</i>. <i>das Deka</i> = 10 grams (Austria; Germany: 10 Gramm).</li><li>Feminine measure words take the plural: <i>zwei <b>Flaschen</b> Wasser, zwei <b>Tassen</b> Kaffee, drei <b>Packungen</b> Reis</i>.</li><li><i>Stück</i> as a measure word stays singular: <i>drei Stück Kuchen</i>. <i>die Stücke</i> = separate pieces: <i>Die Torte hat zwölf Stücke.</i></li><li><i>Glas</i>: <i>zwei Glas Wein</i> – <i>zwei Gläser Wein</i> is also correct.</li><li>Money too: <i>zwei Euro, fünfzig Cent</i> (not: zwei Euros).</li><li>The thing you buy is plural if you can count it: <i>zwei Kilo Erdäpfel</i> – but <i>zwei Liter Milch</i>.</li></ul><p class=\"tip\">⚠ <b>Watch out</b></p><table><tr><th>✗ wrong</th><th>✓ correct</th></tr><tr><td>die Zwiebele</td><td>die Zwiebeln</td></tr><tr><td>die Eis</td><td>die Eier</td></tr><tr><td>zwei Kilos Erdäpfel</td><td>zwei Kilo Erdäpfel</td></tr><tr><td>die Erdapfels</td><td>die Erdäpfel</td></tr><tr><td>die Lehrerinen</td><td>die Lehrerinnen</td></tr><tr><td>zwei Euros</td><td>zwei Euro</td></tr></table><p class=\"tip\">🇦🇹 <b>Austria</b></p><table><tr><th>Austria</th><th>Germany</th></tr><tr><td>das Deka, die Deka</td><td>10 Gramm</td></tr><tr><td>die Kassa, die Kassen</td><td>die Kasse, die Kassen</td></tr><tr><td>das Sackerl, die Sackerl / die Sackerln</td><td>die Tüte, die Tüten</td></tr><tr><td>die Kassierin, die Kassierinnen</td><td>die Kassiererin, die Kassiererinnen</td></tr><tr><td>das Kuvert, die Kuverts</td><td>der Umschlag, die Umschläge</td></tr><tr><td>der Paradeiser, die Paradeiser</td><td>die Tomate, die Tomaten</td></tr><tr><td>der Erdapfel, die Erdäpfel</td><td>die Kartoffel, die Kartoffeln</td></tr></table><ul><li>Wine is often ordered as <i>ein Viertel</i> (¼ litre) or <i>ein Achtel</i> (⅛ litre): <i>Ein Viertel Weißwein, bitte.</i> Plural: <i>zwei Viertel</i>.</li></ul>",
@@ -13074,7 +13324,9 @@
      94,
      95,
      96,
-     97
+     97,
+     98,
+     99
     ]
    }
   ]
@@ -14526,6 +14778,192 @@
      "Die Schule meiner Tochter ist das."
     ],
     "de": "That's my daughter's school."
+   },
+   {
+    "t": "les",
+    "q": "Wo ist der Schlüssel? (längerer Text)",
+    "txt": [
+     "Florian wohnt in Salzburg und arbeitet bei einer Versicherung. Am Dienstag um sieben Uhr steht er vor der Tür und sucht den Schlüssel. Er ist nicht in der Jackentasche und auch nicht in der Hosentasche. Der Bus fährt um sieben Uhr zehn!",
+     "Florian geht zurück in die Wohnung. Er schaut auf den Tisch in der Küche. Dort liegen nur die Zeitung und ein Teller. Dann sucht er im Bad, aber neben dem Waschbecken ist nichts. Er schaut sogar unter das Sofa und hinter den Kasten im Vorzimmer.",
+     "Seine Freundin Marlene ruft aus dem Schlafzimmer: „Hast du schon in der Sporttasche geschaut? Gestern bist du doch im Fitnessstudio gewesen.“ Florian öffnet die Sporttasche. Unter dem Handtuch liegt der Schlüssel!",
+     "Jetzt ist es schon Viertel nach sieben. Florian läuft zur Haltestelle, aber der Bus ist weg. Er holt das Fahrrad aus dem Keller und fährt mit dem Rad ins Büro. Am Abend schraubt er einen Haken an die Wand neben der Tür. Ab heute hängt der Schlüssel immer dort."
+    ],
+    "qs": [
+     {
+      "q": "Where does Florian look first?",
+      "o": [
+       "In his jacket and trouser pockets",
+       "Under the sofa",
+       "In the sports bag"
+      ],
+      "a": 0,
+      "x": "„Er ist nicht in der Jackentasche“ – in + Dativ (wo?): die Jackentasche → in der Jackentasche."
+     },
+     {
+      "q": "What is on the kitchen table?",
+      "o": [
+       "Only the newspaper and a plate",
+       "The key",
+       "The sports bag"
+      ],
+      "a": 0,
+      "x": "„Er schaut auf den Tisch in der Küche. Dort liegen nur die Zeitung und ein Teller.“ – schauen auf + Akkusativ (wohin?); in der Küche answers wo? → Dativ."
+     },
+     {
+      "q": "Where does he look in the hall?",
+      "o": [
+       "Behind the wardrobe",
+       "In the cellar",
+       "Under the bed"
+      ],
+      "a": 0,
+      "x": "„hinter den Kasten im Vorzimmer“ – hinter + Akkusativ (wohin?). der Kasten (Austria) = wardrobe, cupboard; Germany: der Schrank. das Vorzimmer (Austria) = hall; Germany: der Flur."
+     },
+     {
+      "q": "Where is the key?",
+      "o": [
+       "In the sports bag, under the towel",
+       "Next to the washbasin",
+       "On the kitchen table"
+      ],
+      "a": 0,
+      "x": "„Unter dem Handtuch liegt der Schlüssel!“ – liegen (wo?) → unter + Dativ: das Handtuch → unter dem Handtuch."
+     },
+     {
+      "q": "How does Florian get to the office?",
+      "o": [
+       "By bike",
+       "By bus",
+       "On foot"
+      ],
+      "a": 0,
+      "x": "„fährt mit dem Rad ins Büro“ – mit + Dativ: das Rad → mit dem Rad; ins = in das (wohin? → Akkusativ)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Beim Friseur (längerer Text)",
+    "txt": [
+     "Sandra hat am Freitag einen Termin beim Friseur in Innsbruck. Am Samstag ist die Taufe ihres Neffen, und sie will gut aussehen. Der Salon liegt gegenüber dem Bahnhof, neben einer Apotheke.",
+     "Die Friseurin heißt Frau Leitner. Sie bringt Sandra einen Kaffee und fragt: „Was darf es sein?“ Sandra zeigt ihr ein Foto auf dem Handy. „Nur die Spitzen, bitte. Und vielleicht eine Farbe?“ Frau Leitner schaut das Foto an und nickt.",
+     "Zuerst wäscht Frau Leitner die Haare. Dann schneidet sie die Spitzen und macht die Farbe. Bei der Arbeit erzählt sie von ihrem Urlaub in Kroatien. Sandra hört ihr zu und lacht. Die Zeit vergeht schnell.",
+     "Nach einer Stunde ist Sandra fertig. Sie schaut in den Spiegel: Die Frisur gefällt ihr sehr gut! Die Rechnung macht fünfundsechzig Euro. Sandra zahlt mit der Bankomatkarte und gibt der Friseurin fünf Euro Trinkgeld. Wegen des Regens nimmt sie ein Taxi nach Hause – die Frisur soll ja bis Samstag halten."
+    ],
+    "qs": [
+     {
+      "q": "Why does Sandra go to the hairdresser?",
+      "o": [
+       "Her nephew's christening is on Saturday",
+       "She has a job interview",
+       "It is her birthday"
+      ],
+      "a": 0,
+      "x": "„die Taufe ihres Neffen“ – Genitiv of an n-noun: der Neffe → des Neffen."
+     },
+     {
+      "q": "Where is the salon?",
+      "o": [
+       "Opposite the station, next to a pharmacy",
+       "Next to the station, opposite a bank",
+       "Behind the church"
+      ],
+      "a": 0,
+      "x": "„gegenüber dem Bahnhof, neben einer Apotheke“ – gegenüber + Dativ; neben + Dativ (wo?)."
+     },
+     {
+      "q": "What does Sandra show Frau Leitner?",
+      "o": [
+       "A photo on her phone",
+       "A magazine",
+       "Her old hairstyle"
+      ],
+      "a": 0,
+      "x": "„Sandra zeigt ihr ein Foto auf dem Handy.“ – zeigen: the person is in the Dativ (ihr), the thing in the Akkusativ (ein Foto)."
+     },
+     {
+      "q": "What does Frau Leitner talk about?",
+      "o": [
+       "Her holiday in Croatia",
+       "Her children",
+       "The weather"
+      ],
+      "a": 0,
+      "x": "„Bei der Arbeit erzählt sie von ihrem Urlaub“ – bei + Dativ: die Arbeit → bei der Arbeit; von + Dativ: ihr Urlaub → von ihrem Urlaub."
+     },
+     {
+      "q": "Why does Sandra take a taxi home?",
+      "o": [
+       "Because of the rain",
+       "Because it is late",
+       "Because the bus is not running"
+      ],
+      "a": 0,
+      "x": "„Wegen des Regens nimmt sie ein Taxi nach Hause.“ – wegen + Genitiv: der Regen → des Regens."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Der Geburtstag des Großvaters (längerer Text)",
+    "txt": [
+     "Am Sonntag ist der Geburtstag des Großvaters: Opa Josef ist dann achtzig Jahre alt. Die Familie feiert in einem Gasthaus in Grinzing, am Stadtrand von Wien. Clara ist die Enkelin des Opas und organisiert das Fest.",
+     "Wegen des Wetters ist Clara nervös. Die Sonne scheint, aber am Nachmittag kann es regnen. Deshalb reserviert sie zwei Tische: einen im Gastgarten und einen in der Gaststube. Die Wirtin sagt: „Kein Problem.“",
+     "Um zwölf Uhr sitzen alle im Gastgarten unter einem Baum. Opa Josef bekommt Geschenke: ein Buch über Wien, einen Wein von seinem Sohn und ein Fotoalbum von Clara. Im Album sind Fotos aus der Jugend des Opas.",
+     "Beim Essen hält Clara eine Rede. Sie erzählt von der Hochzeit der Großeltern und von Oma Anna. Statt eines Kuchens bringt die Wirtin eine Sachertorte, und alle singen. Um vier Uhr regnet es wirklich. Alle gehen schnell in die Gaststube. Opa Josef lacht: „Clara, du denkst einfach an alles!“"
+    ],
+    "qs": [
+     {
+      "q": "How old is Opa Josef?",
+      "o": [
+       "Eighty",
+       "Seventy",
+       "Ninety"
+      ],
+      "a": 0,
+      "x": "„der Geburtstag des Großvaters“ – Genitiv: der Großvater → des Großvaters."
+     },
+     {
+      "q": "Why does Clara reserve two tables?",
+      "o": [
+       "Because of the weather – it might rain",
+       "Because the family is very big",
+       "Because the garden is closed"
+      ],
+      "a": 0,
+      "x": "„Wegen des Wetters ist Clara nervös.“ – wegen + Genitiv: das Wetter → des Wetters. der Gastgarten (Austria) = outdoor seating of a restaurant; Germany: der Biergarten, die Terrasse."
+     },
+     {
+      "q": "What is in the photo album?",
+      "o": [
+       "Photos from Opa's youth",
+       "Photos of the wedding",
+       "Photos of Vienna"
+      ],
+      "a": 0,
+      "x": "„Fotos aus der Jugend des Opas“ – aus + Dativ (der Jugend), then Genitiv: der Opa → des Opas."
+     },
+     {
+      "q": "What does the landlady bring instead of a cake?",
+      "o": [
+       "A Sachertorte",
+       "Pancakes",
+       "Ice cream"
+      ],
+      "a": 0,
+      "x": "„Statt eines Kuchens bringt die Wirtin eine Sachertorte.“ – statt + Genitiv: ein Kuchen → eines Kuchens."
+     },
+     {
+      "q": "What happens at four o'clock?",
+      "o": [
+       "It really rains, and everyone goes inside",
+       "Opa Josef goes home",
+       "Clara gives a speech"
+      ],
+      "a": 0,
+      "x": "„Alle gehen schnell in die Gaststube.“ – in + Akkusativ (wohin?): die Gaststube → in die Gaststube."
+     }
+    ]
    }
   ],
   "steps": [
@@ -14653,7 +15091,10 @@
      76,
      81,
      82,
-     83
+     83,
+     84,
+     85,
+     86
     ]
    }
   ]
@@ -17128,6 +17569,130 @@
       "a": 0
      }
     ]
+   },
+   {
+    "t": "les",
+    "q": "Ein Fahrrad für Martin (längerer Text)",
+    "txt": [
+     "Martin wohnt seit März in Klagenfurt. Er fährt jeden Tag mit dem Bus in die Arbeit, aber der Bus ist oft voll. Jetzt will er ein Fahrrad kaufen. Am Samstag geht er mit seiner Kollegin Petra in ein Fahrradgeschäft.",
+     "Der Verkäufer kennt die Räder gut. „Suchen Sie ein Stadtrad oder ein Mountainbike?“, fragt er. Martin braucht kein Mountainbike. Er sucht ein Rad für die Stadt. Der Verkäufer zeigt ihm ein Modell in Blau. Es kostet sechshundert Euro. Das findet Martin zu teuer.",
+     "Dann sieht Martin ein Rad in Grau. Es kostet nur vierhundertfünfzig Euro. Martin macht eine Probefahrt hinter dem Geschäft. Das Rad fährt gut, und er nimmt es. Es hat allerdings keine Lampe.",
+     "Martin braucht also noch mehr: einen Helm, ein Schloss und eine Lampe für den Abend. Petra fragt: „Und hast du schon eine Klingel?“ Der Verkäufer lacht: „Die Klingel ist schon dabei.“ Martin zahlt alles an der Kassa. Am Montag fährt er schon mit dem Rad in die Arbeit. Den Bus braucht er jetzt nicht mehr."
+    ],
+    "qs": [
+     {
+      "q": "Why does Martin want a bike?",
+      "o": [
+       "The bus is often full",
+       "He wants to do more sport",
+       "His car is broken"
+      ],
+      "a": 0,
+      "x": "„Jetzt will er ein Fahrrad kaufen.“ – kaufen + Akkusativ: das Fahrrad → ein Fahrrad (neuter: same as the nominative)."
+     },
+     {
+      "q": "What kind of bike does Martin need?",
+      "o": [
+       "A bike for the city",
+       "A mountain bike",
+       "An electric bike"
+      ],
+      "a": 0,
+      "x": "„Martin braucht kein Mountainbike. Er sucht ein Rad für die Stadt.“ – für + Akkusativ: die Stadt → für die Stadt."
+     },
+     {
+      "q": "Why doesn't he take the blue bike?",
+      "o": [
+       "It is too expensive",
+       "It is too small",
+       "It is broken"
+      ],
+      "a": 0,
+      "x": "„Das findet Martin zu teuer.“ – finden + Akkusativ: here the object (das) comes first, the subject (Martin) after the verb."
+     },
+     {
+      "q": "What else does Martin buy?",
+      "o": [
+       "A helmet, a lock and a light",
+       "A bag and a pump",
+       "Only a helmet"
+      ],
+      "a": 0,
+      "x": "„einen Helm, ein Schloss und eine Lampe“ – Akkusativ: der Helm → einen Helm; only masculine nouns change."
+     },
+     {
+      "q": "What does Martin no longer need?",
+      "o": [
+       "The bus",
+       "The bike",
+       "The helmet"
+      ],
+      "a": 0,
+      "x": "„Den Bus braucht er jetzt nicht mehr.“ – der Bus → den Bus. die Kassa (Austria) = till, checkout; Germany: die Kasse."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Wochenende auf der Hütte (längerer Text)",
+    "txt": [
+     "Clemens und Nina planen ein Wochenende auf einer Berghütte in Tirol. Die Hütte hat keinen Strom und keine Dusche. Es gibt auch keinen Handyempfang. Deshalb schreibt Nina eine Packliste.",
+     "Clemens nimmt den Rucksack und packt: einen Schlafsack, eine Taschenlampe, eine Haube und zwei Paar Socken. Nina packt die Jause ein: Brot, Käse, ein Stück Speck und zwei Äpfel. Außerdem nimmt sie Tee in einer Thermoskanne mit.",
+     "Am Freitag fahren sie mit dem Zug nach Kitzbühel. Dann gehen sie drei Stunden zu Fuß bergauf. Auf der Hütte begrüßt sie der Hüttenwirt. Er hat einen Bart und einen Hund. „Habt ihr Patschen dabei?“, fragt er. Oje – Clemens hat die Patschen vergessen!",
+     "Der Wirt bringt Clemens ein Paar Patschen. Am Abend essen sie einen Kaiserschmarrn und trinken einen Tee. Draußen ist es kalt, aber die Aussicht ist wunderbar: Sie sehen den Mond und die Berge. Nina sagt: „Ich brauche keinen Fernseher und kein Handy. Ich brauche nur diesen Blick.“"
+    ],
+    "qs": [
+     {
+      "q": "Why does Nina write a packing list?",
+      "o": [
+       "The hut has no electricity and no shower",
+       "They always forget things",
+       "Clemens asks for it"
+      ],
+      "a": 0,
+      "x": "„Die Hütte hat keinen Strom und keine Dusche.“ – haben + Akkusativ: der Strom → keinen Strom."
+     },
+     {
+      "q": "What does Clemens pack?",
+      "o": [
+       "A sleeping bag, a torch, a woolly hat and socks",
+       "Bread and cheese",
+       "A tent and a stove"
+      ],
+      "a": 0,
+      "x": "„einen Schlafsack, eine Taschenlampe, eine Haube“ – der Schlafsack → einen Schlafsack. die Haube (Austria) = woolly hat; Germany: die Mütze."
+     },
+     {
+      "q": "What does Nina pack?",
+      "o": [
+       "The food for the trip: bread, cheese, bacon and apples",
+       "The sleeping bags",
+       "The map"
+      ],
+      "a": 0,
+      "x": "„Nina packt die Jause ein“ – die Jause (Austria) = snack, light meal; Germany: die Brotzeit, der Imbiss. einpacken → packt … ein."
+     },
+     {
+      "q": "What has Clemens forgotten?",
+      "o": [
+       "His slippers",
+       "His walking boots",
+       "His phone"
+      ],
+      "a": 0,
+      "x": "„Clemens hat die Patschen vergessen!“ – die Patschen (Austria, plural) = slippers; Germany: die Hausschuhe."
+     },
+     {
+      "q": "What does Nina say she needs?",
+      "o": [
+       "Only this view",
+       "A TV",
+       "A phone"
+      ],
+      "a": 0,
+      "x": "„Ich brauche keinen Fernseher und kein Handy.“ – brauchen + Akkusativ: der Fernseher → keinen Fernseher; das Handy → kein Handy."
+     }
+    ]
    }
   ],
   "steps": [
@@ -17217,7 +17782,9 @@
      111,
      112,
      113,
-     136
+     136,
+     137,
+     138
     ]
    }
   ]
@@ -18778,6 +19345,130 @@
      "Der Apotheker empfiehlt dem Herrn eine Creme."
     ],
     "x": "empfehlen: person in the Dativ; der Herr is an n-noun: dem Herrn."
+   },
+   {
+    "t": "les",
+    "q": "Im Kleidergeschäft (längerer Text)",
+    "txt": [
+     "Theresa braucht ein Gewand für die Hochzeit ihrer Freundin Katharina. Am Samstag fährt sie nach Bregenz und geht in ein Kleidergeschäft in der Altstadt. Eine Verkäuferin kommt zu ihr und fragt: „Kann ich Ihnen helfen?“",
+     "Theresa erklärt ihr, dass sie ein Kleid sucht. Die Verkäuferin zeigt ihr drei Kleider. Das Kleid in Rot gefällt Theresa sehr, aber es passt ihr nicht: Es ist zu eng. Das Kleid in Grün ist zu lang.",
+     "Dann probiert sie ein Kleid in Dunkelblau. Es passt ihr perfekt, und die Farbe steht ihr gut. Die Verkäuferin sagt: „Das Kleid steht Ihnen ausgezeichnet!“ Theresa schickt ihrer Schwester ein Foto. Die Schwester antwortet sofort: „Wunderschön! Das musst du kaufen!“",
+     "Das Kleid kostet hundertzwanzig Euro. Das ist nicht billig, aber Theresa kauft es. Zum Kleid fehlen ihr noch Schuhe. Die Verkäuferin empfiehlt ihr ein Schuhgeschäft gegenüber der Kirche. Dort findet Theresa ein Paar Schuhe, und sie gefallen ihr sofort. Am Abend zeigt sie ihrem Freund das Gewand. Er sagt nur: „Das sieht super aus!“"
+    ],
+    "qs": [
+     {
+      "q": "Why does Theresa need new clothes?",
+      "o": [
+       "For her friend's wedding",
+       "For a job interview",
+       "For a ball"
+      ],
+      "a": 0,
+      "x": "„ein Gewand für die Hochzeit ihrer Freundin“ – das Gewand (Austria) = clothes, outfit; Germany: die Kleidung."
+     },
+     {
+      "q": "What does the shop assistant ask?",
+      "o": [
+       "Whether she can help her",
+       "Whether she has a customer card",
+       "What size she needs"
+      ],
+      "a": 0,
+      "x": "„Kann ich Ihnen helfen?“ – helfen + Dativ: Sie → Ihnen."
+     },
+     {
+      "q": "What is the problem with the red dress?",
+      "o": [
+       "It doesn't fit – it is too tight",
+       "It is too long",
+       "It is too expensive"
+      ],
+      "a": 0,
+      "x": "„es passt ihr nicht: Es ist zu eng.“ – passen + Dativ: sie → ihr."
+     },
+     {
+      "q": "Who does Theresa send a photo to?",
+      "o": [
+       "Her sister",
+       "Her friend Katharina",
+       "Her boyfriend"
+      ],
+      "a": 0,
+      "x": "„Theresa schickt ihrer Schwester ein Foto.“ – Dativ = the person (ihrer Schwester), Akkusativ = the thing (ein Foto)."
+     },
+     {
+      "q": "What is still missing?",
+      "o": [
+       "Shoes",
+       "A bag",
+       "A jacket"
+      ],
+      "a": 0,
+      "x": "„Zum Kleid fehlen ihr noch Schuhe.“ – fehlen + Dativ: the person who is missing something is in the Dativ (ihr)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Das Hoffest (längerer Text)",
+    "txt": [
+     "In einem Wohnhaus in St. Pölten feiern die Nachbarn jedes Jahr im Juni ein Hoffest. Heuer organisiert Frau Moser das Fest. Sie schreibt allen Nachbarn eine Einladung und wirft sie in die Postkästen.",
+     "Jeder bringt etwas mit. Herr Steiner bringt seinen Griller und Würstel. Kemal macht einen Salat mit Paradeisern, und seine Frau Leyla backt eine Torte. Die Kinder helfen den Eltern und tragen Tische und Sessel in den Hof.",
+     "Um fünf Uhr ist der Hof voll. Die Würstel schmecken den Kindern besonders gut. Die Torte von Leyla schmeckt allen. Frau Moser gibt den Kindern Saft und Eis, und die Eltern trinken Wein. Herr Steiner erzählt den Gästen Geschichten aus seiner Jugend, und alle lachen.",
+     "Um neun Uhr regnet es plötzlich. Alle helfen Frau Moser beim Aufräumen. Kemal trägt die Tische in den Keller, und die Kinder bringen den Nachbarn die Teller zurück. Frau Moser dankt allen Nachbarn für die Hilfe. „Das machen wir wieder!“"
+    ],
+    "qs": [
+     {
+      "q": "Who organises the party this year?",
+      "o": [
+       "Frau Moser",
+       "Herr Steiner",
+       "Kemal"
+      ],
+      "a": 0,
+      "x": "„Heuer organisiert Frau Moser das Fest.“ – heuer (Austria) = this year; Germany: dieses Jahr."
+     },
+     {
+      "q": "What does Herr Steiner bring?",
+      "o": [
+       "His grill and sausages",
+       "A cake",
+       "A salad"
+      ],
+      "a": 0,
+      "x": "„Herr Steiner bringt seinen Griller und Würstel.“ – der Griller (Austria) = grill, Germany: der Grill; das Würstel (Austria) = small sausage, Germany: das Würstchen."
+     },
+     {
+      "q": "Who especially likes the sausages?",
+      "o": [
+       "The children",
+       "Frau Moser",
+       "Leyla"
+      ],
+      "a": 0,
+      "x": "„Die Würstel schmecken den Kindern besonders gut.“ – Dativ Plural: die Kinder → den Kindern (add -n)."
+     },
+     {
+      "q": "What does Herr Steiner tell the guests?",
+      "o": [
+       "Stories from his youth",
+       "The rules of the house",
+       "The weather forecast"
+      ],
+      "a": 0,
+      "x": "„Herr Steiner erzählt den Gästen Geschichten“ – Dativ Plural: die Gäste → den Gästen."
+     },
+     {
+      "q": "What do the children do at the end?",
+      "o": [
+       "They bring the plates back to the neighbours",
+       "They carry the tables",
+       "They go to bed"
+      ],
+      "a": 0,
+      "x": "„die Kinder bringen den Nachbarn die Teller zurück“ – Dativ Plural: die Nachbarn → den Nachbarn (already ends in -n, no extra -n)."
+     }
+    ]
    }
   ],
   "th": "<p class=\"tip\"><b>Explanation:</b> d35, sections 1, 2, 3, 5 and 8. This topic is for practice: the Dativ.</p><h3>1. Overview: the Dativ – who receives something?</h3><ul><li>All three questions in one sentence: <i>Die Kollegin (wer?) schenkt dem Chef (wem?) einen Gutschein (was?).</i></li><li>The Dativ answers <b>wem?</b> – usually the person who receives something: <i>Wir schenken der Kollegin Blumen.</i></li><li>A few verbs always take the Dativ (the person): <i>helfen, danken, gefallen, gehören, schmecken, passen, gratulieren, antworten, wehtun</i>: <i>Ich helfe dem Nachbarn. Das Gulasch schmeckt dem Gast.</i> (d35, section 5)</li></ul><p class=\"tip\">🇫🇮 <b>For Finnish speakers</b><br>The Dativ often matches your <b>allatiivi (-lle)</b>:<br><i>Annan naapurille kukkia.</i> – <i>Ich gebe <b>der Nachbarin</b> Blumen.</i><br><i>Tämä kuuluu minulle.</i> – <i>Das gehört <b>mir</b>.</i><br><i>Mitä sinulle kuuluu?</i> – <i>Wie geht es <b>dir</b>?</i><br><i>Sopiiko tämä sinulle?</i> – <i>Passt <b>dir</b> das?</i><br>⚠ Not always: <i>auttaa</i> and <i>kiittää</i> take the partitive, but <i>helfen</i> and <i>danken</i> take the Dativ: <i>Autan sinua. – Ich helfe <b>dir</b>.</i> <i>Kiitän sinua. – Ich danke <b>dir</b>.</i><br>⚠ <i>minulla on</i> is not a Dativ: <i>Minulla on auto. – <b>Ich</b> habe ein Auto.</i></p><h3>2. Dativ endings: -m, -r, -m, -n</h3><ul><li><i>dem</i> (masculine) · <i>der</i> (feminine) · <i>dem</i> (neuter) · <i>den</i> (plural) – <i>einem · einer · einem</i>. <i>kein</i> and all possessives the same: <i>keinem Kind, keiner Kollegin, keinen Kindern, unserem Freund, unserer Kollegin</i> (d35, sections 2 and 3).</li><li>der-words too: <i>diesem Freund, welcher Kollegin</i>.</li><li>Verbs with a person (Dativ) and a thing (Akkusativ): <i>schenken, geben, zeigen, bringen, schicken, erklären, überreichen, schreiben, kaufen</i>. Usually the person comes first: <i>Wir schenken der Kollegin einen Gutschein.</i></li></ul><h3>3. Dative plural: + -n</h3><ul><li>In the Dativ plural the noun gets <b>-n</b>: <i>den Kindern, den Freunden</i>.</li><li>No extra -n if the plural already ends in -n or -s: <i>den Kolleginnen, den Autos, den Büros, den Teams</i> (d35, section 2).</li></ul><h3>4. Questions: wer, wen, wem</h3><ul><li><i>Wer?</i> Nominativ – <i>Wen?</i> Akkusativ – <i>Wem?</i> Dativ (d35, section 1).</li><li><i>Wem schenkst du die Blumen? – Der Kollegin.</i> Not: <i>Wen schenkst du …?</i></li></ul><h3>5. Nouns with -n in all cases</h3><ul><li>Some masculine nouns add <i>-n</i> or <i>-en</i> in every form except the Nominativ: <i>dem Kollegen, dem Kunden, dem Nachbarn, dem Studenten, dem Herrn</i> (d35, section 8).</li><li>Careful: <i>den Kollegen</i> can also be the Dativ plural – to the colleagues. More: d35, section 8.</li><li>⚠ <i>Wir geben dem Herrn die Karte.</i> Not: <i>dem Herr</i>.</li></ul><p class=\"tip\">Good to know</p><ul><li>If the thing is a pronoun (<i>es, ihn, sie</i>), it comes before the person: <i>Ich gebe es ihr. Wir zeigen ihn dem Kunden.</i> Pronouns: topic d06.</li></ul>",
@@ -18857,7 +19548,9 @@
      83,
      84,
      85,
-     86
+     86,
+     87,
+     88
     ]
    }
   ]
