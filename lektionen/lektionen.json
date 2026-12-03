@@ -50057,6 +50057,69 @@
      "Der neue [Staubsauger] ist schon kaputt, und die Wohnung ist nicht [sauber]. Wir bringen ihn ins Geschäft zurück. (vacuum cleaner, clean)"
     ],
     "h": "je Kästchen ein Wort"
+   },
+   {
+    "t": "les",
+    "q": "Eine Besichtigung in Innsbruck (längerer Text)",
+    "txt": [
+     "Elif sucht eine Wohnung in Innsbruck. Im Internet findet sie ein Inserat: zwei Zimmer, sechzig Quadratmeter, möbliert, mit Balkon. Die Miete kostet 820 Euro, die Betriebskosten sind schon dabei. Am Donnerstag um fünf Uhr gibt es eine Besichtigung.",
+     "Die Vermieterin, Frau Steiner, wartet schon. Das Haus hat vier Stockwerke, aber leider keinen Lift. Die Wohnung liegt im dritten Stock. Also geht Elif zu Fuß über die Stiege.",
+     "Das Vorzimmer ist klein, aber das Wohnzimmer ist hell und groß. Vom Balkon hat man eine schöne Aussicht auf die Berge. Im Schlafzimmer stehen ein Bett und ein alter Kasten. Das Badezimmer hat eine Dusche, aber keine Badewanne. Die Heizung ist neu, im Winter ist es hier angenehm warm.",
+     "Dann sprechen die zwei über den Mietvertrag. Die Kaution beträgt drei Monatsmieten. Der Müll kommt in den Hof, und die Hausordnung hängt im Erdgeschoß. Den Strom bezahlt Elif extra, sie braucht also einen eigenen Vertrag.",
+     "Elif findet die Wohnung super. Sie möchte am ersten Mai einziehen. Frau Steiner sagt: „Gut, dann machen wir am Montag den Vertrag. Die Übergabe ist am dreißigsten April. Bitte bringen Sie Ihren Ausweis mit!“"
+    ],
+    "qs": [
+     {
+      "q": "Why does Elif go up to the flat on foot?",
+      "o": [
+       "The lift is broken.",
+       "The house has no lift.",
+       "She wants to do some sport."
+      ],
+      "a": 1,
+      "x": "„Das Haus hat vier Stockwerke, aber leider keinen Lift. … Also geht Elif zu Fuß über die Stiege.“ – die Stiege (Austria; Germany: die Treppe)."
+     },
+     {
+      "q": "What is in the bedroom?",
+      "o": [
+       "only a bed",
+       "a bed and a desk",
+       "a bed and an old wardrobe"
+      ],
+      "a": 2,
+      "x": "„Im Schlafzimmer stehen ein Bett und ein alter Kasten.“ – der Kasten (Austria; Germany: der Schrank) = wardrobe."
+     },
+     {
+      "q": "How much is the deposit?",
+      "o": [
+       "three months' rent",
+       "one month's rent",
+       "820 euros"
+      ],
+      "a": 0,
+      "x": "„Die Kaution beträgt drei Monatsmieten.“ 820 euros is the monthly rent (Miete) with Betriebskosten."
+     },
+     {
+      "q": "What does Elif pay extra?",
+      "o": [
+       "the heating",
+       "the electricity",
+       "the rubbish"
+      ],
+      "a": 1,
+      "x": "„Den Strom bezahlt Elif extra, sie braucht also einen eigenen Vertrag.“ – der Strom = electricity."
+     },
+     {
+      "q": "When is the handover of the flat?",
+      "o": [
+       "on 30 April",
+       "on 1 May",
+       "on Monday"
+      ],
+      "a": 0,
+      "x": "„Die Übergabe ist am dreißigsten April.“ Elif wants to move in (einziehen) on 1 May; on Monday they sign the contract."
+     }
+    ]
    }
   ],
   "steps": [
@@ -50117,7 +50180,8 @@
      27,
      28,
      29,
-     34
+     34,
+     40
     ]
    }
   ],
@@ -50795,6 +50859,69 @@
      "Überstunden"
     ],
     "h": "overtime hours – Plural"
+   },
+   {
+    "t": "les",
+    "q": "Ein Vorstellungsgespräch in Linz (längerer Text)",
+    "txt": [
+     "Nina ist achtundzwanzig Jahre alt und wohnt in Linz. Sie hat eine Ausbildung als Bürokauffrau, aber im Moment ist sie arbeitslos. Jeden Tag liest sie Stelleninserate. Am Montag findet sie endlich ein gutes Inserat: Eine Möbelfirma sucht eine Mitarbeiterin im Verkauf.",
+     "Nina schreibt sofort ihre Bewerbung. Sie schickt auch ihren Lebenslauf und zwei Zeugnisse. Drei Tage später ruft die Firma an. Nina hat am Freitag um neun Uhr ein Vorstellungsgespräch!",
+     "Am Freitag ist Nina sehr nervös. Der Chef, Herr Aigner, ist aber sehr freundlich. Er fragt: „Welche Erfahrung haben Sie im Verkauf?“ Nina antwortet: „Ich habe zwei Jahre Erfahrung als Verkäuferin. Ich arbeite gern mit Kunden.“",
+     "Dann spricht Herr Aigner über den Arbeitsvertrag. Die Stelle ist Teilzeit, dreißig Stunden pro Woche. Das Gehalt beträgt 1.900 Euro brutto im Monat. Überstunden gibt es nur selten. Außerdem bekommt Nina fünf Wochen Urlaub im Jahr.",
+     "Am Ende sagt Herr Aigner: „Wir haben noch zwei andere Bewerberinnen. Wir rufen Sie nächste Woche an.“ Am Mittwoch klingelt das Telefon: Nina bekommt die Stelle! Am ersten Juni fängt sie in der Firma an."
+    ],
+    "qs": [
+     {
+      "q": "What is Nina's situation at the beginning?",
+      "o": [
+       "She works part-time.",
+       "She has no job.",
+       "She is still in training."
+      ],
+      "a": 1,
+      "x": "„Sie hat eine Ausbildung als Bürokauffrau, aber im Moment ist sie arbeitslos.“ – arbeitslos = unemployed."
+     },
+     {
+      "q": "What does Nina send with her application?",
+      "o": [
+       "her CV and two certificates",
+       "only her CV",
+       "a photo and her passport"
+      ],
+      "a": 0,
+      "x": "„Sie schickt auch ihren Lebenslauf und zwei Zeugnisse.“ – das Zeugnis = certificate or reference (from a school or employer)."
+     },
+     {
+      "q": "How many hours a week is the job?",
+      "o": [
+       "25",
+       "40",
+       "30"
+      ],
+      "a": 2,
+      "x": "„Die Stelle ist Teilzeit, dreißig Stunden pro Woche.“ – Teilzeit = part-time."
+     },
+     {
+      "q": "What does Herr Aigner say at the end of the interview?",
+      "o": [
+       "The firm will call Nina next week.",
+       "Nina can start tomorrow.",
+       "Nina must come back on Monday."
+      ],
+      "a": 0,
+      "x": "„Wir rufen Sie nächste Woche an.“ – anrufen is separable: Wir rufen Sie … an."
+     },
+     {
+      "q": "When does Nina start her new job?",
+      "o": [
+       "next Wednesday",
+       "on 1 June",
+       "next week"
+      ],
+      "a": 1,
+      "x": "„Am ersten Juni fängt sie in der Firma an.“ On Wednesday the firm only calls her (das Telefon klingelt)."
+     }
+    ]
    }
   ],
   "steps": [
@@ -50853,7 +50980,8 @@
      25,
      26,
      27,
-     31
+     31,
+     36
     ]
    }
   ],
@@ -51495,6 +51623,69 @@
      "Mir tun nach dem Laufen die Beine weh.",
      "Die Beine tun mir nach dem Laufen weh."
     ]
+   },
+   {
+    "t": "les",
+    "q": "Ein Unfall im Garten (längerer Text)",
+    "txt": [
+     "Es ist Samstag, und Herr Wimmer arbeitet im Garten. Er wohnt in St. Pölten und hat viele Apfelbäume. Heute steht er auf der Leiter und pflückt Äpfel. Plötzlich fällt er und landet auf dem Rasen. Sein Arm tut sehr weh, und auch sein Rücken schmerzt.",
+     "Seine Frau Gerda sieht den Unfall. Sie ruft sofort die Rettung an, die Nummer 144. Zehn Minuten später ist die Rettung da. Ein Sanitäter untersucht den Arm. Gerda fragt: „Ist das ein Notfall?“ Der Sanitäter antwortet: „Das wissen wir noch nicht. Wir bringen Ihren Mann ins Spital.“",
+     "Im Spital zeigt Herr Wimmer seine e-card. Dann muss er warten. Die Untersuchung dauert fast zwei Stunden. Die Ärzte röntgen den Arm und den Rücken.",
+     "Endlich kommt die Ärztin mit dem Röntgenbild. Sie sagt: „Ich habe eine gute Nachricht. Der Arm ist nicht gebrochen. Die Verletzung ist nicht schlimm.“ Herr Wimmer ist froh. Die Kosten zahlt die Krankenkasse.",
+     "Herr Wimmer bekommt ein großes Pflaster und Tabletten gegen die Schmerzen. Er soll sich eine Woche lang erholen und keine schweren Sachen tragen. Die Äpfel pflückt jetzt seine Tochter Sophie."
+    ],
+    "qs": [
+     {
+      "q": "What is Herr Wimmer doing when the accident happens?",
+      "o": [
+       "He is cutting the grass.",
+       "He is repairing the roof.",
+       "He is picking apples."
+      ],
+      "a": 2,
+      "x": "„Heute steht er auf der Leiter und pflückt Äpfel. Plötzlich fällt er …“ – pflücken = to pick (fruit, flowers)."
+     },
+     {
+      "q": "Who calls the ambulance?",
+      "o": [
+       "his wife",
+       "Herr Wimmer",
+       "his daughter"
+      ],
+      "a": 0,
+      "x": "„Seine Frau Gerda … ruft sofort die Rettung an, die Nummer 144.“ – In Austria 144 is the number of the Rettung (ambulance)."
+     },
+     {
+      "q": "What do the doctors do in the hospital?",
+      "o": [
+       "They give him an injection.",
+       "They X-ray his arm and back.",
+       "They operate on his arm."
+      ],
+      "a": 1,
+      "x": "„Die Ärzte röntgen den Arm und den Rücken.“ – röntgen = to X-ray; das Spital (Austria) = das Krankenhaus."
+     },
+     {
+      "q": "What is the result of the examination?",
+      "o": [
+       "The injury is not serious.",
+       "The arm is broken.",
+       "He must stay in hospital."
+      ],
+      "a": 0,
+      "x": "„Der Arm ist nicht gebrochen. Die Verletzung ist nicht schlimm.“"
+     },
+     {
+      "q": "Who pays the costs?",
+      "o": [
+       "Herr Wimmer",
+       "the health insurance",
+       "the hospital"
+      ],
+      "a": 1,
+      "x": "„Die Kosten zahlt die Krankenkasse.“ – Object first, subject after the verb (Wortstellung). In Austria you show your e-card (Germany: Gesundheitskarte)."
+     }
+    ]
    }
   ],
   "steps": [
@@ -51553,7 +51744,8 @@
      26,
      27,
      28,
-     31
+     31,
+     34
     ]
    }
   ],
@@ -52279,6 +52471,69 @@
      "Bitte füllen Sie im Wartezimmer das Formular aus.",
      "Füllen Sie bitte im Wartezimmer das Formular aus."
     ]
+   },
+   {
+    "t": "les",
+    "q": "Eine neue Aufenthaltsbewilligung (längerer Text)",
+    "txt": [
+     "Carla kommt aus Brasilien und arbeitet als Krankenpflegerin in Wels. Ihre Aufenthaltsbewilligung ist nur noch bis Ende März gültig. Sie muss also eine neue beantragen. Die Frist ist wichtig: Den Antrag muss sie schon im Februar abgeben.",
+     "Im Internet liest Carla die Liste. Sie braucht das Formular, ihren Reisepass, ein Foto, den Meldezettel, ihren Arbeitsvertrag und den Mietvertrag. Am Abend füllt sie das Formular aus. Dann kopiert sie alle Dokumente.",
+     "Am Dienstag geht Carla zur Behörde. Sie zieht eine Nummer und wartet. Eine halbe Stunde später ist sie an der Reihe. Am Schalter sitzt eine freundliche Beamtin. Sie prüft alle Dokumente genau.",
+     "„Hier fehlt noch Ihre Unterschrift“, sagt die Beamtin. Carla unterschreibt das Formular. Dann sagt die Beamtin: „Die Gebühr beträgt 120 Euro. Sie können auch mit Karte zahlen.“ Carla bezahlt mit Karte.",
+     "Am Ende bekommt Carla eine Bestätigung für den Antrag. Den Bescheid schickt die Behörde in ungefähr acht Wochen per Post. Bis dahin darf Carla in Österreich bleiben. Sie ist erleichtert und geht wieder in die Arbeit."
+    ],
+    "qs": [
+     {
+      "q": "Why does Carla need a new residence permit?",
+      "o": [
+       "She has a new job.",
+       "Her permit is valid only until the end of March.",
+       "She has lost her passport."
+      ],
+      "a": 1,
+      "x": "„Ihre Aufenthaltsbewilligung ist nur noch bis Ende März gültig.“ – gültig = valid."
+     },
+     {
+      "q": "What does Carla do with all the documents?",
+      "o": [
+       "She copies them.",
+       "She sends them by post.",
+       "She translates them."
+      ],
+      "a": 0,
+      "x": "„Dann kopiert sie alle Dokumente.“ – kopieren = to copy; die Kopie = copy."
+     },
+     {
+      "q": "What is missing at the counter?",
+      "o": [
+       "a photo",
+       "the registration form",
+       "her signature"
+      ],
+      "a": 2,
+      "x": "„Hier fehlt noch Ihre Unterschrift.“ – unterschreiben = to sign; die Unterschrift = signature."
+     },
+     {
+      "q": "How does Carla pay the fee?",
+      "o": [
+       "by card",
+       "in cash",
+       "by bank transfer"
+      ],
+      "a": 0,
+      "x": "„Sie können auch mit Karte zahlen.“ Carla bezahlt mit Karte. – die Gebühr = fee."
+     },
+     {
+      "q": "What does Carla get at the end?",
+      "o": [
+       "the decision",
+       "a new passport",
+       "a confirmation for her application"
+      ],
+      "a": 2,
+      "x": "„Am Ende bekommt Carla eine Bestätigung für den Antrag.“ The decision (der Bescheid) comes by post in about eight weeks."
+     }
+    ]
    }
   ],
   "steps": [
@@ -52337,7 +52592,8 @@
      26,
      27,
      30,
-     32
+     32,
+     38
     ]
    }
   ],
@@ -53116,6 +53372,69 @@
      "Entschuldigung, aber die Suppe ist kalt.",
      "Entschuldigung, meine Suppe ist kalt."
     ]
+   },
+   {
+    "t": "les",
+    "q": "Paul kocht für Freunde (längerer Text)",
+    "txt": [
+     "Paul wohnt in Steyr. Am Samstag kommen vier Freunde zum Abendessen. Paul kocht gern, aber er hat nicht viel Geld. Deshalb schreibt er am Freitag einen Einkaufszettel und geht in den Supermarkt.",
+     "Als Vorspeise plant er eine Gemüsesuppe mit Karotten und Erdäpfeln. Als Hauptspeise gibt es Schwammerlsauce mit Knödel, denn zwei Freunde essen kein Fleisch. Fleisch ist außerdem ziemlich teuer.",
+     "Im Supermarkt sind die Schwammerl heute im Sonderangebot: Eine Packung kostet nur 2,99 Euro. Paul nimmt gleich drei Packungen. Er kauft auch Schlagobers für die Sauce und frisches Brot für die Knödel.",
+     "Als Nachspeise macht Paul einen Apfelstrudel. Die Äpfel kommen aus der Steiermark und sind ganz frisch. Die Getränke kauft Paul nicht, denn die Freunde bringen Wein, Apfelsaft und Mineralwasser mit.",
+     "Am Samstag ist das Essen ein großer Erfolg. Die Suppe ist heiß, die Sauce schmeckt ausgezeichnet, und vom Strudel ist am Ende nichts mehr da. Theresa sagt: „Das nächste Mal kochen wir bei mir!“"
+    ],
+    "qs": [
+     {
+      "q": "Why is there no meat at dinner?",
+      "o": [
+       "Paul does not like meat.",
+       "Two friends do not eat meat.",
+       "There is no meat in the supermarket."
+      ],
+      "a": 1,
+      "x": "„Als Hauptspeise gibt es Schwammerlsauce mit Knödel, denn zwei Freunde essen kein Fleisch.“ – denn = because (main-clause word order)."
+     },
+     {
+      "q": "What is in the soup?",
+      "o": [
+       "carrots and potatoes",
+       "mushrooms and cream",
+       "apples and bread"
+      ],
+      "a": 0,
+      "x": "„… eine Gemüsesuppe mit Karotten und Erdäpfeln.“ – der Erdapfel (Austria; Germany: die Kartoffel); die Karotte (Germany also: die Möhre)."
+     },
+     {
+      "q": "What is on special offer?",
+      "o": [
+       "the cream",
+       "the apples",
+       "the mushrooms"
+      ],
+      "a": 2,
+      "x": "„Im Supermarkt sind die Schwammerl heute im Sonderangebot.“ – das Schwammerl (Austria; Germany: der Pilz)."
+     },
+     {
+      "q": "Who brings the drinks?",
+      "o": [
+       "the friends",
+       "Paul",
+       "Theresa only"
+      ],
+      "a": 0,
+      "x": "„Die Getränke kauft Paul nicht, denn die Freunde bringen Wein, Apfelsaft und Mineralwasser mit.“"
+     },
+     {
+      "q": "What does Theresa say at the end?",
+      "o": [
+       "The soup is too hot.",
+       "Next time they will cook at her place.",
+       "Paul must cook again next week."
+      ],
+      "a": 1,
+      "x": "„Das nächste Mal kochen wir bei mir!“ – bei mir = at my place."
+     }
+    ]
    }
   ],
   "steps": [
@@ -53175,7 +53494,8 @@
      26,
      27,
      33,
-     34
+     34,
+     41
     ]
    }
   ],
@@ -54021,6 +54341,69 @@
      "This year there's a lot of snow, so we go skiing a lot.",
      "This year there is a lot of snow, so we often ski."
     ]
+   },
+   {
+    "t": "les",
+    "q": "Mit dem Rad durch die Wachau (längerer Text)",
+    "txt": [
+     "Simon und Hanna wohnen in Wien. Sie fahren gern Rad, und am Wochenende planen sie eine Radtour in der Wachau. Am Samstag um acht Uhr sind sie mit ihren Fahrrädern am Bahnhof. Für die Räder brauchen sie ein eigenes Ticket.",
+     "Leider hat der Zug zwanzig Minuten Verspätung. Dann kommt auch noch eine Durchsage: Der Zug fährt heute nicht von Gleis 4, sondern von Gleis 9. Simon und Hanna schieben die Räder schnell zum anderen Bahnsteig.",
+     "In Melk steigen sie aus. Das Wetter ist herrlich, die Sonne scheint. Sie fahren immer an der Donau entlang. Unterwegs sehen sie Weingärten, kleine Dörfer und viele Marillenbäume. Am Mittag machen sie eine Pause und essen eine Jause.",
+     "Am Abend kommen sie in Krems an. Die Strecke ist fast vierzig Kilometer lang. Simon und Hanna sind müde, aber glücklich. Ihr Hotel ist klein, aber sehr gemütlich.",
+     "Am Sonntag besuchen sie eine Ausstellung in Krems. Am Nachmittag fahren sie mit dem Zug zurück nach Wien. Im Zug sagt Hanna: „Heuer machen wir sicher noch eine Radtour!“"
+    ],
+    "qs": [
+     {
+      "q": "What do Simon and Hanna need for their bikes on the train?",
+      "o": [
+       "nothing",
+       "their own ticket",
+       "a special carriage"
+      ],
+      "a": 1,
+      "x": "„Für die Räder brauchen sie ein eigenes Ticket.“ – das Rad = short for das Fahrrad."
+     },
+     {
+      "q": "What problem is there at the station?",
+      "o": [
+       "The train is cancelled.",
+       "Their bikes are broken.",
+       "The train is late and leaves from another platform."
+      ],
+      "a": 2,
+      "x": "„Leider hat der Zug zwanzig Minuten Verspätung. … Der Zug fährt heute nicht von Gleis 4, sondern von Gleis 9.“"
+     },
+     {
+      "q": "Where does the bike tour start?",
+      "o": [
+       "in Melk",
+       "in Krems",
+       "in Wien"
+      ],
+      "a": 0,
+      "x": "„In Melk steigen sie aus.“ They ride along the Danube to Krems."
+     },
+     {
+      "q": "How long is the route?",
+      "o": [
+       "about fourteen kilometres",
+       "almost forty kilometres",
+       "over a hundred kilometres"
+      ],
+      "a": 1,
+      "x": "„Die Strecke ist fast vierzig Kilometer lang.“ – fast = almost."
+     },
+     {
+      "q": "What does Hanna say at the end?",
+      "o": [
+       "They will do another bike tour this year.",
+       "Next year they will go by car.",
+       "The hotel is too small."
+      ],
+      "a": 0,
+      "x": "„Heuer machen wir sicher noch eine Radtour!“ – heuer (Austria; Germany: dieses Jahr) = this year."
+     }
+    ]
    }
   ],
   "steps": [
@@ -54081,7 +54464,8 @@
      31,
      32,
      43,
-     38
+     38,
+     44
     ]
    }
   ],

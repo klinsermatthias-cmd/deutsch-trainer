@@ -110,3 +110,8 @@
 - 8 neue `les`-Texte (155–197 Wörter, 4–5 mc-Fragen mit `x`), je 2 in d36, d14, d15, d16, im letzten Schritt: Bauernmarkt in Graz, Zug oder Auto (Bregenz → Wien), erster Arbeitstag in Wiener Neustadt, Flohmarkt in Leibnitz, Wochenende in Neusiedl am See, Hütte bei Schladming, Termin beim Hausarzt (Kapfenberg), E-Mail an die Volkshochschule (Judenburg); Schwerpunkte Steigerung, Adjektivendungen, höflicher Konjunktiv II; hörtauglich, Stoff nur bis zum Thema.
 - 63 neue `GLOSS_EXTRA`-Einträge (u. a. Kaspressknödel, Weingarten, Hüttenwirtin; Stuhl, Aprikose, Arztpraxis als bundesdeutsche Gegenstücke zu Sessel, Marille, Ordination; Ortsnamen mit Eintrag, Personennamen ohne).
 - Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Ordination (österr.), Kaspressknödel, Kipferl, Hüttenwirtin, Bauernmarkt, Halsschmerzen über de.wiktionary; Sparticket, Einstufungstest über Grundwort; ohne Quelle: österreichische Prägung von Weingarten, Ortsnamen. Prüfvermerk gesetzt.
+
+## 03.12.2026 – Lange Lesetexte w01–w06 (D-1203-4, Paket 7/7)
+- 6 neue `les`-Texte (150–250 Wörter, 4–5 mc-Fragen mit `x`), je 1 in w01–w06, im letzten Schritt: Wohnungsbesichtigung in Innsbruck, Vorstellungsgespräch in Linz, Unfall im Garten, Verlängerung der Aufenthaltsbewilligung, Paul kocht für Freunde, Radtour durch die Wachau. Nur Präsens und Hauptsätze (Stand d01–d02b).
+- 52 neue `GLOSS_EXTRA`-Einträge (u. a. Stelleninserat, Schwammerlsauce, Marillenbaum mit bundesdeutschem Gegenstück, Röntgenbild, Sanitäter, Durchsage).
+- Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; ohne Quelle: Bürokauffrau, Stelleninserat, Möbelfirma, Schwammerlsauce, Pilzsoße, Marillenbaum, Aprikosenbaum, „bis dahin“.
