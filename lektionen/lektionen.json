@@ -37404,6 +37404,132 @@
       "a": 0
      }
     ]
+   },
+   {
+    "t": "les",
+    "q": "Der erste Winter in Lienz (längerer Text)",
+    "txt": [
+     "Als ich vor drei Jahren nach Lienz gekommen bin, war es November. Ich hatte eine neue Stelle in einem Hotel, aber ich hatte keine Freunde in der Stadt. Ich komme aus Portugal, und dort ist es im November noch warm.",
+     "Im Dezember hat es zum ersten Mal geschneit. Ich war so glücklich! Aber ich hatte keine warmen Schuhe und keine Haube. Ich musste in der Kälte zur Arbeit gehen, und meine Füße waren immer nass.",
+     "Wenn ich am Abend nach Hause gekommen bin, war ich oft müde und allein. Meine Kollegin Hermine hat das gesehen. Sie hat mich zu ihrer Familie eingeladen. Ihre Mutter hat Knödel gekocht, und ich durfte so viel essen, wie ich wollte.",
+     "Im Jänner wollte ich Ski fahren lernen. Das war schwer! Jedes Mal, wenn ich gefahren bin, bin ich gefallen. Aber Hermine war sehr geduldig. Im März konnte ich schon allein vom Berg fahren.",
+     "Heute wohne ich immer noch in Lienz. Meine Familie in Portugal fragt oft: „Wann kommst du zurück?“ Ich weiß es nicht. Lienz ist jetzt mein Zuhause."
+    ],
+    "qs": [
+     {
+      "q": "When did the writer come to Lienz?",
+      "o": [
+       "Three years ago, in November",
+       "Last year, in December",
+       "Three years ago, in March"
+      ],
+      "a": 0,
+      "x": "„Als ich vor drei Jahren nach Lienz gekommen bin, war es November.“ – als: one single event in the past."
+     },
+     {
+      "q": "What did the writer not have in the first winter?",
+      "o": [
+       "Warm shoes and a woolly hat",
+       "A job",
+       "A room in the hotel"
+      ],
+      "a": 0,
+      "x": "„Aber ich hatte keine warmen Schuhe und keine Haube.“ – Haube (Austria) = woolly hat; Germany: Mütze."
+     },
+     {
+      "q": "How did the writer often feel after work?",
+      "o": [
+       "Tired and alone",
+       "Happy and hungry",
+       "Cold but proud"
+      ],
+      "a": 0,
+      "x": "„Wenn ich am Abend nach Hause gekommen bin, war ich oft müde und allein.“ – wenn: something that happened again and again in the past."
+     },
+     {
+      "q": "What happened at first when the writer went skiing?",
+      "o": [
+       "The writer fell every time",
+       "Hermine fell every time",
+       "The writer skied down alone at once"
+      ],
+      "a": 0,
+      "x": "„Jedes Mal, wenn ich gefahren bin, bin ich gefallen.“ – jedes Mal, wenn = every time (repeated)."
+     },
+     {
+      "q": "What does the writer's family often ask?",
+      "o": [
+       "When the writer is coming back",
+       "Whether it is cold in Lienz",
+       "Where Hermine lives"
+      ],
+      "a": 0,
+      "x": "„Wann kommst du zurück?“ – wann = when, in a question."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Die Oma erzählt (längerer Text)",
+    "txt": [
+     "Katharina besucht ihre Oma in Wolfsberg in Kärnten. Sie fragt: „Oma, wie war das Leben, als du ein Kind warst?“",
+     "Die Oma lacht. „Als ich ein Kind war, hatten wir keinen Fernseher und kein Telefon. Wir wohnten auf einem Bauernhof. Wenn wir Milch wollten, mussten wir zuerst die Kühe melken. Das war schon mit sechs Jahren meine Arbeit.“",
+     "„Und die Schule?“, fragt Katharina. „Die Schule war im Dorf, vier Kilometer weit weg. Wir mussten zu Fuß gehen, auch im Winter. Wenn es sehr viel geschneit hat, durften wir zu Hause bleiben. Das war immer ein schöner Tag!“",
+     "„Wann hast du den Opa kennengelernt?“ – „Als ich neunzehn war, auf einem Ball in Wolfsberg. Der Opa war sehr schüchtern. Er hat lange gewartet. Erst um Mitternacht hat er gefragt: ‚Darf ich bitten?‘ Ein Jahr später war die Hochzeit.“",
+     "Katharina fragt: „War das Leben damals schwerer?“ Die Oma denkt nach. „Ja, wir hatten wenig Geld, und wir mussten viel arbeiten. Aber wir hatten viel Zeit füreinander.“"
+    ],
+    "qs": [
+     {
+      "q": "What did the family not have when Oma was a child?",
+      "o": [
+       "A TV and a telephone",
+       "A farm",
+       "Cows"
+      ],
+      "a": 0,
+      "x": "„Als ich ein Kind war, hatten wir keinen Fernseher und kein Telefon.“ – als: one period in the past."
+     },
+     {
+      "q": "What did they have to do when they wanted milk?",
+      "o": [
+       "Milk the cows first",
+       "Buy it in the village",
+       "Ask the neighbours"
+      ],
+      "a": 0,
+      "x": "„Wenn wir Milch wollten, mussten wir zuerst die Kühe melken.“ – wenn: again and again in the past."
+     },
+     {
+      "q": "When could the children stay at home?",
+      "o": [
+       "When it had snowed a lot",
+       "Every Sunday",
+       "When it rained"
+      ],
+      "a": 0,
+      "x": "„Wenn es sehr viel geschneit hat, durften wir zu Hause bleiben.“ – durften = were allowed to."
+     },
+     {
+      "q": "Where did Oma meet Opa?",
+      "o": [
+       "At a ball in Wolfsberg, when she was nineteen",
+       "At school, when she was six",
+       "On the farm, when she was twenty"
+      ],
+      "a": 0,
+      "x": "„Als ich neunzehn war, auf einem Ball in Wolfsberg.“ – the answer to „Wann …?“ with als: one event in the past."
+     },
+     {
+      "q": "What does Oma say about life back then?",
+      "o": [
+       "They had little money but much time for each other",
+       "Life was easy",
+       "They had a lot of money"
+      ],
+      "a": 0,
+      "x": "„… wir hatten wenig Geld … Aber wir hatten viel Zeit füreinander.“ – füreinander = for each other."
+     }
+    ]
    }
   ],
   "steps": [
@@ -37501,7 +37627,9 @@
      101,
      102,
      103,
-     118
+     118,
+     119,
+     120
     ]
    }
   ]
@@ -38973,6 +39101,132 @@
       "Say: after you had moved in, the neighbours visited you."
      ]
     ]
+   },
+   {
+    "t": "les",
+    "q": "Ein Morgen in der Bäckerei (längerer Text)",
+    "txt": [
+     "Jakob ist Bäcker in Tulln. Sein Tag beginnt um drei Uhr in der Nacht, lange bevor die Stadt aufwacht. Bevor er in die Backstube geht, trinkt er schnell einen Kaffee.",
+     "Zuerst macht er den Teig für die Semmeln. Während der Teig ruht, heizt er den Ofen. Währenddessen kommt seine Kollegin Selin. Sie macht die Kipferl.",
+     "Um fünf Uhr sind die ersten Semmeln fertig. Nachdem Jakob das Blech aus dem Ofen genommen hat, kommen die Semmeln in große Körbe. Die ganze Backstube riecht jetzt nach frischem Brot.",
+     "Um sechs Uhr öffnet das Geschäft. Bevor die ersten Kunden kommen, putzt Selin noch schnell die Theke. Dann kommen die Leute: ein Busfahrer, zwei Krankenschwestern und eine Lehrerin. Während Selin verkauft, bäckt Jakob das Brot für den Tag.",
+     "Um elf Uhr ist die Arbeit zu Ende. Nachdem Jakob die Backstube geputzt hat, fährt er nach Hause und schläft drei Stunden. Danach, am Nachmittag, geht er mit seinem Hund an der Donau spazieren. Am Abend geht er früh ins Bett, denn um drei Uhr beginnt wieder ein neuer Tag."
+    ],
+    "qs": [
+     {
+      "q": "When does Jakob drink a coffee?",
+      "o": [
+       "Before he goes into the bakehouse",
+       "After work",
+       "While the dough is resting"
+      ],
+      "a": 0,
+      "x": "„Bevor er in die Backstube geht, trinkt er schnell einen Kaffee.“ – bevor: first the coffee, then the bakehouse."
+     },
+     {
+      "q": "What does Jakob do while the dough is resting?",
+      "o": [
+       "He heats the oven",
+       "He drinks a coffee",
+       "He cleans the counter"
+      ],
+      "a": 0,
+      "x": "„Während der Teig ruht, heizt er den Ofen.“ – während: two things at the same time."
+     },
+     {
+      "q": "What happens after Jakob has taken the tray out of the oven?",
+      "o": [
+       "The rolls go into big baskets",
+       "The shop opens",
+       "Selin comes to work"
+      ],
+      "a": 0,
+      "x": "„Nachdem Jakob das Blech aus dem Ofen genommen hat, kommen die Semmeln in große Körbe.“ – Semmel (Austria) = bread roll; Germany: Brötchen."
+     },
+     {
+      "q": "What does Selin do before the first customers come?",
+      "o": [
+       "She cleans the counter",
+       "She bakes the bread",
+       "She drinks a coffee"
+      ],
+      "a": 0,
+      "x": "„Bevor die ersten Kunden kommen, putzt Selin noch schnell die Theke.“"
+     },
+     {
+      "q": "What does Jakob do in the afternoon?",
+      "o": [
+       "He walks his dog by the Danube",
+       "He sells bread in the shop",
+       "He makes the dough"
+      ],
+      "a": 0,
+      "x": "„Danach, am Nachmittag, geht er mit seinem Hund an der Donau spazieren.“ – danach = after that."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Die Hochzeit in Melk (längerer Text)",
+    "txt": [
+     "Letzten Samstag haben meine Schwester Paula und ihr Freund Florian in Melk geheiratet. Ich war ihre Trauzeugin.",
+     "Am Vormittag war alles sehr hektisch. Bevor wir zur Kirche gefahren sind, mussten wir noch die Blumen holen. Nachdem wir die Blumen geholt hatten, war das Auto kaputt! Zum Glück hat ein Nachbar die ganze Familie zur Kirche gebracht.",
+     "Die Hochzeit war um elf Uhr. Während der Pfarrer gesprochen hat, hat meine Mutter die ganze Zeit geweint. Nachdem Paula und Florian „Ja“ gesagt hatten, haben alle Gäste geklatscht.",
+     "Danach sind wir in ein Gasthaus neben dem Stift gegangen. Nachdem die Gäste gegessen hatten, hat eine Band gespielt. Währenddessen haben die Kinder im Garten Fußball gespielt.",
+     "Am Abend haben fast alle getanzt, auch meine Oma. Nachdem die meisten Gäste nach Hause gegangen waren, haben Paula und Florian noch einen letzten Walzer getanzt. Danach bin ich um zwei Uhr in der Nacht nach Hause gefahren – sehr müde, aber glücklich."
+    ],
+    "qs": [
+     {
+      "q": "What did they have to do before they drove to the church?",
+      "o": [
+       "Fetch the flowers",
+       "Buy the rings",
+       "Call the priest"
+      ],
+      "a": 0,
+      "x": "„Bevor wir zur Kirche gefahren sind, mussten wir noch die Blumen holen.“"
+     },
+     {
+      "q": "What happened after they had fetched the flowers?",
+      "o": [
+       "The car broke down",
+       "It started to rain",
+       "The band arrived"
+      ],
+      "a": 0,
+      "x": "„Nachdem wir die Blumen geholt hatten, war das Auto kaputt!“ – nachdem + Plusquamperfekt (hatten geholt), main clause in the past."
+     },
+     {
+      "q": "What did the mother do while the priest was speaking?",
+      "o": [
+       "She cried the whole time",
+       "She laughed",
+       "She took photos"
+      ],
+      "a": 0,
+      "x": "„Während der Pfarrer gesprochen hat, hat meine Mutter die ganze Zeit geweint.“ – während: at the same time."
+     },
+     {
+      "q": "What did the children do while the band was playing?",
+      "o": [
+       "They played football in the garden",
+       "They danced",
+       "They slept in the car"
+      ],
+      "a": 0,
+      "x": "„Währenddessen haben die Kinder im Garten Fußball gespielt.“ – währenddessen = meanwhile."
+     },
+     {
+      "q": "When did Paula and Florian dance the last waltz?",
+      "o": [
+       "After most of the guests had gone home",
+       "Before the meal",
+       "In the church"
+      ],
+      "a": 0,
+      "x": "„Nachdem die meisten Gäste nach Hause gegangen waren, haben Paula und Florian noch einen letzten Walzer getanzt.“ – waren gegangen = Plusquamperfekt."
+     }
+    ]
    }
   ],
   "th": "<p class=\"rule\"><b>The most important things</b></p><ul><li><b>während</b> = while (same time) · <b>bevor</b> = before · <b>nachdem</b> = after: <i><b>Bevor</b> ich zur Arbeit gehe, trinke ich Kaffee.</i></li><li>All three start a subordinate clause: the verb goes to the end.</li><li><b>nachdem</b>: what happened <b>first</b> goes one step further into the past: <i>Nachdem ich <b>gegessen habe</b>, gehe ich spazieren.</i></li><li>Same idea, three word types: <i>vor dem Essen – bevor ich esse – vorher</i> (section 1).</li></ul><h3>1. Overview: preposition, conjunction or adverb?</h3><table><tr><th>preposition + noun</th><th>conjunction + clause</th><th>adverb + verb</th></tr><tr><td>vor dem Essen</td><td>bevor ich esse</td><td>vorher esse ich</td></tr><tr><td>nach dem Essen</td><td>nachdem ich gegessen habe</td><td>danach gehe ich</td></tr><tr><td>während des Essens (Genitiv – only recognise it, topic d18)</td><td>während ich esse</td><td>währenddessen lese ich</td></tr></table><ul><li>Conjunction (German: <i>Bindewort</i>): verb at the end. Adverb: position 1, the verb follows directly.</li></ul><h3>2. während</h3><ul><li>Two things happen at the same time.</li><li><i>Während du kochst, decke ich den Tisch.</i></li><li><i>Während die Kinder schlafen, lese ich ein Buch.</i></li><li>If the <i>während</i>-clause comes first, the main clause starts with the verb: <i>Während ich koche, <b>höre</b> ich Radio.</i> (see d02b, section 5)</li><li>You can also put the main clause first: <i>Ich höre Radio, während ich koche.</i></li><li><i>währenddessen</i> (= meanwhile) is the adverb: position 1, the verb follows: <i>Ich koche. Währenddessen deckt Mia den Tisch.</i></li></ul><h3>3. bevor</h3><ul><li><i>bevor</i> + clause: <i>Bevor ich zur Arbeit gehe, trinke ich Kaffee.</i></li><li><i>vor</i> + noun: <i>vor der Arbeit</i>. Never: <i>vor ich gehe</i>.</li><li><i>vorher</i> = before that – an adverb in position 1, the verb follows: <i>Ich gehe zur Arbeit. Vorher trinke ich Kaffee.</i></li><li><i>bevor</i> and <i>während</i> keep the tense of the main clause: <i>Ich habe Deutsch gelernt, bevor ich nach Österreich gekommen bin.</i> Only <i>nachdem</i> goes one step back (section 4).</li></ul><h3>4. nachdem: one step further into the past</h3><table><tr><th>Main clause (later action)</th><th>nachdem-clause (first action)</th><th>Example</th></tr><tr><td>Präsens</td><td>Perfekt</td><td>Nachdem ich gegessen <b>habe</b>, gehe ich spazieren.</td></tr><tr><td>Perfekt or Präteritum</td><td>Plusquamperfekt</td><td>Nachdem wir gegessen <b>hatten</b>, sind wir spazieren gegangen.</td></tr></table><p class=\"rule\"><b>Plusquamperfekt</b> = <i>hatte</i> or <i>war</i> (d03) + Partizip II.</p><table><tr><th>Person</th><th>haben-verbs</th><th>sein-verbs</th></tr><tr><td>ich</td><td>hatte gegessen</td><td>war angekommen</td></tr><tr><td>du</td><td>hattest gegessen</td><td>warst angekommen</td></tr><tr><td>er / sie / es</td><td>hatte gegessen</td><td>war angekommen</td></tr><tr><td>wir</td><td>hatten gegessen</td><td>waren angekommen</td></tr><tr><td>ihr</td><td>hattet gegessen</td><td>wart angekommen</td></tr><tr><td>sie / Sie</td><td>hatten gegessen</td><td>waren angekommen</td></tr></table><ul><li>haben or sein: the same rules as in the Perfekt (d01b): <i>Nachdem ich angekommen war, …</i></li><li>The Plusquamperfekt also appears without <i>nachdem</i>: <i>Sie hatte den Wecker nicht gehört.</i> – just recognise it.</li><li>Later (topic d21): more time words – <i>seitdem, bis, sobald</i>.</li></ul><p class=\"tip\">⚠ <b>Watch out</b></p><table><tr><th>✗ wrong</th><th>✓ correct</th></tr><tr><td>Ich trinke Kaffee, vor ich zur Arbeit gehe.</td><td>Ich trinke Kaffee, bevor ich zur Arbeit gehe.</td></tr><tr><td>Nachdem ich angekommen habe, …</td><td>Nachdem ich angekommen war, …</td></tr><tr><td>Nachdem ich esse, gehe ich spazieren.</td><td>Nachdem ich gegessen habe, gehe ich spazieren.</td></tr><tr><td>Danach ich gehe spazieren.</td><td>Danach gehe ich spazieren.</td></tr></table><p class=\"tip\">Good to know</p><ul><li>🇦🇹 In Austria (and southern Germany) <i>nachdem</i> also means <i>because, since</i>: <i>Nachdem es regnet, bleiben wir daheim.</i> You only need to understand it.</li></ul>",
@@ -39049,7 +39303,9 @@
      82,
      83,
      84,
-     85
+     85,
+     86,
+     87
     ]
    }
   ]
@@ -40850,6 +41106,132 @@
      "The waiter took the plates into the kitchen.",
      "The waiter has taken the plates into the kitchen."
     ]
+   },
+   {
+    "t": "les",
+    "q": "Das neue Geschäft in Amstetten (längerer Text)",
+    "txt": [
+     "Theresa eröffnet in Amstetten ein kleines Geschäft für Tee und Kaffee. Heute ist Montag, und ihr Bruder Moritz hilft beim Einrichten. Das Geschäft ist noch ganz leer.",
+     "Zuerst stellen die beiden ein großes Regal an die Wand. Die Dosen mit Tee stellen sie ins Regal: oben die kleinen, unten die großen. Die Säcke mit Kaffee legen sie auf den Boden neben das Regal.",
+     "Moritz stellt die Kasse auf den Tisch neben die Tür. Jetzt steht die Kasse auf dem Tisch neben der Tür, und jeder Kunde sieht die Kasse sofort.",
+     "Dann hängt Theresa ein Schild über die Tür: „Teehaus Theresa“. Ein großes Plakat kommt ins Fenster. Zwei Sessel stellt Moritz ans Fenster, und vor die Theke legt er einen roten Teppich. Auf die Theke stellt Theresa eine Vase mit Blumen.",
+     "Am Abend sitzen die beiden müde auf dem Boden zwischen den Regalen. Das Schild hängt über der Tür, der Teppich liegt vor der Theke, und die Blumen stehen auf der Theke. Theresa ist glücklich. Morgen am Vormittag ist die Eröffnung!"
+    ],
+    "qs": [
+     {
+      "q": "Where do Theresa and Moritz put the big shelf?",
+      "o": [
+       "Against the wall",
+       "In the window",
+       "Behind the door"
+      ],
+      "a": 0,
+      "x": "„Zuerst stellen die beiden ein großes Regal an die Wand.“ – wohin? an + Akkusativ (an die Wand)."
+     },
+     {
+      "q": "Where do they put the sacks of coffee?",
+      "o": [
+       "On the floor next to the shelf",
+       "In the shelf",
+       "On the counter"
+      ],
+      "a": 0,
+      "x": "„Die Säcke mit Kaffee legen sie auf den Boden neben das Regal.“ – legen + wohin? → Akkusativ."
+     },
+     {
+      "q": "Where is the till in the end?",
+      "o": [
+       "On the table next to the door",
+       "On the counter",
+       "In the window"
+      ],
+      "a": 0,
+      "x": "„Jetzt steht die Kasse auf dem Tisch neben der Tür“ – stehen + wo? → Dativ."
+     },
+     {
+      "q": "What does Moritz put by the window?",
+      "o": [
+       "Two chairs",
+       "A red carpet",
+       "A vase with flowers"
+      ],
+      "a": 0,
+      "x": "„Zwei Sessel stellt Moritz ans Fenster“ – Sessel (Austria) = chair; Germany: Stuhl. ans = an das."
+     },
+     {
+      "q": "Where do the two sit in the evening?",
+      "o": [
+       "On the floor between the shelves",
+       "On the chairs by the window",
+       "Behind the counter"
+      ],
+      "a": 0,
+      "x": "„Am Abend sitzen die beiden müde auf dem Boden zwischen den Regalen.“ – sitzen + wo? → Dativ (den Regalen)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Wo ist die Katze? (längerer Text)",
+    "txt": [
+     "Familie Pichler wohnt in Bruck an der Mur. Am Sonntag in der Früh ist die Katze Minka weg. Die kleine Lisa ist ganz traurig.",
+     "Der Vater sucht unter dem Bett und hinter dem Sofa. Die Mutter schaut in die Küche und auf den Balkon. Aber Minka ist nicht in der Küche und nicht auf dem Balkon.",
+     "Vielleicht ist Minka in den Garten gelaufen? Lisa geht in den Garten und sucht unter den Büschen und auf dem Baum. Auch dort ist keine Katze.",
+     "Dann hört Lisas Bruder Felix etwas im Schlafzimmer. Der Kasten ist offen. Und dort, zwischen den Pullovern, liegt Minka und schläft! Am Abend hat die Mutter Pullover in den Kasten gelegt, und die Tür ist offen geblieben.",
+     "Lisa nimmt Minka aus dem Kasten und setzt die Katze aufs Sofa. Felix stellt eine Schüssel mit Futter neben das Sofa. Jetzt sitzt Minka zufrieden auf dem Sofa und frisst. Die Mutter lacht. Den Kasten macht sie jetzt immer zu."
+    ],
+    "qs": [
+     {
+      "q": "Where does the father look for Minka?",
+      "o": [
+       "Under the bed and behind the sofa",
+       "In the garden",
+       "In the kitchen"
+      ],
+      "a": 0,
+      "x": "„Der Vater sucht unter dem Bett und hinter dem Sofa.“ – wo? → Dativ."
+     },
+     {
+      "q": "Where does Lisa go?",
+      "o": [
+       "Into the garden",
+       "Onto the balcony",
+       "To the neighbours"
+      ],
+      "a": 0,
+      "x": "„Lisa geht in den Garten“ – wohin? → Akkusativ (in den Garten)."
+     },
+     {
+      "q": "Where is Minka in the end?",
+      "o": [
+       "In the wardrobe, between the pullovers",
+       "On the tree",
+       "Under the bed"
+      ],
+      "a": 0,
+      "x": "„… zwischen den Pullovern, liegt Minka und schläft!“ – Kasten (Austria) = wardrobe; Germany: Schrank."
+     },
+     {
+      "q": "Why was the wardrobe open?",
+      "o": [
+       "The mother put pullovers in it, and the door stayed open",
+       "Felix opened it in the morning",
+       "The father was looking for a pullover"
+      ],
+      "a": 0,
+      "x": "„Am Abend hat die Mutter Pullover in den Kasten gelegt, und die Tür ist offen geblieben.“ – legen + wohin? → Akkusativ."
+     },
+     {
+      "q": "Where does Lisa put the cat?",
+      "o": [
+       "On the sofa",
+       "In the garden",
+       "In the kitchen"
+      ],
+      "a": 0,
+      "x": "„… und setzt die Katze aufs Sofa.“ – setzen + wohin?; aufs = auf das."
+     }
+    ]
    }
   ],
   "steps": [
@@ -40937,7 +41319,9 @@
      94,
      95,
      96,
-     97
+     97,
+     98,
+     99
     ]
    }
   ]
@@ -41978,6 +42362,132 @@
     ],
     "h": "Genitiv eines Namens",
     "x": "Names only get -s, without an apostrophe: Annas Handy."
+   },
+   {
+    "t": "les",
+    "q": "Der Flohmarkt in Kufstein (längerer Text)",
+    "txt": [
+     "Am Samstag ist in Kufstein Flohmarkt. Nora und ihr Freund Daniel verkaufen alte Sachen aus ihrer Wohnung: Bücher, Teller, eine Lampe und einen Mantel.",
+     "Eine ältere Dame sieht die Lampe. „Die gefällt mir! Wie viel kostet sie?“ – „Zehn Euro“, sagt Nora. Die Dame gibt ihr das Geld. Die Lampe ist schwer, also hilft Daniel der Dame. Er trägt ihr die Lampe zum Auto.",
+     "Dann kommt ein Mann mit seinem Sohn. Der Bub möchte die Bücher sehen. „Welches Buch gehört dir?“, fragt er Nora. „Keines – die Bücher gehören alle meinem Bruder. Aber er liest nicht mehr.“ Der Vater kauft ihm drei Bücher.",
+     "Zu Mittag kommt Noras Nachbarin vorbei. Sie probiert den Mantel. Er passt ihr genau! „Den nehme ich“, sagt sie. Aber Nora schenkt ihr den Mantel, denn die Nachbarin hilft ihr oft im Garten.",
+     "Am Nachmittag sind fast alle Sachen weg. Nur die Teller hat niemand gekauft. Daniel lacht: „Die schenken wir meiner Mutter. Die Teller gefallen ihr bestimmt.“ Dann gehen die beiden mit dem Geld ins Café gegenüber vom Bahnhof."
+    ],
+    "qs": [
+     {
+      "q": "What does the older lady buy?",
+      "o": [
+       "The lamp",
+       "The coat",
+       "Three books"
+      ],
+      "a": 0,
+      "x": "„Die gefällt mir! Wie viel kostet sie?“ – gefallen + Dativ (mir)."
+     },
+     {
+      "q": "How does Daniel help the lady?",
+      "o": [
+       "He carries the lamp to her car",
+       "He gives her money",
+       "He drives her home"
+      ],
+      "a": 0,
+      "x": "„Er trägt ihr die Lampe zum Auto.“ – ihr = Dativ (for her), die Lampe = Akkusativ."
+     },
+     {
+      "q": "Whose books are they?",
+      "o": [
+       "Nora's brother's",
+       "Nora's",
+       "Daniel's mother's"
+      ],
+      "a": 0,
+      "x": "„… die Bücher gehören alle meinem Bruder.“ – gehören + Dativ."
+     },
+     {
+      "q": "Why does Nora give the coat to her neighbour?",
+      "o": [
+       "The neighbour often helps her in the garden",
+       "The coat is too small for Nora",
+       "The neighbour has no money"
+      ],
+      "a": 0,
+      "x": "„Nora schenkt ihr den Mantel, denn die Nachbarin hilft ihr oft im Garten.“ – schenken: Dativ (person) + Akkusativ (thing); helfen + Dativ."
+     },
+     {
+      "q": "What happens to the plates?",
+      "o": [
+       "Daniel's mother gets them as a present",
+       "Nora's neighbour buys them",
+       "They sell them next week"
+      ],
+      "a": 0,
+      "x": "„Die schenken wir meiner Mutter. Die Teller gefallen ihr bestimmt.“ – meiner Mutter = Dativ."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Mit der Bim durch Linz (längerer Text)",
+    "txt": [
+     "Jan wohnt seit einem Jahr in Linz. Heute besucht ihn seine Cousine Mira aus Tirol. Er holt sie am Bahnhof ab.",
+     "Zuerst fahren die beiden mit der Bim zum Hauptplatz. Jan kauft ihr am Automaten eine Fahrkarte. Er gibt ihr die Fahrkarte, und Mira dankt ihm.",
+     "Am Hauptplatz zeigt Jan ihr das alte Rathaus. Gegenüber vom Rathaus ist ein kleines Café. Dort essen sie ein Stück Linzer Torte. Die Torte schmeckt Mira sehr gut. Danach gehen sie über die Brücke an die Donau.",
+     "Am Nachmittag möchte Mira ein Geschenk für ihre Mutter kaufen. „Welches Geschenk passt zu ihr?“, fragt Jan. In einem Geschäft findet Mira einen warmen Schal. „Der gefällt ihr sicher!“ Die Verkäuferin packt den Schal schön ein.",
+     "Am Abend fahren die beiden mit der Bim zurück zum Bahnhof. Zum Abschied gibt Mira ihrem Cousin ein kleines Paket: „Das ist für dich – Speck aus Tirol.“ Jan lacht, denn Speck mag er sehr."
+    ],
+    "qs": [
+     {
+      "q": "How do Jan and Mira get to the main square?",
+      "o": [
+       "By tram",
+       "On foot",
+       "By bus"
+      ],
+      "a": 0,
+      "x": "„Zuerst fahren die beiden mit der Bim zum Hauptplatz.“ – Bim (Austria, colloquial) = tram; Germany: Straßenbahn."
+     },
+     {
+      "q": "Who buys a ticket for whom?",
+      "o": [
+       "Jan buys a ticket for Mira",
+       "Mira buys a ticket for Jan",
+       "Each buys their own ticket"
+      ],
+      "a": 0,
+      "x": "„Jan kauft ihr am Automaten eine Fahrkarte.“ – ihr = Dativ (for her)."
+     },
+     {
+      "q": "Where is the café?",
+      "o": [
+       "Opposite the town hall",
+       "Next to the station",
+       "On the bridge"
+      ],
+      "a": 0,
+      "x": "„Gegenüber vom Rathaus ist ein kleines Café.“ – gegenüber + Dativ; vom = von dem."
+     },
+     {
+      "q": "What does Mira buy for her mother?",
+      "o": [
+       "A warm scarf",
+       "A Linzer Torte",
+       "Bacon from Tyrol"
+      ],
+      "a": 0,
+      "x": "„In einem Geschäft findet Mira einen warmen Schal. ‚Der gefällt ihr sicher!‘“ – gefallen + Dativ (ihr)."
+     },
+     {
+      "q": "What does Mira give Jan when she leaves?",
+      "o": [
+       "A small parcel with bacon from Tyrol",
+       "A scarf",
+       "A train ticket"
+      ],
+      "a": 0,
+      "x": "„Zum Abschied gibt Mira ihrem Cousin ein kleines Paket“ – ihrem Cousin = Dativ, ein kleines Paket = Akkusativ."
+     }
+    ]
    }
   ],
   "steps": [
@@ -42054,7 +42564,9 @@
      58,
      64,
      65,
-     66
+     66,
+     67,
+     68
     ]
    }
   ]

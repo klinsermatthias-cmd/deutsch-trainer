@@ -100,3 +100,8 @@
 - 8 neue `les`-Texte (154–173 Wörter, 4–5 mc-Fragen mit `x`), je 2 in d07, d07b, d08, d08b, im letzten Schritt: Picknick am Bodensee, Fundbüro in Innsbruck, Fahrradkauf in Steyr, Elternsprechtag in Krems, Fahrstunde in Klagenfurt, Putzen vor dem Fest (Bad Ischl), Frühdienst in Mödling, Wandern in Zell am See; hörtauglich, Stoff nur bis zum Thema.
 - 51 neue `GLOSS_EXTRA`-Einträge (u. a. Bub, Mist, zusammenräumen, Kasnocken mit „Germany: …“; Ortsnamen mit Eintrag, Personennamen ohne).
 - Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Bub, Mist (Österreich), Kiosk, Pulli, Elternsprechtag über de.wiktionary; Kasnocken ohne eigene Seite (Kas + Nocke); ohne Quelle: Schmittenhöhe (Ortsname). Prüfvermerk gesetzt.
+
+## 03.12.2026 – Lange Lesetexte d03–d34 (D-1203-3, Paket 5/7)
+- 8 neue `les`-Texte (154–175 Wörter, 5 mc-Fragen mit `x`), je 2 in d03, d03b, d11, d34, im letzten Schritt: erster Winter in Lienz, die Oma erzählt (Wolfsberg), Morgen in der Bäckerei (Tulln), Hochzeit in Melk, neues Geschäft in Amstetten, Katze suchen (Bruck an der Mur), Flohmarkt in Kufstein, mit der Bim durch Linz; hörtauglich, Stoff nur bis zum Thema.
+- 51 neue `GLOSS_EXTRA`-Einträge (u. a. Kipferl mit „Germany: Hörnchen“, das Stift vs. der Stift, Automat als n-Deklination; Ortsnamen mit Eintrag, Personennamen ohne).
+- Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Kipferl, Trauzeugin, das Stift, die Band, Teehaus, Lienz, Kufstein, Portugal über de.wiktionary; ohne Quelle: Wolfsberg, Tulln, Melk, Amstetten, Bruck an der Mur, Mur (Ortsnamen). Prüfvermerk gesetzt.
