@@ -21307,6 +21307,132 @@
      "Ich bin bis zehn Uhr bei der Zahnärztin. Danach komme ich mit dem Taxi zur Arbeit."
     ],
     "h": "2 Sätze"
+   },
+   {
+    "t": "les",
+    "q": "Zum Zahnarzt in Villach (längerer Text)",
+    "txt": [
+     "Lena Moser wohnt in Villach und arbeitet bei einer Firma für Software. Seit Montag hat sie Zahnschmerzen und kann kaum essen. Heute um drei hat sie einen Termin bei einer Zahnärztin, Frau Dr. Gruber. Die Ordination ist neu für Lena, sie war noch nie dort.",
+     "Nach der Arbeit fährt Lena mit dem Zug zum Hauptbahnhof. Sie steigt aus dem Zug und fragt eine Frau: „Entschuldigung, wie komme ich zum Hauptplatz? Ich suche die Ordination von Frau Dr. Gruber.“",
+     "Die Frau sagt: „Das ist nicht weit. Sie gehen hier geradeaus bis zur Kreuzung und dann links. Dann gehen Sie durch den Park und um die Ecke. Die Ordination ist gegenüber der Apotheke. Zu Fuß brauchen Sie ungefähr zehn Minuten.“",
+     "Lena sagt danke und geht los: geradeaus bis zur Kreuzung, dann links, durch den Park und um die Ecke. Da ist die Apotheke, und gegenüber sieht sie das Schild „Dr. Anna Gruber, Zahnärztin“. Sie ist schon um zehn vor drei da.",
+     "Frau Dr. Gruber ist sehr nett. Nach zwanzig Minuten ist alles vorbei, und die Schmerzen sind weg. Am Abend ruft Lena ihren Bruder an und sagt: „Ich habe eine super Zahnärztin gefunden – gleich beim Hauptplatz!“"
+    ],
+    "qs": [
+     {
+      "q": "Why does Lena go to the dentist?",
+      "o": [
+       "She has had toothache since Monday",
+       "She needs a new filling for work",
+       "Her brother has a toothache"
+      ],
+      "a": 0,
+      "x": "„Seit Montag hat sie Zahnschmerzen.“ – seit + Dativ: der Montag → seit Montag (days without an article)."
+     },
+     {
+      "q": "When does Lena take the train?",
+      "o": [
+       "After work",
+       "Before work",
+       "In her lunch break"
+      ],
+      "a": 0,
+      "x": "„Nach der Arbeit fährt Lena mit dem Zug …“ – nach + Dativ: die Arbeit → nach der Arbeit; mit + Dativ: der Zug → mit dem Zug."
+     },
+     {
+      "q": "What does the woman tell her first?",
+      "o": [
+       "Go straight on to the crossroads, then left",
+       "Go through the park, then right",
+       "Take the bus to the main square"
+      ],
+      "a": 0,
+      "x": "„Sie gehen hier geradeaus bis zur Kreuzung und dann links.“ – bis zu + Dativ: die Kreuzung → bis zur (= zu der) Kreuzung."
+     },
+     {
+      "q": "Where is the dentist's practice?",
+      "o": [
+       "Opposite the pharmacy",
+       "Next to the station",
+       "Behind the park"
+      ],
+      "a": 0,
+      "x": "„Die Ordination ist gegenüber der Apotheke.“ – gegenüber + Dativ: die Apotheke → gegenüber der Apotheke. die Ordination (Austria) = doctor's practice; Germany: die Praxis."
+     },
+     {
+      "q": "How long is the walk?",
+      "o": [
+       "About ten minutes",
+       "About twenty minutes",
+       "About thirty minutes"
+      ],
+      "a": 0,
+      "x": "„Zu Fuß brauchen Sie ungefähr zehn Minuten.“ – zu Fuß = on foot (fixed phrase with zu)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Treffpunkt Christkindlmarkt (längerer Text)",
+    "txt": [
+     "Hallo Sophie! Super, du kommst am Samstag nach Eisenstadt! Ich habe schon einen Plan: Am Nachmittag gehen wir zum Christkindlmarkt beim Schloss. Dort gibt es Punsch, Maroni und Musik.",
+     "Du kommst mit dem Bus aus Wien, oder? Der Bus hält beim Busbahnhof. Von dort gehst du geradeaus bis zur Kreuzung und dann rechts. Dann gehst du durch die Fußgängerzone bis zum Schloss. Zu Fuß sind das nur zehn Minuten.",
+     "Ich warte gegenüber vom Eingang, beim Punschstand. Meine Haube ist rot, das siehst du sicher. Ich bin um drei Uhr dort.",
+     "Für deine Mama kaufen wir Kekse und Honig, das ist ihr Wunsch für Weihnachten. Gegen sechs Uhr ist es dunkel und kalt. Dann gehen wir zu meiner Oma. Sie wohnt gleich beim Schloss und kocht Gulasch für alle.",
+     "Um acht fährt dein Bus zurück nach Wien. Ohne Auto ist das kein Problem: Der Busbahnhof ist nicht weit, und ich gehe mit dir bis zum Bus. Bis Samstag! Deine Hanna"
+    ],
+    "qs": [
+     {
+      "q": "Where do Hanna and Sophie go in the afternoon?",
+      "o": [
+       "To the Christmas market by the palace",
+       "To a café in the pedestrian zone",
+       "To Hanna's grandmother's flat"
+      ],
+      "a": 0,
+      "x": "„Am Nachmittag gehen wir zum Christkindlmarkt beim Schloss.“ – zu + Dativ: der Markt → zum; bei + Dativ: das Schloss → beim. der Christkindlmarkt (Austria) = Christmas market; Germany: der Weihnachtsmarkt."
+     },
+     {
+      "q": "How does Sophie get from the bus station to the palace?",
+      "o": [
+       "Straight on, right at the crossroads, through the pedestrian zone",
+       "Left at the crossroads, then through the park",
+       "By taxi, because it is far"
+      ],
+      "a": 0,
+      "x": "„… dann rechts. Dann gehst du durch die Fußgängerzone bis zum Schloss.“ – durch + Akkusativ: die Fußgängerzone → durch die Fußgängerzone."
+     },
+     {
+      "q": "Where will Hanna wait?",
+      "o": [
+       "Opposite the entrance, at the punch stand",
+       "At the bus station",
+       "Behind the palace"
+      ],
+      "a": 0,
+      "x": "„Ich warte gegenüber vom Eingang, beim Punschstand.“ – gegenüber + Dativ: der Eingang → gegenüber vom (= von dem) Eingang."
+     },
+     {
+      "q": "What will they buy for Sophie's mum?",
+      "o": [
+       "Biscuits and honey",
+       "Punch and roast chestnuts",
+       "A red woolly hat"
+      ],
+      "a": 0,
+      "x": "„Für deine Mama kaufen wir Kekse und Honig.“ – für + Akkusativ: deine Mama. die Kekse (Austria, Christmas biscuits); Germany often: die Plätzchen."
+     },
+     {
+      "q": "When does Sophie's bus go back to Vienna?",
+      "o": [
+       "At eight",
+       "At six",
+       "At three"
+      ],
+      "a": 0,
+      "x": "„Um acht fährt dein Bus zurück nach Wien.“ – um + time; nach + city: nach Wien."
+     }
+    ]
    }
   ],
   "steps": [
@@ -21401,7 +21527,9 @@
      99,
      100,
      101,
-     102
+     102,
+     103,
+     104
     ]
    }
   ]
@@ -22936,6 +23064,132 @@
       "a": 0
      }
     ]
+   },
+   {
+    "t": "les",
+    "q": "Woher kommst du, Daniel? (längerer Text)",
+    "txt": [
+     "Julia arbeitet bei einer Firma in Dornbirn. Seit Montag arbeitet dort auch Daniel. Beim Kaffee fragt Julia: „Woher kommst du eigentlich, Daniel?“",
+     "„Ich komme aus Kroatien, aus Zagreb. Ich wohne seit vier Jahren in Österreich. Zuerst war ich in Innsbruck, und vor drei Monaten bin ich nach Dornbirn gezogen.“",
+     "„Und wo wohnst du jetzt?“ – „Bei meiner Schwester. Sie lebt schon seit zehn Jahren hier, und ihre Wohnung ist groß. Aber ich suche selbst eine Wohnung.“",
+     "„Fährst du oft nach Kroatien?“ – „Nein, nicht so oft. Am Wochenende bleibe ich meistens zu Hause, oder ich gehe mit meiner Schwester wandern. Aber zu Weihnachten fahre ich zu meinen Eltern nach Zagreb.“ – „Und woher kommst du, Julia?“ – „Aus Lustenau. Das ist gleich bei Dornbirn.“",
+     "Nach der Arbeit geht Daniel noch zum Bäcker und dann nach Hause. Am Abend ruft er seine Mutter an. Er erzählt: „Die Arbeit ist super, und meine Kollegin Julia ist sehr nett. Sie kommt aus Lustenau, das ist nicht weit von Dornbirn.“"
+    ],
+    "qs": [
+     {
+      "q": "Since when has Daniel worked at the company?",
+      "o": [
+       "Since Monday",
+       "Since last year",
+       "Since four years ago"
+      ],
+      "a": 0,
+      "x": "„Seit Montag arbeitet dort auch Daniel.“ – seit + a point in time: since Monday. German uses the present tense here, English the perfect."
+     },
+     {
+      "q": "How long has Daniel lived in Austria?",
+      "o": [
+       "For four years",
+       "For ten years",
+       "For three months"
+      ],
+      "a": 0,
+      "x": "„Ich wohne seit vier Jahren in Österreich.“ – seit + Dativ plural: die Jahre → seit vier Jahren (+n). Present tense in German, perfect in English."
+     },
+     {
+      "q": "When did Daniel move to Dornbirn?",
+      "o": [
+       "Three months ago",
+       "Four years ago",
+       "On Monday"
+      ],
+      "a": 0,
+      "x": "„… vor drei Monaten bin ich nach Dornbirn gezogen.“ – vor + Dativ = ago: die Monate → vor drei Monaten. With vor, German uses a past tense."
+     },
+     {
+      "q": "Where does Daniel live at the moment?",
+      "o": [
+       "At his sister's",
+       "In his own flat",
+       "With his parents"
+      ],
+      "a": 0,
+      "x": "„Bei meiner Schwester.“ – bei + person = at someone's place: die Schwester → bei meiner Schwester."
+     },
+     {
+      "q": "Where does Daniel go at Christmas?",
+      "o": [
+       "To his parents in Zagreb",
+       "To Innsbruck",
+       "To Julia in Lustenau"
+      ],
+      "a": 0,
+      "x": "„… fahre ich zu meinen Eltern nach Zagreb.“ – zu + person, nach + city without an article."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Samstag in Leoben (längerer Text)",
+    "txt": [
+     "Am Samstag steht Markus Pichler um sieben auf. Um acht geht er zum Bäcker und kauft Semmeln für die Familie. Um halb neun kommt er vom Bäcker zurück, und alle frühstücken zusammen zu Hause.",
+     "Ihr Sohn Felix hat seit Donnerstag Husten. Danach geht seine Frau Eva zur Apotheke. Dort trifft sie ihre Freundin Karin. Karin war vor einer Woche beim Arzt, sie hatte auch Husten.",
+     "Die Tochter Lea ist am Vormittag bei ihrer Freundin Mia. Die beiden machen zusammen die Hausübung für Montag. Um zwölf kommt Lea von Mia nach Hause, und die Familie isst zu Mittag.",
+     "Am Nachmittag geht Markus zur Trafik und kauft eine Zeitung. Dann holt er noch ein Paket von der Post. Das Paket kommt aus Italien, von Evas Bruder. Er wohnt seit fünf Jahren in Triest.",
+     "Am Abend sind alle zu Hause. Felix hustet nicht mehr so viel. Dann machen sie das Paket auf: Es ist voll mit Kaffee, Nudeln und Schokolade. Lea lacht: „Das ist ja wie Weihnachten!“"
+    ],
+    "qs": [
+     {
+      "q": "Where does Markus buy the bread rolls?",
+      "o": [
+       "At the baker's",
+       "At the tobacconist's",
+       "At the post office"
+      ],
+      "a": 0,
+      "x": "„Um acht geht er zum Bäcker und kauft Semmeln.“ – wohin? zu + Dativ: der Bäcker → zum Bäcker. die Semmel (Austria) = bread roll; Germany: das Brötchen."
+     },
+     {
+      "q": "Why does Eva go to the pharmacy?",
+      "o": [
+       "Felix has had a cough since Thursday",
+       "Karin is ill",
+       "Markus needs tea and honey"
+      ],
+      "a": 0,
+      "x": "„Ihr Sohn Felix hat seit Donnerstag Husten.“ – seit + day: since Thursday, with the present tense in German."
+     },
+     {
+      "q": "When was Karin at the doctor's?",
+      "o": [
+       "A week ago",
+       "Since Thursday",
+       "On Saturday morning"
+      ],
+      "a": 0,
+      "x": "„Karin war vor einer Woche beim Arzt.“ – vor + Dativ = ago: die Woche → vor einer Woche. wo? beim (= bei dem) Arzt."
+     },
+     {
+      "q": "Where is Lea in the morning?",
+      "o": [
+       "At her friend Mia's",
+       "At school",
+       "At home"
+      ],
+      "a": 0,
+      "x": "„Die Tochter Lea ist am Vormittag bei ihrer Freundin Mia.“ – wo? bei + person. die Hausübung (Austria) = homework; Germany: die Hausaufgabe."
+     },
+     {
+      "q": "Where does the parcel come from?",
+      "o": [
+       "From Italy, from Eva's brother",
+       "From the tobacconist's",
+       "From Karin"
+      ],
+      "a": 0,
+      "x": "„Das Paket kommt aus Italien, von Evas Bruder.“ – woher? aus + country, von + person."
+     }
+    ]
    }
   ],
   "steps": [
@@ -23022,7 +23276,9 @@
      85,
      86,
      87,
-     88
+     88,
+     89,
+     90
     ]
    }
   ]
@@ -25333,6 +25589,132 @@
      "sie"
     ],
     "h": "Pronomen für „die Rechnung“"
+   },
+   {
+    "t": "les",
+    "q": "Nachhilfe in Hallein (längerer Text)",
+    "txt": [
+     "Jakob ist vierzehn und wohnt mit seinen Eltern in Hallein. Am Freitag hat er eine Schularbeit. Das Fach ist Mathematik, und Jakob versteht die Aufgaben nicht. Am Dienstag schreibt er seiner Nachbarin Laura: „Kannst du mir helfen? Du studierst doch Mathematik!“",
+     "Laura antwortet sofort: „Klar, ich helfe dir. Hast du morgen um vier Zeit? Dann kommst du zu mir.“",
+     "Am Mittwoch ist Jakob bei Laura. Laura fragt: „Wo ist dein Heft? Gibst du es mir?“ Jakob gibt es ihr. Dann sucht er seinen Taschenrechner, aber er findet ihn nicht. „Ich habe ihn zu Hause vergessen!“ Laura lacht: „Kein Problem. Ich borge dir meinen Taschenrechner.“",
+     "Dann erklärt Laura ihm die Aufgaben. Jakob versteht sie nicht sofort. Laura erklärt sie ihm noch einmal, und jetzt versteht er sie. Laura sagt: „Siehst du? Das ist gar nicht so schwer.“",
+     "Am Freitag schreibt Jakob die Schularbeit. Am Montag bekommt er sie zurück: ein Zweier! Jakob ist sehr froh. Er kauft eine Schachtel Mozartkugeln für Laura und bringt sie ihr am Nachmittag. „Danke für deine Hilfe!“, sagt er."
+    ],
+    "qs": [
+     {
+      "q": "Why does Jakob write to Laura?",
+      "o": [
+       "He doesn't understand the maths for his test",
+       "He wants to borrow her bike",
+       "Laura needs help with her studies"
+      ],
+      "a": 0,
+      "x": "„Kannst du mir helfen?“ – helfen + Dativ: ich → mir. die Schularbeit (Austria) = written class test; Germany: die Klassenarbeit."
+     },
+     {
+      "q": "What is the problem with Jakob's calculator?",
+      "o": [
+       "He has left it at home",
+       "It is broken",
+       "Laura has got it"
+      ],
+      "a": 0,
+      "x": "„Ich habe ihn zu Hause vergessen!“ – der Taschenrechner → ihn (Akkusativ, masculine)."
+     },
+     {
+      "q": "What does Laura do?",
+      "o": [
+       "She lends him her calculator",
+       "She buys him a calculator",
+       "She does the exercises for him"
+      ],
+      "a": 0,
+      "x": "„Ich borge dir meinen Taschenrechner.“ – borgen (common in Austria) = to lend; Germany also: leihen. Dativ (dir) before a noun in the Akkusativ."
+     },
+     {
+      "q": "How many times does Laura explain the exercises?",
+      "o": [
+       "Twice",
+       "Once",
+       "Three times"
+      ],
+      "a": 0,
+      "x": "„Laura erklärt sie ihm noch einmal …“ – two pronouns: Akkusativ (sie) before Dativ (ihm)."
+     },
+     {
+      "q": "What does Jakob give Laura on Monday?",
+      "o": [
+       "A box of Mozartkugeln",
+       "His exercise book",
+       "A calculator"
+      ],
+      "a": 0,
+      "x": "„Er kauft eine Schachtel Mozartkugeln für Laura und bringt sie ihr.“ – Akkusativ pronoun (sie) before Dativ pronoun (ihr). ein Zweier (Austria) = grade 2, „good“; Germany: eine Zwei."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Ein Krimi für Frau Leitner (längerer Text)",
+    "txt": [
+     "Frau Leitner wohnt in Gmunden und liest sehr viel. Jeden Donnerstag geht sie zur Bücherei. Heuer hat sie schon dreißig Bücher gelesen. Heute bringt sie zwei Bücher zurück.",
+     "Der Bibliothekar, Herr Aigner, sagt: „Grüß Gott, Frau Leitner! Wie waren die Bücher?“ – „Das Kochbuch war super. Ich habe es meiner Tochter gezeigt, und jetzt kauft sie es auch.“",
+     "Dann sagt Frau Leitner: „Ich suche ein Buch für meinen Enkel. Er ist sechs und liebt Dinosaurier.“ Herr Aigner holt zwei Bücher und zeigt sie ihr. Frau Leitner nimmt beide und sagt: „Die lese ich ihm am Sonntag vor.“",
+     "„Und haben Sie den Krimi von Anna Berger? Meine Freundin hat ihn mir empfohlen.“ – „Leider ist er gerade nicht da. Aber ich kann ihn Ihnen reservieren. Am Montag ist er wieder da. Dann rufe ich Sie an.“ – „Danke, das ist sehr nett von Ihnen.“",
+     "Am Montag um zehn klingelt das Telefon. Herr Aigner sagt: „Der Krimi ist da. Sie können ihn heute holen.“ Frau Leitner antwortet: „Super, danke! Ich komme am Nachmittag.“"
+    ],
+    "qs": [
+     {
+      "q": "What did Frau Leitner do with the cookbook?",
+      "o": [
+       "She showed it to her daughter",
+       "She gave it to her grandson",
+       "She lost it"
+      ],
+      "a": 0,
+      "x": "„Ich habe es meiner Tochter gezeigt.“ – zeigen + Dativ (person) + Akkusativ (thing): das Kochbuch → es."
+     },
+     {
+      "q": "Who is the book about dinosaurs for?",
+      "o": [
+       "Her six-year-old grandson",
+       "Her daughter",
+       "Herr Aigner"
+      ],
+      "a": 0,
+      "x": "„Ich suche ein Buch für meinen Enkel. Er ist sechs …“ – für + Akkusativ: der Enkel → für meinen Enkel."
+     },
+     {
+      "q": "Who recommended the crime novel?",
+      "o": [
+       "Her friend",
+       "Her daughter",
+       "The librarian"
+      ],
+      "a": 0,
+      "x": "„Meine Freundin hat ihn mir empfohlen.“ – two pronouns: Akkusativ (ihn) before Dativ (mir)."
+     },
+     {
+      "q": "What does Herr Aigner offer?",
+      "o": [
+       "To reserve the book for her",
+       "To buy the book for her",
+       "To bring the book to her flat"
+      ],
+      "a": 0,
+      "x": "„Ich kann ihn Ihnen reservieren.“ – Akkusativ pronoun (ihn) before Dativ pronoun (Ihnen, polite form)."
+     },
+     {
+      "q": "How does Frau Leitner find out that the book is back?",
+      "o": [
+       "Herr Aigner phones her",
+       "Her friend tells her",
+       "She sees it on Thursday"
+      ],
+      "a": 0,
+      "x": "„Dann rufe ich Sie an.“ – anrufen + Akkusativ: Sie (polite form). heuer (Austria) = this year; Germany: dieses Jahr."
+     }
+    ]
    }
   ],
   "steps": [
@@ -25424,7 +25806,9 @@
      128,
      129,
      130,
-     131
+     131,
+     132,
+     133
     ]
    }
   ]
@@ -26893,6 +27277,132 @@
      "Es gefällt mir hier sehr gut, aber der Winter ist mir zu kalt.",
      "Es gefällt mir hier sehr gut. Nur der Winter ist mir zu kalt."
     ]
+   },
+   {
+    "t": "les",
+    "q": "Beim Heurigen in Baden (längerer Text)",
+    "txt": [
+     "Am Freitag feiert Tobias seinen Geburtstag beim Heurigen in Baden. Acht Freunde kommen, und alle gratulieren ihm: „Alles Gute zum Geburtstag!“",
+     "Der Garten ist schön, und das Wetter passt auch. Tobias trinkt gern Wein, aber der Wein schmeckt seiner Freundin Lisa nicht so gut. Sie bestellt einen Gespritzten. Max mag keinen Alkohol und trinkt Apfelsaft. Zum Essen gibt es Brot und Käse. Das schmeckt allen sehr gut.",
+     "Dann gibt Lisa Tobias ein Geschenk: ein Hemd. „Gefällt es dir?“, fragt sie. „Ja, es gefällt mir sehr! Aber passt es mir auch?“ Tobias probiert es gleich: Es passt ihm genau. Max lacht: „Die Farbe steht dir!“",
+     "Um zehn gehen alle nach Hause. Da ist noch ein Schal. Tobias fragt: „Wem gehört der Schal?“ – „Der gehört mir!“, ruft Max. „Danke! Meine Oma hat ihn gemacht, ich mag ihn sehr.“",
+     "Am Samstag schreibt Tobias seinen Freunden: „Danke für den Abend! Es hat mir sehr gut gefallen. Und danke für das Hemd, Lisa – ich trage es heute schon!“"
+    ],
+    "qs": [
+     {
+      "q": "Why are the friends at the Heuriger?",
+      "o": [
+       "It is Tobias's birthday",
+       "Lisa has a new job",
+       "Max is moving to Baden"
+      ],
+      "a": 0,
+      "x": "„… alle gratulieren ihm.“ – gratulieren + Dativ: Tobias → ihm. der Heurige (Austria) = wine tavern serving new wine; Germany: die Straußwirtschaft."
+     },
+     {
+      "q": "What does Lisa drink?",
+      "o": [
+       "A wine spritzer",
+       "Apple juice",
+       "Red wine"
+      ],
+      "a": 0,
+      "x": "„Der Wein schmeckt seiner Freundin Lisa nicht so gut. Sie bestellt einen Gespritzten.“ – schmecken + Dativ. der Gespritzte (Austria) = wine with soda water; Germany: die Weinschorle."
+     },
+     {
+      "q": "What does Tobias ask about the shirt?",
+      "o": [
+       "Whether it fits him",
+       "Whether it was expensive",
+       "Where Lisa bought it"
+      ],
+      "a": 0,
+      "x": "„Aber passt es mir auch?“ – passen + Dativ = to fit (size): mir."
+     },
+     {
+      "q": "Whose scarf is it?",
+      "o": [
+       "Max's",
+       "Lisa's",
+       "Tobias's grandmother's"
+      ],
+      "a": 0,
+      "x": "„Wem gehört der Schal?“ – „Der gehört mir!“ – gehören + Dativ: wem? → mir."
+     },
+     {
+      "q": "What does Tobias write on Saturday?",
+      "o": [
+       "That he liked the evening very much",
+       "That the wine was bad",
+       "That the shirt is too small"
+      ],
+      "a": 0,
+      "x": "„Es hat mir sehr gut gefallen.“ – gefallen + Dativ; Perfekt with haben: hat … gefallen."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Umtauschen in Feldkirch (längerer Text)",
+    "txt": [
+     "Nina hat vor einer Woche in Feldkirch Schuhe gekauft. Zu Hause probiert sie sie noch einmal: Sie passen ihr nicht, sie sind zu klein. Und die Farbe gefällt ihr auch nicht mehr.",
+     "Am Samstag fährt Nina mit dem Bus zum Geschäft. Die Verkäuferin fragt: „Grüß Gott! Kann ich Ihnen helfen?“ – „Ja, bitte. Die Schuhe passen mir leider nicht. Kann ich sie umtauschen?“",
+     "„Natürlich. Haben Sie den Kassabon?“ Nina sucht kurz und findet ihn. Sie gibt ihn der Verkäuferin. „Danke. Welche Größe brauchen Sie denn?“ – „Neununddreißig, bitte.“",
+     "Die Verkäuferin bringt ihr Stiefel, Größe neununddreißig. Nina probiert sie: Sie passen ihr genau, und die Farbe gefällt ihr sehr. Aber die Stiefel kosten zwanzig Euro mehr. Nina zahlt die zwanzig Euro mit Karte. Dann dankt sie der Verkäuferin für die Hilfe.",
+     "Am Abend zeigt Nina die Stiefel ihrer Mitbewohnerin Clara. Clara sagt: „Wow, die gefallen mir! Und passen sie dir auch?“ – „Ja, genau. Und sie sind sehr bequem.“"
+    ],
+    "qs": [
+     {
+      "q": "What is wrong with the shoes?",
+      "o": [
+       "They are too small, and she doesn't like the colour",
+       "They are too big",
+       "They are broken"
+      ],
+      "a": 0,
+      "x": "„Sie passen ihr nicht, sie sind zu klein. Und die Farbe gefällt ihr auch nicht mehr.“ – passen and gefallen + Dativ: Nina → ihr."
+     },
+     {
+      "q": "What does the shop assistant ask first?",
+      "o": [
+       "Whether she can help her",
+       "Whether Nina has a receipt",
+       "Which size Nina needs"
+      ],
+      "a": 0,
+      "x": "„Kann ich Ihnen helfen?“ – helfen + Dativ: Sie (polite) → Ihnen."
+     },
+     {
+      "q": "What does Nina need for the exchange?",
+      "o": [
+       "The receipt",
+       "Her passport",
+       "The shoebox"
+      ],
+      "a": 0,
+      "x": "„Haben Sie den Kassabon?“ – der Kassabon (Austria) = receipt; Germany: der Kassenbon, der Kassenzettel."
+     },
+     {
+      "q": "What does Nina get in the end?",
+      "o": [
+       "Boots in size 39 for twenty euros more",
+       "The same shoes in a bigger size",
+       "Her money back"
+      ],
+      "a": 0,
+      "x": "„Die Verkäuferin bringt ihr Stiefel, Größe neununddreißig. … Aber die Stiefel kosten zwanzig Euro mehr.“ – bringen + Dativ (ihr) + Akkusativ (Stiefel)."
+     },
+     {
+      "q": "Whom does Nina thank?",
+      "o": [
+       "The shop assistant",
+       "Her flatmate Clara",
+       "The bus driver"
+      ],
+      "a": 0,
+      "x": "„Dann dankt sie der Verkäuferin für die Hilfe.“ – danken + Dativ: die Verkäuferin → der Verkäuferin; für + Akkusativ."
+     }
+    ]
    }
   ],
   "th": "<p class=\"tip\"><b>Recap:</b> see d35 (the four cases), section 5 – the case finder and the list of Dativ verbs.</p><p class=\"rule\"><b>The most important things</b></p><ul><li>Some verbs take a <b>dative</b> object: <i>helfen, danken, gratulieren</i> – <i>Ich helfe dir</i>, not <i>dich</i>.</li><li>With <i>gehören, gefallen, schmecken, passen</i> the thing is the subject and the person is in the dative.</li><li>The verb agrees with the thing: <i>Die Schuhe passen mir.</i></li><li>English „I like …“: <i>… gefällt mir</i>, for food <i>… schmeckt mir</i>, in general <i>Ich mag …</i>.</li></ul><h3>1. Overview: the dative verbs</h3><table><tr><th>Verb</th><th>Example</th><th>English</th></tr><tr><td>helfen</td><td>Ich helfe dir.</td><td>I help you.</td></tr><tr><td>danken</td><td>Wir danken Ihnen.</td><td>We thank you.</td></tr><tr><td>gratulieren</td><td>Ich gratuliere dir zum Geburtstag.</td><td>I congratulate you – Happy birthday!</td></tr><tr><td>gehören</td><td>Der Schlüssel gehört mir.</td><td>The key belongs to me.</td></tr><tr><td>gefallen</td><td>Die Wohnung gefällt mir.</td><td>I like the flat.</td></tr><tr><td>schmecken</td><td>Der Kuchen schmeckt mir.</td><td>I like the cake.</td></tr><tr><td>passen</td><td>Die Schuhe passen mir. – Passt dir Montag?</td><td>The shoes fit me. – Does Monday suit you?</td></tr></table><h3>2. helfen, danken, gratulieren</h3><ul><li>The person is in the dative: <i>Ich helfe der Nachbarin. Wir danken dem Nachbarn.</i></li><li>Also with the dative: <b>antworten</b> – <i>Ich antworte dir morgen.</i> · <b>glauben</b> (a person) – <i>Ich glaube dir.</i> · <b>zuhören</b> – <i>Wir hören der Lehrerin zu.</i></li><li>Compare accusative verbs: <i>Ich besuche dich. Ich frage ihn.</i></li></ul><p class=\"tip\">Good to know: everyday phrases with the dative</p><table><tr><th>Deutsch</th><th>English</th></tr><tr><td>Es tut mir leid.</td><td>I'm sorry.</td></tr><tr><td>Was fehlt Ihnen? – Was fehlt dir?</td><td>What's the matter? (e.g. at the doctor's)</td></tr><tr><td>Mir ist kalt. – Mir ist warm.</td><td>I'm cold. – I'm warm.</td></tr><tr><td>Mir ist schlecht.</td><td>I feel sick.</td></tr><tr><td>Wie geht es dir? – Mir geht es gut.</td><td>How are you? – I'm fine.</td></tr><tr><td>Der Kopf tut mir weh.</td><td>My head hurts. (more in d08b)</td></tr><tr><td>Das ist mir zu teuer.</td><td>That's too expensive for me.</td></tr><tr><td>Das ist mir egal.</td><td>I don't mind. / I don't care.</td></tr><tr><td>Du fehlst mir.</td><td>I miss you.</td></tr></table><ul><li>The person is in the dative, there is no <i>ich</i>: <i>Mir ist kalt</i>, not <i>Ich bin kalt</i>.</li><li><i>zu</i> + adjective + dative = too … for someone: <i>Die Zimmer sind mir zu klein.</i> = <i>Die Zimmer sind zu klein für mich.</i></li></ul><h3>3. gehören, gefallen, schmecken, passen</h3><table><tr><th>Subject – the thing</th><th>Verb</th><th>Dative – the person</th></tr><tr><td>Die Wohnung</td><td>gefällt</td><td>mir.</td></tr><tr><td>Die Schuhe</td><td>passen</td><td>mir.</td></tr><tr><td>Der Kuchen</td><td>schmeckt</td><td>uns.</td></tr></table><ul><li>The thing is the subject, so the verb agrees with the thing: <i>Die Schuhe passen</i> – plural.</li><li>The dative can also come first: <i>Mir gefällt die Wohnung.</i></li></ul><h3>4. How to say „I like“</h3><table><tr><th>English</th><th>Deutsch</th><th>When?</th></tr><tr><td>I like the flat.</td><td>Die Wohnung <b>gefällt</b> mir.</td><td>you see or experience it</td></tr><tr><td>I like the soup.</td><td>Die Suppe <b>schmeckt</b> mir.</td><td>food and drink</td></tr><tr><td>I like cake. I like her.</td><td>Ich <b>mag</b> Kuchen. Ich <b>mag</b> sie.</td><td>in general, also people (<i>mögen</i> + Akkusativ)</td></tr><tr><td>I like cooking.</td><td>Ich koche <b>gern</b>.</td><td>an activity</td></tr><tr><td>I like it in Vienna.</td><td>Es <b>gefällt</b> mir in Wien.</td><td>a place, a stay</td></tr></table><ul><li><i>mögen</i>: <i>ich mag, du magst, er/sie/es mag, wir mögen, ihr mögt, sie/Sie mögen</i>.</li></ul><p class=\"tip\">⚠ <b>Watch out</b></p><table><tr><th>✗ wrong</th><th>✓ correct</th></tr><tr><td>Ich helfe dich.</td><td>Ich helfe dir.</td></tr><tr><td>Ich gefalle die Wohnung.</td><td>Die Wohnung gefällt mir.</td></tr><tr><td>Die Schuhe passt mir.</td><td>Die Schuhe passen mir.</td></tr><tr><td>Wir schmecken den Kuchen.</td><td>Der Kuchen schmeckt uns.</td></tr></table><p class=\"tip\">🇦🇹 <b>Austria</b></p><ul><li><i>der Paradeiser, die Paradeiser</i> = tomato. Germany: <i>die Tomate</i>. – <i>Die Paradeiser schmecken mir.</i></li><li><i>der Kasten, die Kästen</i> = wardrobe, cupboard. Germany: <i>der Schrank</i>.</li></ul><h3>Verb forms in this topic</h3><table><tr><th>Infinitiv</th><th>Präteritum (er/sie)</th><th>Perfekt (er/sie)</th></tr><tr><td>helfen (er hilft)</td><td>half</td><td>hat geholfen</td></tr><tr><td>gefallen (es gefällt)</td><td>gefiel</td><td>hat gefallen</td></tr><tr><td>gehören, passen, schmecken, danken</td><td>gehörte, passte, schmeckte, dankte</td><td>hat gehört, gepasst, geschmeckt, gedankt</td></tr><tr><td>gratulieren</td><td>gratulierte</td><td>hat gratuliert</td></tr><tr><td>mögen (er mag)</td><td>mochte</td><td>hat gemocht</td></tr></table>",
@@ -26977,7 +27487,9 @@
      81,
      83,
      84,
-     85
+     85,
+     86,
+     87
     ]
    }
   ]

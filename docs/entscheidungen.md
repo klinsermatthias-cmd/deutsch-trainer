@@ -90,3 +90,8 @@
 - 11 neue `les`-Texte (155–180 Wörter, 4–5 mc-Fragen mit `x`): je 2 in d04, d04b, d05, d05b, 3 in d35; neue Szenen/Namen/Städte (Wels, Grinzing, Kitzbühel, St. Pölten), hörtauglich, Stoff nur bis zum Thema.
 - 103 neue `GLOSS_EXTRA`-Einträge (u. a. Patschen, Gewand, Würstel, Semmelbrösel, Marillenknödel, Postkästen mit „Germany: …“).
 - Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Komposita ohne eigene Seite (Jackentasche, Sporttasche, Gaststube, Berghütte, Handyempfang, Packliste, Hüttenwirt, Schuhgeschäft, Stadtrad) über das Grundwort; ohne Quelle: Grinzing, St. Pölten (Ortsnamen).
+
+## 03.12.2026 – Lange Lesetexte d09–d06b (D-1203-3, Paket 3/7)
+- 8 neue `les`-Texte (150–200 Wörter, 4–5 mc-Fragen mit `x`), je 2 in d09, d09b, d06, d06b, im letzten Schritt: Zahnarzt in Villach, Christkindlmarkt (Eisenstadt), Daniel in Dornbirn, Samstag in Leoben, Nachhilfe in Hallein, Krimi für Frau Leitner (Gmunden), Heuriger in Baden, Umtauschen in Feldkirch; hörtauglich, Stoff nur bis zum Thema.
+- 43 neue `GLOSS_EXTRA`-Einträge (u. a. Maroni, Trafik, Schularbeit, Kassabon, Gespritzter mit „Germany: …“; Ortsnamen mit Eintrag, Personennamen ohne).
+- Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; Gespritzter, Heuriger, Trafik, Maroni über de.wiktionary; Punschstand ohne eigene Seite (Punsch + Stand). Prüfvermerk gesetzt.

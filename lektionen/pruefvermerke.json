@@ -61,15 +61,15 @@
   },
   "d06": {
     "d": "2026-12-03",
-    "q": "Inhalt unverändert seit letzter Prüfung (Duden, DWDS, Wiktionary, lingolia); nur req ohne d03 und Reihenfolge (D-1203-1), vorgriff.mjs ohne d03-Treffer",
-    "c": "D-1203-1",
-    "h": "9806c791aaad"
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "024e84b5f73f"
   },
   "d06b": {
     "d": "2026-12-03",
-    "q": "Inhalt unverändert seit letzter Prüfung (Duden, DWDS, Wiktionary, lingolia); nur req ohne d03 und Reihenfolge (D-1203-1), vorgriff.mjs ohne d03-Treffer",
-    "c": "D-1203-1",
-    "h": "7d1632f44ff1"
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "4dca2afb4f2e"
   },
   "d07": {
     "d": "2026-12-03",
@@ -96,16 +96,16 @@
     "h": "ae19b007c172"
   },
   "d09": {
-    "d": "2026-10-25",
-    "q": "en/de.wiktionary, duden.de, dwds.de, lingolia, de.wikipedia (Bahnsteig)",
-    "c": "D-1025-9",
-    "h": "f810c2f4f92c"
+    "d": "2026-12-03",
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "6ce28dc7b88b"
   },
   "d09b": {
-    "d": "2026-10-25",
-    "q": "en.wiktionary (fi: pöytä, puutarha, voida, tulla, mennä); finnische Standardformen sonst ohne Quelle",
-    "c": "D-1025-10",
-    "h": "d710d3672da3"
+    "d": "2026-12-03",
+    "q": "en.wiktionary, de.wiktionary (über tools/quellen.mjs); Komposita über Grundwort",
+    "c": "D",
+    "h": "4a50994adc9d"
   },
   "w01": {
     "d": "2026-10-25",
