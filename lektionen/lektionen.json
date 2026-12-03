@@ -2704,6 +2704,85 @@
       "x": "„Den PIN-Code habe ich aber noch nicht bekommen.“ – bekommen has no ge- (prefix be-). The card itself has already arrived."
      }
     ]
+   },
+   {
+    "t": "mc",
+    "q": "„I lived in Graz for two years.“ (now I live in Linz) – how do you say it in German?",
+    "o": [
+     "Ich habe zwei Jahre in Graz gewohnt.",
+     "Ich wohne seit zwei Jahren in Graz.",
+     "Ich bin zwei Jahre in Graz gewohnt.",
+     "Ich habe seit zwei Jahren Graz gewohnt."
+    ],
+    "a": 0,
+    "x": "Not true any more → Perfekt, without seit: Ich habe zwei Jahre in Graz gewohnt. Still true now → Präsens + seit: Ich wohne seit zwei Jahren in Linz. wohnen takes haben."
+   },
+   {
+    "t": "mc",
+    "q": "Which sentence is correct?",
+    "o": [
+     "Wir haben im Park eine Pause gemacht.",
+     "Wir haben gemacht im Park eine Pause.",
+     "Wir haben im Park gemacht eine Pause.",
+     "Wir gemacht haben im Park eine Pause."
+    ],
+    "a": 0,
+    "x": "haben at position 2, Partizip II at the very end: Wir haben … eine Pause gemacht."
+   },
+   {
+    "t": "zuo",
+    "q": "Präteritum, Perfekt oder Futur?",
+    "h": "Nur erkennen – zu jedem Satz die Zeitform wählen.",
+    "p": [
+     [
+      "Sie kaufte ein.",
+      "Präteritum"
+     ],
+     [
+      "Sie hat eingekauft.",
+      "Perfekt"
+     ],
+     [
+      "Sie wird einkaufen.",
+      "Futur"
+     ],
+     [
+      "Wir flogen nach Wien.",
+      "Präteritum"
+     ],
+     [
+      "Wir sind nach Wien geflogen.",
+      "Perfekt"
+     ],
+     [
+      "Wir werden nach Wien fliegen.",
+      "Futur"
+     ]
+    ],
+    "x": "Präteritum: one verb form (kaufte ein, flog). Perfekt: haben/sein + Partizip II. Futur: werden + infinitive."
+   },
+   {
+    "t": "zuo",
+    "q": "Präteritum erkennen: Welche Grundform gehört dazu?",
+    "h": "Nur erkennen – zu jeder Form den Infinitiv wählen.",
+    "p": [
+     [
+      "er schlief aus",
+      "ausschlafen"
+     ],
+     [
+      "sie zog um",
+      "umziehen"
+     ],
+     [
+      "es passierte",
+      "passieren"
+     ],
+     [
+      "er stand auf",
+      "aufstehen"
+     ]
+    ]
    }
   ],
   "steps": [
@@ -2807,7 +2886,11 @@
      142,
      143,
      144,
-     145
+     145,
+     146,
+     147,
+     148,
+     149
     ]
    }
   ]
@@ -4553,6 +4636,85 @@
       "x": "„Seit Donnerstag hat Frau Wallner einen Zweitschlüssel.“ – seit + present tense: the situation continues now."
      }
     ]
+   },
+   {
+    "t": "mc",
+    "q": "Am Samstag ___ ich meine Mutter zum Arzt gefahren.",
+    "o": [
+     "habe",
+     "bin",
+     "hat",
+     "ist"
+    ],
+    "a": 0,
+    "x": "fahren + object (meine Mutter) → haben: Ich habe meine Mutter gefahren. Without an object (moving yourself) → sein: Ich bin zum Arzt gefahren."
+   },
+   {
+    "t": "mc",
+    "q": "Ich ___ mich am Abend schnell umgezogen und ___ ins Theater gegangen.",
+    "o": [
+     "habe … bin",
+     "bin … bin",
+     "habe … habe",
+     "bin … habe"
+    ],
+    "a": 0,
+    "x": "sich umziehen (change clothes) is reflexive → haben. gehen = movement → sein. Careful: umziehen (move house) → sein: Wir sind nach Graz umgezogen."
+   },
+   {
+    "t": "zuo",
+    "q": "Perfekt mit haben oder sein?",
+    "h": "zu jeder Wendung das Hilfsverb wählen",
+    "p": [
+     [
+      "im Spital bleiben",
+      "sein"
+     ],
+     [
+      "eine Stunde schwimmen",
+      "sein"
+     ],
+     [
+      "um sechs aufwachen",
+      "sein"
+     ],
+     [
+      "im Wartezimmer sitzen",
+      "sein"
+     ],
+     [
+      "am Abend tanzen",
+      "haben"
+     ],
+     [
+      "die Kinder zur Schule fahren",
+      "haben"
+     ],
+     [
+      "sich anziehen",
+      "haben"
+     ],
+     [
+      "im Garten arbeiten",
+      "haben"
+     ]
+    ],
+    "x": "sein: bleiben, movement (also schwimmen), change of state (aufwachen) and – in Austria – sitzen/stehen/liegen. haben: tanzen, fahren + object, reflexive verbs, arbeiten."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Wir",
+     "sind",
+     "am",
+     "Sonntag",
+     "daheimgeblieben"
+    ],
+    "a": [
+     "Wir sind am Sonntag daheimgeblieben.",
+     "Am Sonntag sind wir daheimgeblieben."
+    ],
+    "de": "We stayed at home on Sunday."
    }
   ],
   "th": "<p class=\"rule\"><b>The most important things</b></p><ul><li><b>sein</b>: movement (going somewhere or moving along), a change of state, and <i>sein, bleiben, passieren</i>: <i>Ich <b>bin</b> nach Linz gefahren.</i></li><li><b>haben</b>: all other verbs – also verbs with an accusative object (<i>fahren</i> + object) and all reflexive verbs: <i>Ich <b>habe</b> mich umgezogen.</i></li><li>In Austria also: <i>ich <b>bin</b> gesessen, gestanden, gelegen</i>.</li></ul><h3>1. Ask yourself: haben or sein?</h3><ol><li>Is there an <b>accusative object</b> (someone or something that is driven, bought, seen … – not a time like <i>eine Stunde</i>) or is the verb <b>reflexive</b> (<i>sich …</i>)? → <b>haben</b>: <i>Ich habe meine Schwester gefahren. Ich habe mich umgezogen.</i></li><li>Does someone <b>move</b> – go somewhere, walk, hike, swim, ski – or does something <b>change</b> (awake → asleep, child → adult)? → <b>sein</b>: <i>Ich bin nach Linz gefahren. Ich bin eingeschlafen.</i></li><li>Is it <b>sein, bleiben</b> or <b>passieren</b>? → <b>sein</b>.</li><li>Everything else → <b>haben</b>: <i>Ich habe lange geschlafen. Wir haben getanzt.</i></li></ol><table><tr><th>Group</th><th>Example</th></tr><tr><td>movement</td><td>Er ist nach Graz gefahren. Er ist geschwommen.</td></tr><tr><td>change of state</td><td>Er ist eingeschlafen.</td></tr><tr><td>sein, bleiben, passieren</td><td>Er ist zu Hause geblieben.</td></tr><tr><td>everything else</td><td>Er hat lange geschlafen.</td></tr><tr><td>fahren with an object</td><td>Er hat das Auto gefahren.</td></tr><tr><td>reflexive verbs</td><td>Er hat sich umgezogen.</td></tr></table><p>The first three groups take <b>sein</b>, the last three take <b>haben</b>. The forms of <i>sein</i>:</p><table><tr><th>Person</th><th>sein</th></tr><tr><td>ich</td><td>bin</td></tr><tr><td>du</td><td>bist</td></tr><tr><td>er / sie / es</td><td>ist</td></tr><tr><td>wir</td><td>sind</td></tr><tr><td>ihr</td><td>seid</td></tr><tr><td>sie / Sie</td><td>sind</td></tr></table><h3>2. sein: movement</h3><ul><li>gehen → ist gegangen, kommen → ist gekommen, fahren → ist gefahren, fliegen → ist geflogen, laufen → ist gelaufen, wandern → ist gewandert, umziehen → ist umgezogen, aufstehen → ist aufgestanden (from lying to standing)</li><li><i>Wir sind am Samstag wandern gegangen.</i></li><li><i>Im Mai bin ich nach Linz umgezogen.</i></li><li>Verbs that say <b>how you move</b> – <i>gehen, laufen, wandern, schwimmen, Rad fahren, Ski fahren</i> – take <b>sein</b>, even without a destination: <i>Wir sind am Sonntag Ski gefahren. Ich bin eine Stunde geschwommen.</i></li><li>Movement <b>on the spot</b> – <i>tanzen, turnen, Sport machen</i> – takes <b>haben</b>: <i>Wir haben getanzt.</i></li><li>Good to know: for swimming as a sport, Duden also accepts <i>haben</i> (<i>Er hat früher viel geschwommen.</i>), but <i>sein</i> is always correct.</li></ul><h3>3. sein: change of state</h3><ul><li>aufwachen, einschlafen, werden – something changes: awake → asleep, child → adult.</li><li><i>Ich bin um sechs aufgewacht. – Sie ist Ärztin geworden.</i></li><li>But no change: <i>Ich habe lange geschlafen.</i></li></ul><h3>4. sein: sein, bleiben, passieren</h3><ul><li>These three take sein, although there is no movement.</li><li><i>Ich bin krank gewesen. – Wir sind zu Hause geblieben. – Was ist passiert?</i></li><li>In Austria also: <i>Wir sind daheimgeblieben.</i> (<i>daheim</i> = zu Hause – used in Austria, Switzerland and southern Germany)</li><li>Also with sein, but less frequent: <i>geschehen</i> (= passieren) and <i>gelingen</i> (= to work out well): <i>Was ist geschehen? Der Kuchen ist gut gelungen.</i></li></ul><h3>5. fahren and umziehen: two verbs, two meanings</h3><table><tr><th>Verb</th><th>Example</th><th>Why?</th></tr><tr><td>fahren without an object</td><td>Ich bin nach Graz gefahren.</td><td>movement → sein</td></tr><tr><td>fahren with an object</td><td>Ich habe meinen Sohn zur Schule gefahren.</td><td>someone or something is driven → haben</td></tr><tr><td>umziehen</td><td>Ich bin nach Linz umgezogen.</td><td>moved house → sein</td></tr><tr><td>sich umziehen</td><td>Ich habe mich umgezogen.</td><td>reflexive → haben</td></tr></table><h3>6. Speaking about the past: war, hatte, musste</h3><ul><li>For <i>sein</i>, <i>haben</i> and modal verbs people mostly use the Präteritum: <i>Es war schön. Ich hatte keine Zeit. Ich musste arbeiten.</i></li><li>In Austria you also often hear the Perfekt: <i>Ich bin krank gewesen. Ich habe keine Zeit gehabt.</i> Both are correct.</li><li><i>ich</i> and <i>er/sie/es</i> have the same form: <i>ich war, er war</i>.</li></ul><table><tr><th>Person</th><th>sein · haben · müssen</th></tr><tr><td>ich</td><td>war · hatte · musste</td></tr><tr><td>du</td><td>warst · hattest · musstest</td></tr><tr><td>er / sie / es</td><td>war · hatte · musste</td></tr><tr><td>wir</td><td>waren · hatten · mussten</td></tr><tr><td>ihr</td><td>wart · hattet · musstet</td></tr><tr><td>sie / Sie</td><td>waren · hatten · mussten</td></tr></table><p class=\"tip\">🇦🇹 <b>Austria</b></p><ul><li><i>sitzen, stehen, liegen</i> take <b>sein</b>: <i>Ich bin lange im Wartezimmer gesessen.</i></li><li>In northern and central Germany: <i>Ich habe gesessen.</i> Both are correct.</li></ul><p class=\"tip\">⚠ <b>Watch out</b></p><table><tr><th>✗ wrong</th><th>✓ correct</th></tr><tr><td>Ich habe nach Hause gegangen.</td><td>Ich bin nach Hause gegangen.</td></tr><tr><td>Er ist das Auto gefahren.</td><td>Er hat das Auto gefahren.</td></tr><tr><td>Ich bin mich umgezogen.</td><td>Ich habe mich umgezogen.</td></tr><tr><td>Was hat passiert?</td><td>Was ist passiert?</td></tr></table>",
@@ -4656,7 +4818,11 @@
      93,
      94,
      100,
-     101
+     101,
+     102,
+     103,
+     104,
+     105
     ]
    }
   ]
@@ -21433,6 +21599,84 @@
       "x": "„Um acht fährt dein Bus zurück nach Wien.“ – um + time; nach + city: nach Wien."
      }
     ]
+   },
+   {
+    "t": "mc",
+    "q": "„Gehen Sie bis zur Kreuzung und biegen Sie dann rechts ab.“ – What does it mean?",
+    "o": [
+     "Go as far as the crossroads, then turn right.",
+     "Go past the crossroads, then turn left.",
+     "Go to the traffic lights, then turn right.",
+     "Stop at the crossroads, then go straight on."
+    ],
+    "a": 0,
+    "x": "bis zur Kreuzung = as far as the crossroads; rechts = right; abbiegen = to turn (separable: biegen Sie … ab)."
+   },
+   {
+    "t": "mc",
+    "q": "Which sentence is correct?",
+    "o": [
+     "Ich fahre mit dem Zug bis Linz.",
+     "Ich fahre mit dem Zug bis zum Linz.",
+     "Ich fahre mit dem Zug bis zur Linz.",
+     "Ich fahre mit den Zug bis Linz."
+    ],
+    "a": 0,
+    "x": "Names without an article (cities, countries): bis alone – bis Linz. With an article: bis zum Karlsplatz, bis zur Kreuzung. mit + dative: mit dem Zug."
+   },
+   {
+    "t": "zuo",
+    "q": "der, den oder dem?",
+    "h": "zu jeder Wendung den Artikel wählen – Dativ oder Akkusativ?",
+    "p": [
+     [
+      "mit ___ U-Bahn",
+      "der"
+     ],
+     [
+      "bei ___ Haltestelle",
+      "der"
+     ],
+     [
+      "gegenüber ___ Bahnhof",
+      "dem"
+     ],
+     [
+      "nach ___ Kurs",
+      "dem"
+     ],
+     [
+      "durch ___ Park",
+      "den"
+     ],
+     [
+      "ohne ___ Fahrschein",
+      "den"
+     ],
+     [
+      "für ___ Kollegen",
+      "den"
+     ]
+    ],
+    "x": "Dative (mit, bei, gegenüber, nach …): der U-Bahn, dem Bahnhof. Accusative (durch, ohne, für …): den Park, den Fahrschein, den Kollegen."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "An",
+     "der",
+     "Ampel",
+     "biegen",
+     "Sie",
+     "links",
+     "ab"
+    ],
+    "a": [
+     "An der Ampel biegen Sie links ab.",
+     "Biegen Sie an der Ampel links ab.",
+     "Sie biegen an der Ampel links ab."
+    ],
+    "de": "Turn left at the traffic lights."
    }
   ],
   "steps": [
@@ -21529,7 +21773,11 @@
      101,
      102,
      103,
-     104
+     104,
+     105,
+     106,
+     107,
+     108
     ]
    }
   ]

@@ -115,3 +115,8 @@
 - 6 neue `les`-Texte (150–250 Wörter, 4–5 mc-Fragen mit `x`), je 1 in w01–w06, im letzten Schritt: Wohnungsbesichtigung in Innsbruck, Vorstellungsgespräch in Linz, Unfall im Garten, Verlängerung der Aufenthaltsbewilligung, Paul kocht für Freunde, Radtour durch die Wachau. Nur Präsens und Hauptsätze (Stand d01–d02b).
 - 52 neue `GLOSS_EXTRA`-Einträge (u. a. Stelleninserat, Schwammerlsauce, Marillenbaum mit bundesdeutschem Gegenstück, Röntgenbild, Sanitäter, Durchsage).
 - Quellen: Wiktionary (en/de) für Formen, Genus, Plural, Stammformen; ohne Quelle: Bürokauffrau, Stelleninserat, Möbelfirma, Schwammerlsauce, Pilzsoße, Marillenbaum, Aprikosenbaum, „bis dahin“.
+
+## 03.12.2026 – Mehr Auswahl-Übungen in d01b/5, d01/5, d09/4 (D-1203-5)
+- Je 4 neue Übungen ohne Tippen hinten angehängt (nur `mc`, `zuo`, `ord`), damit diese Schritte nicht fast nur Schreiben sind: d01b ex102–105 (haben/sein, fahren mit Objekt, sich umziehen/umziehen, Sortieren, Satz ordnen), d01 ex146–149 (Perfekt ohne „seit“, Satzklammer, Zeitform erkennen, Präteritum → Infinitiv), d09 ex105–108 (Wegbeschreibung verstehen, „bis Linz“, der/den/dem nach Präposition, Satz ordnen mit „abbiegen“).
+- Bestehende Übungen unverändert; je Thema höchstens 6 mc.
+- Quellen: en.wiktionary (umziehen haben/sein, ausschlafen, aufwachen, schwimmen, abbiegen, Wartezimmer, Spital); „daheimbleiben“: Wiktionary nicht erreichbar, Form wie in den bisherigen Übungen.
