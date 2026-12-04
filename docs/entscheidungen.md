@@ -120,3 +120,7 @@
 - Je 4 neue Übungen ohne Tippen hinten angehängt (nur `mc`, `zuo`, `ord`), damit diese Schritte nicht fast nur Schreiben sind: d01b ex102–105 (haben/sein, fahren mit Objekt, sich umziehen/umziehen, Sortieren, Satz ordnen), d01 ex146–149 (Perfekt ohne „seit“, Satzklammer, Zeitform erkennen, Präteritum → Infinitiv), d09 ex105–108 (Wegbeschreibung verstehen, „bis Linz“, der/den/dem nach Präposition, Satz ordnen mit „abbiegen“).
 - Bestehende Übungen unverändert; je Thema höchstens 6 mc.
 - Quellen: en.wiktionary (umziehen haben/sein, ausschlafen, aufwachen, schwimmen, abbiegen, Wartezimmer, Spital); „daheimbleiben“: Wiktionary nicht erreichbar, Form wie in den bisherigen Übungen.
+
+## 04.12.2026 – Umsiedeln: Generation 2 → 3 (E-1009-18)
+- Chat zu lang: `docs/uebergabe.md` angelegt, Nachfolger „Deutsch-Trainer (Lehrinhalte)“ gestartet; er archiviert den alten Chat und löscht die Übergabe.
+- Die 7 Paket-Chats „Lange Texte 1/7–7/7“ (D-1203-3/-4) archiviert; alle Arbeit war gepusht.
