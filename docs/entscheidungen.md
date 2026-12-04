@@ -124,3 +124,6 @@
 ## 04.12.2026 – Umsiedeln: Generation 2 → 3 (E-1009-18)
 - Chat zu lang: `docs/uebergabe.md` angelegt, Nachfolger „Deutsch-Trainer (Lehrinhalte)“ gestartet; er archiviert den alten Chat und löscht die Übergabe.
 - Die 7 Paket-Chats „Lange Texte 1/7–7/7“ (D-1203-3/-4) archiviert; alle Arbeit war gepusht.
+
+## 04.12.2026 – Generation 3 übernommen (E-1009-18)
+- Alten Chat (Generation 2) archiviert, `docs/uebergabe.md` gelöscht; nächster freier Code D-1204-1.
