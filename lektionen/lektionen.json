@@ -683,7 +683,7 @@
    },
    {
     "t": "les",
-    "q": "Eine Nachricht von Jonas",
+    "q": "Eine Nachricht von Jonas: das Wochenende in Innsbruck",
     "txt": [
      "Hallo Aurora!",
      "Wie war dein Wochenende? Ich bin am Freitag nach Innsbruck geflogen und habe meine Schwester besucht.",
@@ -2356,7 +2356,7 @@
    },
    {
     "t": "dlg",
-    "q": "Anruf bei der Hausverwaltung",
+    "q": "Anruf bei der Hausverwaltung: das Formular",
     "r": [
      [
       "Hausverwaltung",
@@ -7063,7 +7063,7 @@
    },
    {
     "t": "les",
-    "q": "Ein Zettel im Stiegenhaus",
+    "q": "Ein Zettel im Stiegenhaus: Der Rauchfangkehrer kommt",
     "txt": [
      "Liebe Mieterinnen und Mieter!",
      "Am Montag kommt der Rauchfangkehrer. Er kommt zwischen acht und zwölf Uhr.",
@@ -8824,7 +8824,7 @@
    },
    {
     "t": "les",
-    "q": "Ein Brief vom Kindergarten",
+    "q": "Ein Brief vom Kindergarten: Fortbildung und Ausflug",
     "txt": [
      "Liebe Eltern!",
      "Am Freitag ist der Kindergarten geschlossen, weil alle Pädagoginnen eine Fortbildung haben.",
@@ -9113,7 +9113,7 @@
    },
    {
     "t": "les",
-    "q": "Die Wohnungsbesichtigung (längerer Text)",
+    "q": "Die Wohnungsbesichtigung in Steyr (längerer Text)",
     "txt": [
      "Elif sucht eine Wohnung in Steyr, weil sie dort ab Jänner eine Stelle hat. Am Mittwoch besichtigt sie eine Zweizimmerwohnung in der Innenstadt.",
      "Der Makler, Herr Pichler, wartet schon vor dem Haus. Elif weiß nicht genau, was sie fragen soll. Deshalb hat sie eine Liste geschrieben.",
@@ -11030,7 +11030,7 @@
    },
    {
     "t": "les",
-    "q": "Ein Zettel im Stiegenhaus",
+    "q": "Ein Zettel im Stiegenhaus: Die Heizung ist kaputt",
     "txt": [
      "Liebe Hausbewohnerinnen und Hausbewohner!",
      "Am Montag kommt ein Techniker, denn die Heizung ist kaputt.",
@@ -11446,7 +11446,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Fundbüro",
+    "q": "Im Fundbüro: eine rote Tasche",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -11560,7 +11560,7 @@
    },
    {
     "t": "les",
-    "q": "Die Wohnungsbesichtigung (längerer Text)",
+    "q": "Die Wohnungsbesichtigung in Linz (längerer Text)",
     "txt": [
      "Katrin und Stefan suchen eine Wohnung in Linz. Stefan hat eine Annonce gefunden: zwei Zimmer, Küche, Bad und ein Balkon. Die Miete ist nicht billig, aber das Haus ist zentral, und die Straßenbahn ist nicht weit. Um fünf Uhr ist die Besichtigung.",
      "Der Makler heißt Herr Pichler. Er ist pünktlich und sehr freundlich. Zuerst zeigt er die Küche. Die Küche ist hell und modern, aber der Herd ist alt. Das Bad ist klein, und es gibt keine Badewanne, nur eine Dusche. Katrin findet das nicht schlimm.",
@@ -12725,7 +12725,7 @@
    },
    {
     "t": "dlg",
-    "q": "Eine Wohnung besichtigen",
+    "q": "Eine Wohnung besichtigen: drei Zimmer, zwei Balkone",
     "r": [
      [
       "Makler",
@@ -12838,7 +12838,7 @@
    },
    {
     "t": "dlg",
-    "q": "Beim Heurigen",
+    "q": "Beim Heurigen: Wein und Apfelstrudel",
     "r": [
      [
       "Kellnerin",
@@ -14280,7 +14280,7 @@
    },
    {
     "t": "dlg",
-    "q": "Der Umzug",
+    "q": "Der Umzug: Wohin hängen wir das Bild?",
     "r": [
      [
       "Jonas",
@@ -14304,7 +14304,7 @@
    },
    {
     "t": "dlg",
-    "q": "Bei der Ärztin",
+    "q": "Bei der Ärztin: Der Rücken tut weh",
     "r": [
      [
       "Ärztin",
@@ -14610,7 +14610,7 @@
    },
    {
     "t": "dlg",
-    "q": "Am Telefon mit der Hausverwaltung",
+    "q": "Am Telefon mit der Hausverwaltung: die Heizung",
     "r": [
      [
       "Frau Berger",
@@ -14817,7 +14817,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Gasthaus",
+    "q": "Im Gasthaus: Wem gehört der Regenschirm?",
     "r": [
      [
       "Kellner",
@@ -17149,7 +17149,7 @@
    },
    {
     "t": "dlg",
-    "q": "Am Telefon mit der Hausverwaltung",
+    "q": "Am Telefon mit der Hausverwaltung: der kaputte Boiler",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -17205,7 +17205,7 @@
    },
    {
     "t": "dlg",
-    "q": "In der Apotheke",
+    "q": "In der Apotheke: Hustensaft",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -17310,7 +17310,7 @@
    },
    {
     "t": "dlg",
-    "q": "Eine Wohnung besichtigen",
+    "q": "Eine Wohnung besichtigen: Keller und Parkplatz",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -17344,7 +17344,7 @@
    },
    {
     "t": "les",
-    "q": "Ein Brief vom Kindergarten",
+    "q": "Ein Brief vom Kindergarten: Ausflug zum Bauernhof",
     "txt": [
      "Liebe Eltern!",
      "Am Freitag machen wir einen Ausflug zu einem Bauernhof.",
@@ -19074,7 +19074,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Gasthaus",
+    "q": "Im Gasthaus mit der Tochter",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -20578,7 +20578,7 @@
    },
    {
     "t": "dlg",
-    "q": "An der Haltestelle",
+    "q": "An der Haltestelle: zum Karlsplatz",
     "r": [
      [
       "Frau",
@@ -21399,7 +21399,7 @@
    },
    {
     "t": "les",
-    "q": "Ein Zettel im Stiegenhaus",
+    "q": "Ein Zettel im Stiegenhaus: kein Warmwasser",
     "txt": [
      "Liebe Mieterinnen und Mieter!",
      "Ab Montag gibt es zwei Tage lang kein Warmwasser.",
@@ -23153,7 +23153,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Kindergarten",
+    "q": "Im Kindergarten: Wer holt das Kind ab?",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -23238,7 +23238,7 @@
    },
    {
     "t": "dlg",
-    "q": "Bei der Ärztin",
+    "q": "Bei der Ärztin: Fieber seit gestern",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -25502,7 +25502,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Gasthaus",
+    "q": "Im Gasthaus mit Jonas",
     "r": [
      [
       "Jonas",
@@ -25774,7 +25774,7 @@
    },
    {
     "t": "les",
-    "q": "Ein Brief vom Kindergarten",
+    "q": "Ein Brief vom Kindergarten: Fasching",
     "txt": [
      "Liebe Eltern!",
      "Am Freitag feiern wir im Kindergarten Fasching.",
@@ -27403,7 +27403,7 @@
    },
    {
     "t": "dlg",
-    "q": "Beim Heurigen",
+    "q": "Beim Heurigen mit Sabine",
     "r": [
      [
       "Sabine",
@@ -28735,7 +28735,7 @@
    },
    {
     "t": "les",
-    "q": "Im Fundbüro",
+    "q": "Im Fundbüro: der Regenschirm",
     "txt": [
      "Beamtin: Grüß Gott! Was haben Sie verloren?",
      "Aurora: Meinen Regenschirm. Ich habe ihn gestern in der Straßenbahn vergessen.",
@@ -31346,7 +31346,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Kindergarten",
+    "q": "Im Kindergarten: Wem gehören die Gummistiefel?",
     "r": [
      [
       "Pädagogin",
@@ -32708,7 +32708,7 @@
    },
    {
     "t": "dlg",
-    "q": "In der Apotheke",
+    "q": "In der Apotheke: Tabletten gegen Kopfschmerzen",
     "r": [
      [
       "Apothekerin",
@@ -34600,7 +34600,7 @@
    },
    {
     "t": "dlg",
-    "q": "Beim Arzt",
+    "q": "Beim Arzt: Halsschmerzen",
     "r": [
      [
       "Arzt",
@@ -37403,7 +37403,7 @@
    },
    {
     "t": "dlg",
-    "q": "Bei der Ärztin",
+    "q": "Bei der Ärztin: Schmerzen seit der Arbeit im Lager",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -39336,7 +39336,7 @@
    },
    {
     "t": "dlg",
-    "q": "Am Bahnhof",
+    "q": "Am Bahnhof: vor der Abfahrt",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -40821,7 +40821,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Stiegenhaus",
+    "q": "Im Stiegenhaus: der Sessel",
     "r": [
      [
       "Nachbar",
@@ -42277,7 +42277,7 @@
    },
    {
     "t": "les",
-    "q": "Eine Nachricht von Jonas",
+    "q": "Eine Nachricht von Jonas: Bilder aufhängen",
     "txt": [
      "Hallo Aurora!",
      "Kannst du mir am Sonntag helfen? Ich hänge Bilder an die Wand.",
@@ -42316,7 +42316,7 @@
    },
    {
     "t": "les",
-    "q": "Im Geschäft",
+    "q": "Im Geschäft: ein Geschenk für die Frau",
     "txt": [
      "Ein Kunde sucht ein Geschenk für seine Frau.",
      "Die Verkäuferin zeigt dem Kunden eine Tasche und einen Schal.",
@@ -42405,7 +42405,7 @@
    },
    {
     "t": "dlg",
-    "q": "An der Haltestelle",
+    "q": "An der Haltestelle: zum Bahnhof",
     "r": [
      [
       "Frau",
@@ -42672,7 +42672,7 @@
    },
    {
     "t": "les",
-    "q": "Beim Heurigen",
+    "q": "Beim Heurigen mit dem Team",
     "txt": [
      "Am Freitag gehen Aurora und ihr Team zum Heurigen.",
      "Der Kellner bringt ihnen Wein, Wasser und eine Jause.",
@@ -43400,7 +43400,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Geschäft",
+    "q": "Im Geschäft: ein warmer Mantel",
     "r": [
      [
       "Verkäuferin",
@@ -43662,7 +43662,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Gasthaus",
+    "q": "Im Gasthaus: ein großes Bier",
     "r": [
      [
       "Kellner",
@@ -43881,7 +43881,7 @@
    },
    {
     "t": "dlg",
-    "q": "Die Wohnungsbesichtigung",
+    "q": "Die Wohnungsbesichtigung: ein kleines Schlafzimmer",
     "r": [
      [
       "Makler",
@@ -44099,7 +44099,7 @@
    },
    {
     "t": "dlg",
-    "q": "Am Markt",
+    "q": "Am Markt: große oder kleine Marillen?",
     "r": [
      [
       "Standlerin",
@@ -45232,7 +45232,7 @@
    },
    {
     "t": "dlg",
-    "q": "Anruf bei der Hausverwaltung",
+    "q": "Anruf bei der Hausverwaltung: die Wohnung im dritten Stock",
     "r": [
      [
       "Frau Berger",
@@ -45524,7 +45524,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Gasthaus",
+    "q": "Im Gasthaus: der Tisch beim Fenster",
     "r": [
      [
       "Kellner",
@@ -46897,7 +46897,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Gasthaus",
+    "q": "Im Gasthaus: eine warme Suppe",
     "r": [
      [
       "Kellnerin",
@@ -48738,7 +48738,7 @@
    },
    {
     "t": "dlg",
-    "q": "Am Telefon mit der Hausverwaltung",
+    "q": "Am Telefon mit der Hausverwaltung: Wann kommt der Installateur?",
     "r": [
      [
       "Frau Berger",
@@ -49098,7 +49098,7 @@
    },
    {
     "t": "dlg",
-    "q": "In der Bank",
+    "q": "In der Bank: Konto und Bankomatkarte",
     "r": [
      [
       "Bankangestellter",
@@ -49183,7 +49183,7 @@
    },
    {
     "t": "les",
-    "q": "Ein Brief vom Kindergarten",
+    "q": "Ein Brief vom Kindergarten: Ausflug in den Tiergarten",
     "txt": [
      "Liebe Eltern,",
      "am Freitag machen wir einen Ausflug in den Tiergarten Schönbrunn.",
@@ -50266,7 +50266,7 @@
    },
    {
     "t": "dlg",
-    "q": "Die Wohnungsbesichtigung",
+    "q": "Die Wohnungsbesichtigung: Wie hoch ist die Miete?",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -50325,7 +50325,7 @@
    },
    {
     "t": "dlg",
-    "q": "Der Umzug",
+    "q": "Der Umzug am 1. März",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -51833,7 +51833,7 @@
    },
    {
     "t": "les",
-    "q": "Beim Arzt",
+    "q": "Bei der Ärztin: nur eine Erkältung",
     "txt": [
      "Aurora hat seit drei Tagen Schnupfen und Halsschmerzen.",
      "Die Ärztin untersucht sie und sagt: „Das ist nur eine Erkältung.“",
@@ -51921,7 +51921,7 @@
    },
    {
     "t": "dlg",
-    "q": "Bei der Ärztin",
+    "q": "Bei der Ärztin: Bauchschmerzen",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -52757,7 +52757,7 @@
    },
    {
     "t": "dlg",
-    "q": "In der Bank",
+    "q": "In der Bank: mit dem Reisepass",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -53559,7 +53559,7 @@
    },
    {
     "t": "dlg",
-    "q": "Im Gasthaus",
+    "q": "Im Gasthaus: ein Schnitzel, bitte",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -53614,7 +53614,7 @@
    },
    {
     "t": "dlg",
-    "q": "Am Markt",
+    "q": "Am Markt: Marillen und Schwammerl",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [
@@ -53730,7 +53730,7 @@
    },
    {
     "t": "les",
-    "q": "Beim Heurigen",
+    "q": "Herr und Frau Gruber beim Heurigen",
     "txt": [
      "Am Sonntag gehen Herr und Frau Gruber zum Heurigen.",
      "Sie bestellen einen Liter Wein, Brot und Käse.",
@@ -54446,7 +54446,7 @@
    },
    {
     "t": "les",
-    "q": "Eine Nachricht von Jonas",
+    "q": "Eine Nachricht von Jonas: Stau auf der Autobahn",
     "txt": [
      "Hallo Aurora!",
      "Ich komme später: Auf der Autobahn ist Stau, und ich muss auch noch tanken.",
@@ -54476,7 +54476,7 @@
    },
    {
     "t": "dlg",
-    "q": "Am Bahnhof",
+    "q": "Am Bahnhof: der Zug nach Linz",
     "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
     "r": [
      [

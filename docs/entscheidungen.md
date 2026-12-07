@@ -137,3 +137,7 @@
 - d34 hat jetzt 10 Karten (vorher 0), d35 und d09b haben je 12 (vorher 4). Gewählt wurden die Wörter, die in den aktiven Übungen am häufigsten vorkommen. Die Karten sind nur hinten angehängt.
 - Formen geprüft mit DWDS (Grammatikzeile) und Wiktionary (en). Automat, Name und Neffe sind als n-Nomen markiert, Beamte mit Adjektiv-Deklination.
 - Magistrat und Hauptplatz stehen ohne Österreich-Hinweis, weil DWDS sie nicht als österreichisch markiert. Hausübung steht mit „Germany: Hausaufgabe“.
+
+## 7.12.2026 – D-1207-3: Wiederholte Titel eindeutig gemacht
+- 57 aktive Dialoge und Lesetexte mit wiederholtem Titel (z. B. 7× „Im Gasthaus“) haben einen unterscheidenden Zusatz aus dem eigenen Inhalt bekommen; Inhalt, Reihenfolge und IDs unverändert.
+- d09b Übung 79 behält „Im Stiegenhaus“, weil `pruefen` sie sonst mit der ausgeblendeten Kopie (Übung 66) verwechselt; eindeutig ist der Titel trotzdem, weil d11 Übung 52 jetzt „Im Stiegenhaus: der Sessel“ heißt.
