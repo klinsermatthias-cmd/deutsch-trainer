@@ -1468,7 +1468,6 @@ const GLOSS_EXTRA = {
   "ersten": {de: "first", base: "erste"},
   "zweite": {de: "second", note: "2."},
   "dritte": {de: "third", note: "3."},
-  "dritten": {de: "third", base: "dritte"},
   "vierte": {de: "fourth", note: "4."},
   "vierten": {de: "fourth", base: "vierte"},
   "fünfte": {de: "fifth", note: "5."},
