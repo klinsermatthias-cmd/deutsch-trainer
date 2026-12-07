@@ -127,3 +127,8 @@
 
 ## 04.12.2026 – Generation 3 übernommen (E-1009-18)
 - Alten Chat (Generation 2) archiviert, `docs/uebergabe.md` gelöscht; nächster freier Code D-1204-1.
+
+## 7.12.2026 – D-1207-1: d08b doppelten Telefondialog ersetzt
+- Übung 74 (Kopie der ausgeblendeten Übung 60, gleicher Titel wie 72) mit `aus: true` ausgeblendet.
+- Neuer Dialog 88 „Am Telefon: Ich verspäte mich“ (Sabine, Konzert) im letzten Schritt statt 74; übt sich verspäten, sich beeilen, sich freuen.
+- Neue Wortkarte „sich verspäten“ (Formen: DWDS, en.wiktionary).

@@ -33975,6 +33975,20 @@
       "Perfekt: ich habe mir überlegt · du hast dir überlegt · er/sie/es hat sich überlegt · wir haben uns überlegt · ihr habt euch überlegt · sie/Sie haben sich überlegt"
      ]
     }
+   ],
+   [
+    "sich verspäten",
+    "to be late, to be delayed",
+    {
+     "k": "regelmäßig · reflexiv",
+     "s": "verspätet sich · verspätete sich · hat sich verspätet",
+     "g": "Ich verspäte mich ein bisschen. · Der Zug verspätet sich.",
+     "f": [
+      "Präsens: ich verspäte mich · du verspätest dich · er/sie/es verspätet sich · wir verspäten uns · ihr verspätet euch · sie/Sie verspäten sich",
+      "Präteritum: ich verspätete mich · du verspätetest dich · er/sie/es verspätete sich · wir verspäteten uns · ihr verspätetet euch · sie/Sie verspäteten sich",
+      "Perfekt: ich habe mich verspätet · du hast dich verspätet · er/sie/es hat sich verspätet · wir haben uns verspätet · ihr habt euch verspätet · sie/Sie haben sich verspätet"
+     ]
+    }
    ]
   ],
   "ex": [
@@ -35169,7 +35183,8 @@
       "[Dann beeil dich!|Beeil dich!|Beeil dich bitte!|Dann beeil dich bitte!]",
       "Tell him to hurry up."
      ]
-    ]
+    ],
+    "aus": true
    },
    {
     "t": "gap",
@@ -35485,6 +35500,39 @@
       "x": "„Sie gehen am See spazieren und ruhen sich aus.“ – sich ausruhen: sich comes right after the verb."
      }
     ]
+   },
+   {
+    "t": "dlg",
+    "q": "Am Telefon: Ich verspäte mich",
+    "r": [
+     [
+      "Sabine",
+      "Hallo! Wo bist du denn? Das Konzert fängt bald an."
+     ],
+     [
+      "Du",
+      "[Es tut mir leid, ich verspäte mich.|Tut mir leid, ich verspäte mich.|Entschuldige, ich verspäte mich.|Entschuldigung, ich verspäte mich.|Es tut mir leid, ich verspäte mich ein bisschen.]",
+      "Apologise and say that you are running late."
+     ],
+     [
+      "Sabine",
+      "Wie lange brauchst du noch?"
+     ],
+     [
+      "Du",
+      "[Zehn Minuten. Ich beeile mich!|Zehn Minuten, ich beeile mich.|Ungefähr zehn Minuten. Ich beeile mich.|Noch zehn Minuten. Ich beeile mich!|Etwa zehn Minuten. Ich beeile mich.]",
+      "Say ten minutes and that you are hurrying."
+     ],
+     [
+      "Sabine",
+      "Kein Problem. Ich warte vor dem Eingang."
+     ],
+     [
+      "Du",
+      "[Danke! Ich freue mich schon.|Danke, ich freue mich schon!|Danke! Ich freue mich.|Super, danke! Ich freue mich schon.|Danke! Ich freue mich schon auf das Konzert.]",
+      "Thank her and say that you are looking forward to it."
+     ]
+    ]
    }
   ],
   "steps": [
@@ -35570,7 +35618,7 @@
      69,
      70,
      73,
-     74,
+     88,
      75,
      76,
      84,
