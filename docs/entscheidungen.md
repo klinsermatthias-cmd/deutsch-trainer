@@ -132,3 +132,8 @@
 - Übung 74 (Kopie der ausgeblendeten Übung 60, gleicher Titel wie 72) mit `aus: true` ausgeblendet.
 - Neuer Dialog 88 „Am Telefon: Ich verspäte mich“ (Sabine, Konzert) im letzten Schritt statt 74; übt sich verspäten, sich beeilen, sich freuen.
 - Neue Wortkarte „sich verspäten“ (Formen: DWDS, en.wiktionary).
+
+## 7.12.2026 – D-1207-4: Wortlisten d34, d35, d09b ergänzt
+- d34 hat jetzt 10 Karten (vorher 0), d35 und d09b haben je 12 (vorher 4). Gewählt wurden die Wörter, die in den aktiven Übungen am häufigsten vorkommen. Die Karten sind nur hinten angehängt.
+- Formen geprüft mit DWDS (Grammatikzeile) und Wiktionary (en). Automat, Name und Neffe sind als n-Nomen markiert, Beamte mit Adjektiv-Deklination.
+- Magistrat und Hauptplatz stehen ohne Österreich-Hinweis, weil DWDS sie nicht als österreichisch markiert. Hausübung steht mit „Germany: Hausaufgabe“.

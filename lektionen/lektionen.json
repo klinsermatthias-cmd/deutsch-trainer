@@ -13542,6 +13542,49 @@
     {
      "s": "Plural selten: die Regen"
     }
+   ],
+   [
+    "der Name, die Namen",
+    "name",
+    {
+     "k": "n-Nomen",
+     "g": "den Namen · dem Namen · des Namens"
+    }
+   ],
+   [
+    "der Neffe, die Neffen",
+    "nephew",
+    {
+     "k": "n-Nomen",
+     "g": "den Neffen · dem Neffen"
+    }
+   ],
+   [
+    "die Kirche, die Kirchen",
+    "church"
+   ],
+   [
+    "der Friseur, die Friseure",
+    "hairdresser (man)",
+    {
+     "s": "auch: Frisör · Frau: die Friseurin, die Friseurinnen"
+    }
+   ],
+   [
+    "das Hallenbad, die Hallenbäder",
+    "indoor swimming pool"
+   ],
+   [
+    "die Gaststube, die Gaststuben",
+    "dining room of an inn"
+   ],
+   [
+    "die Jackentasche, die Jackentaschen",
+    "jacket pocket"
+   ],
+   [
+    "das Handtuch, die Handtücher",
+    "towel"
    ]
   ],
   "ex": [
@@ -21825,6 +21868,53 @@
       "Perfekt: ich habe gezogen, bin gezogen · du hast gezogen, bist gezogen · er/sie/es hat gezogen, ist gezogen · wir haben gezogen, sind gezogen · ihr habt gezogen, seid gezogen · sie/Sie haben gezogen, sind gezogen (sein = to move house)"
      ]
     }
+   ],
+   [
+    "die Türkei",
+    "Turkey",
+    {
+     "s": "nur Singular, immer mit Artikel: in die Türkei, in der Türkei"
+    }
+   ],
+   [
+    "die Schweiz",
+    "Switzerland",
+    {
+     "s": "nur Singular, immer mit Artikel: in die Schweiz, in der Schweiz"
+    }
+   ],
+   [
+    "die Slowakei",
+    "Slovakia",
+    {
+     "s": "nur Singular, immer mit Artikel: in die Slowakei, in der Slowakei"
+    }
+   ],
+   [
+    "Kroatien",
+    "Croatia",
+    {
+     "s": "ohne Artikel: nach Kroatien, in Kroatien"
+    }
+   ],
+   [
+    "die Zeile, die Zeilen",
+    "line (of text)"
+   ],
+   [
+    "die Bäckerei, die Bäckereien",
+    "bakery"
+   ],
+   [
+    "der Aufzug, die Aufzüge",
+    "lift, elevator",
+    {
+     "s": "Österreich auch: der Lift"
+    }
+   ],
+   [
+    "die Kindergärtnerin, die Kindergärtnerinnen",
+    "kindergarten teacher (woman)"
    ]
   ],
   "ex": [
@@ -41646,7 +41736,63 @@
    "d35"
   ],
   "th": "<p class=\"tip\"><b>Explanation:</b> d35, sections 1–9. This topic has no new rules: it mixes all cases so that you learn to choose the right one.</p><h3>1. Overview: articles in all three cases</h3><ul><li>Akkusativ: only the masculine changes (<i>den, einen</i>). Dativ: always changes (<i>dem, der, dem, den</i>). In the Dativ plural the noun adds -n: <i>den Kindern</i> – but not if the plural already ends in -n or -s: <i>den Frauen, den Autos</i> (d35, section 2).</li><li><i>ein</i> has no plural – use <i>kein, mein …</i>: <i>keine Kinder, mit meinen Kindern</i> (d35, section 3).</li><li>The fourth case, the Genitiv, answers <i>Wessen?</i> (whose?): <i>das Auto meines Bruders, die Wohnung der Nachbarin, Annas Wohnung</i>. In letters: <i>wegen des Regens</i> (d35, section 7).</li></ul><h3>2. Overview: personal pronouns</h3><ul><li><i>ich – mich – mir, du – dich – dir, er – ihn – ihm, sie – sie – ihr</i> (full table: d35, section 4).</li><li>Two nouns: Dativ first: <i>Ich gebe dem Kind den Ball.</i> Two pronouns: Akkusativ first: <i>Ich gebe ihn ihm.</i> A pronoun and a noun: the pronoun first: <i>Ich gebe ihm den Ball. Ich gebe ihn dem Kind.</i></li></ul><h3>3. Which case? Ask yourself</h3><ul><li><b>Check first:</b> Is there a preposition (<i>mit, zu, gegenüber</i> + Dativ; <i>für, ohne</i> + Akkusativ; two-way: wo? Dativ, wohin? Akkusativ)? Is it a Dativ verb (<i>helfen, gefallen …</i>)? Then they decide (d35, sections 5 and 6; gegenüber: d09).</li><li><b>Otherwise ask for the job:</b> <i>Wer?</i> who does it → Nominativ. <i>Wen? Was?</i> whom or what → Akkusativ. <i>Wem?</i> who gets something → Dativ.</li></ul><h3>4. ⚠ Watch out: typical mix-ups</h3><ul><li><i>Das gefällt mir</i> (not <i>ich</i>). <i>Das ist für das Kind</i> (für + Akkusativ). <i>Ich gehe in die Küche</i> (wohin?).</li><li><i>Das Bild hängt an der Wand</i> (wo?). <i>Ich zeige dem Kunden das Geschäft</i> (n-noun). More: d35, section 9.</li></ul><h3>5. 🇦🇹 Austria</h3><ul><li>Spoken in Austria and Germany: <i>gegenüber vom Bahnhof</i>. Written: <i>gegenüber dem Bahnhof</i>. Austria: <i>mit der Bim</i> = <i>mit der Straßenbahn</i>.</li><li>The case stays Dativ: <i>vom</i> = <i>von dem</i>. Genitiv prepositions with the Dativ (<i>wegen dem Regen</i>): d35, section 7.</li></ul>",
-  "v": [],
+  "v": [
+   [
+    "der Magistrat, die Magistrate",
+    "municipal office, city administration"
+   ],
+   [
+    "der Beamte, die Beamten",
+    "civil servant, official (man)",
+    {
+     "k": "Adjektiv-Deklination",
+     "g": "ein Beamter · den Beamten · dem Beamten",
+     "s": "Frau: die Beamtin, die Beamtinnen"
+    }
+   ],
+   [
+    "der Apotheker, die Apotheker",
+    "pharmacist (man)",
+    {
+     "s": "Frau: die Apothekerin, die Apothekerinnen"
+    }
+   ],
+   [
+    "der Teller, die Teller",
+    "plate"
+   ],
+   [
+    "der Hauptplatz, die Hauptplätze",
+    "main square (of a town)"
+   ],
+   [
+    "die Fahrkarte, die Fahrkarten",
+    "ticket (bus, train)"
+   ],
+   [
+    "die Torte, die Torten",
+    "cake, gateau"
+   ],
+   [
+    "der Cousin, die Cousins",
+    "cousin (man)",
+    {
+     "s": "Frau: die Cousine, die Cousinen"
+    }
+   ],
+   [
+    "die Hausübung, die Hausübungen",
+    "homework (Austria; Germany: Hausaufgabe)"
+   ],
+   [
+    "der Automat, die Automaten",
+    "vending machine, ticket machine",
+    {
+     "k": "n-Nomen",
+     "g": "den Automaten · dem Automaten"
+    }
+   ]
+  ],
   "ex": [
    {
     "t": "tab",
