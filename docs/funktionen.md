@@ -311,11 +311,10 @@ Größe (Bereich): beteiligte Features in Wirkreihenfolge → wer gewinnt.
 - **Kopien und Sicherungserinnerung** (f): `safeCopy` → `freeRoom` → `pruneCopies`; `autoFile` schaltet die Erinnerung ab.
 
 ## Konflikte
-Beschreibung und Fix-Idee in der Bereichsdatei. Offen: 0 hoch, 0 mittel, 49 niedrig; behoben 30.
+Beschreibung und Fix-Idee in der Bereichsdatei. Offen: 0 hoch, 0 mittel, 46 niedrig; behoben 33.
 
 | ID | Schwere | Status | Kurz |
 |---|---|---|---|
-| K-LP-4 | niedrig | offen | Unbekannte `req`-ID: gesperrt, Anzeige „erfüllt“, `renderTopic` kann abstürzen. |
 | K-LP-5 | niedrig | offen | Grammatik-Übersicht zeigt gesperrte Abschnitte späterer Lernschritte. |
 | K-LP-6 | niedrig | offen | Tageslimits gelten nur für „Heute“, nicht über die Themenliste. |
 | K-LP-7 | niedrig | offen | DT: Wortpakete verhindern „alle Themen gelernt“ und zählen in „Themen sicher“ mit. |
@@ -334,8 +333,6 @@ Beschreibung und Fix-Idee in der Bereichsdatei. Offen: 0 hoch, 0 mittel, 49 nied
 | K-RU-6 | niedrig | offen | Gemischte Runde/Langzeit-Check zählen keine Teilpunkte. |
 | K-RU-7 | niedrig | offen | Langzeit-Check nimmt 3 Übungen je Thema, Kommentar sagt 2. |
 | K-RU-8 | niedrig | offen | = K-LP-8. |
-| K-RU-9 | niedrig | offen | Fehler einer in die Lektion übernommenen KI-Übung wird in normalen Runden nie gelöst. |
-| K-RU-10 | niedrig | offen | Fehler-Training nimmt immer die 10 jüngsten – ältere kommen nicht dran. |
 | K-RU-11 | niedrig | offen | `luk` bei Groß/klein strenger als `gap`; kein `solution`. |
 | K-RU-12 | niedrig | offen | Runde „gen“ ist tot (Altlast). |
 | K-RU-13 | niedrig | offen | „Weiß ich nicht“ fehlt in `exStats` (unsicher, ob gewollt). |
@@ -394,6 +391,9 @@ Beschreibung und Fix-Idee in der Bereichsdatei. Offen: 0 hoch, 0 mittel, 49 nied
 | K-TE-7 | mittel | behoben (E-1203-3) | Kurzrunde wie volle Wiederholung gewertet → nur Termin (`short`). |
 | K-RU-2 | mittel | behoben (E-1203-3) | Offene Fehler umgingen die Formatgrenzen → `pickRound(…, pre)`. |
 | K-TE-17 | mittel | behoben (E-1202-11) | Themen-Rückstand bremste neue Themen nicht → `topicBacklog`; Zeitmodell in der Simulation. |
+| K-LP-4 | niedrig | behoben (E-1207-1) | Unbekannte `req`-ID: jetzt „fehlt“, gesperrt, kein Absturz. |
+| K-RU-9 | niedrig | behoben (E-1207-3) | Übernommene KI-Übung löst den Fehler ihrer KI-Fassung (`errGroup`). |
+| K-RU-10 | niedrig | behoben (E-1207-3) | Fehler-Training: 5 jüngste + 5 älteste offene Fehler. |
 
 ## App-Unterschiede
 Alle Engine-Dateien sind gleich; Unterschiede nur über `js/app.js`, `js/inhalte.js`, `lektionen/` und das Sprachmodul je `APP.target.code`.
