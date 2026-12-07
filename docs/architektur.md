@@ -8,7 +8,8 @@ Beispiele nennen Opi suomea; im Deutsch-Trainer gilt dasselbe mit dessen `APP.id
 | `index.html` | Gerüst der App (PWA): Kopfzeile, Navigation, lädt `app.css` und die Skripte in fester Reihenfolge |
 | `app.css` | Aussehen (Farben hell/dunkel, Layout; Hover-Effekte nur in `@media (hover:hover)`) |
 | `js/app.js` | **App-Einstellungen** (Name, Sprachen, Lehrkraft, Tabs, Logo, Funktionen) – gehört der App, siehe `docs/engine.md` |
-| `js/inhalte.js` | Lerninhalte der App (`BASE_TOPICS`, `GLOSS_EXTRA`, ggf. Einstufungstest `PT`) – gehört der App |
+| `js/inhalte.js` | Lerninhalte der App (`BASE_TOPICS`, ggf. Einstufungstest `PT`) – gehört der App |
+| `js/glossar.js` | Wörterbuch-Ergänzungen fürs Antippen (`GLOSS_EXTRA`, nur anhängen) – gehört der App (E-1207-19) |
 | `js/sprache.js` | Sprachmodul der Lernsprache (Antippen, Vokabelhilfe, KI-Prüfregeln) |
 | `js/daten.js` | Grundlagen, Zustand `S`, Speichern im Browser (`save`, Sicherheitskopien), Laden (`load`), Sicherungsdatei am PC |
 | `js/abgleich.js` | Zwei Stände zusammenführen (`mergeStates`), fremden Stand sicher übernehmen (`adoptState`/`replaceState`), Zurücksetzen/Löschen/Wiederherstellen über Geräte (`applyResets`, `applyWipe`, `applyRestore`) – ohne Anzeige (E-1207-17) |
@@ -16,7 +17,8 @@ Beispiele nennen Opi suomea; im Deutsch-Trainer gilt dasselbe mit dessen `APP.id
 | `js/lernen.js` | Sprachausgabe, Wiederholungsplan (SM-2), Vokabelkarten, Freischaltung |
 | `js/termine.js` | Thementermine (E-1202-9): Bewertung einer Themenrunde (`topicRate`/`topicBase`), KI-Termin-Grenzen, Vorziehen (Gesamtanalyse, gemischte Runde, Langzeit-Check, Schwächen-Vorzug), Tagesbudget für Themen-Wiederholungen (`dueTopicsToday`); Reihenfolge der Regeln im Kopfkommentar |
 | `js/einstufung.js` | Einstufungstest (nur mit `APP.features.placement`): Ansicht, lokale + KI-Prüfung, Bericht, Import, Zusammenführen |
-| `js/ki.js` | KI-Lehrkraft (`APP.teacher`): `aiCall`/`aiJSON`, Gemini/OpenAI-kompatibel, KI-Protokoll, KI-Übungen, Fragen |
+| `js/ki.js` | KI-Lehrkraft (`APP.teacher`): `aiCall`, Gemini/OpenAI-kompatibel mit gemeinsamem Kern `aiTryModels` (E-1207-15), Fehlerbehandlung, KI-Protokoll und Statistik |
+| `js/ki-pruefung.js` | Prompts und Prüfung freier Antworten (`aiJSON`, `aiJudge`), Schwächen und Fehlerarten, KI-Übungen erzeugen, Diagnose, Fragen an die Lehrkraft (aus `ki.js` abgetrennt, E-1207-18) |
 | `js/verlauf.js` | Verlaufsprotokoll des Lernstands (S-1013-39): Einträge, Trend, Karte „Verlauf“, Bericht VERLAUF |
 | `js/ki-auswertung.js` | Prüfung der KI-Übungen durch Claude (`ki-pruefung.json`), Rundenauswertung und Gesamtanalyse durch die KI (aus `ki.js` abgetrennt, S-1008-106) |
 | `js/ansichten.js` | `render()`: Einrichtung, Heute, Themenliste, Themenseite |
