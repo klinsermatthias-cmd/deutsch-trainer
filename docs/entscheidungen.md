@@ -141,3 +141,7 @@
 ## 7.12.2026 – D-1207-3: Wiederholte Titel eindeutig gemacht
 - 57 aktive Dialoge und Lesetexte mit wiederholtem Titel (z. B. 7× „Im Gasthaus“) haben einen unterscheidenden Zusatz aus dem eigenen Inhalt bekommen; Inhalt, Reihenfolge und IDs unverändert.
 - d09b Übung 79 behält „Im Stiegenhaus“, weil `pruefen` sie sonst mit der ausgeblendeten Kopie (Übung 66) verwechselt; eindeutig ist der Titel trotzdem, weil d11 Übung 52 jetzt „Im Stiegenhaus: der Sessel“ heißt.
+
+## 7.12.2026 – D-1207-2: neue Textsorten je Kapitel
+- Je Grammatik-Thema eine neue `les`- oder `dlg`-Übung hinten angehängt (25 Übungen, d01–d16), damit jedes Kapitel Lese- und Dialogübungen hat (Audit des Hauptchats).
+- Neue Wörter im Wörterbuch: „Hülle“, „Gästeliste“ (`GLOSS_EXTRA`). Nur angehängt, keine Indizes geändert.

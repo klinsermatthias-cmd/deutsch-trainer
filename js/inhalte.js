@@ -2262,6 +2262,8 @@ const GLOSS_EXTRA = {
   "herrlich": {de: "wonderful, lovely"},
   "planen": {de: "to plan", note: "planen: plant · plante · hat geplant"},
   "fahrrädern": {de: "bicycles", base: "Fahrrad", note: "das Fahrrad, die Fahrräder"},
+  "hülle": {de: "case, cover (e.g. phone case)", note: "die Hülle, die Hüllen"},
+  "gästeliste": {de: "guest list", note: "die Gästeliste, die Gästelisten"},
 };
 
 /* ============================================================
