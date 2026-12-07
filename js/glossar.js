@@ -2260,4 +2260,5 @@ const GLOSS_EXTRA = {
   "fahrrädern": {de: "bicycles", base: "Fahrrad", note: "das Fahrrad, die Fahrräder"},
   "hülle": {de: "case, cover (e.g. phone case)", note: "die Hülle, die Hüllen"},
   "gästeliste": {de: "guest list", note: "die Gästeliste, die Gästelisten"},
+  "niedrig": {de: "low", note: "Das Gehalt ist zu niedrig. = The salary is too low."},
 };

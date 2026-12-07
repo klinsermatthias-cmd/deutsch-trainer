@@ -51858,6 +51858,188 @@
       "x": "„Die Übergabe ist am dreißigsten April.“ Elif wants to move in (einziehen) on 1 May; on Monday they sign the contract."
      }
     ]
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Der",
+     "Hausmeister",
+     "putzt",
+     "jeden",
+     "Montag",
+     "die",
+     "Stiege"
+    ],
+    "a": [
+     "Der Hausmeister putzt jeden Montag die Stiege.",
+     "Jeden Montag putzt der Hausmeister die Stiege."
+    ],
+    "de": "The caretaker cleans the stairs every Monday."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Wir",
+     "ziehen",
+     "am",
+     "ersten",
+     "April",
+     "in",
+     "die",
+     "neue",
+     "Wohnung",
+     "ein"
+    ],
+    "a": [
+     "Wir ziehen am ersten April in die neue Wohnung ein.",
+     "Am ersten April ziehen wir in die neue Wohnung ein."
+    ],
+    "de": "We are moving into the new flat on the first of April."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Die",
+     "Wohnung",
+     "ist",
+     "möbliert",
+     "und",
+     "hat",
+     "einen",
+     "Lift"
+    ],
+    "a": [
+     "Die Wohnung ist möbliert und hat einen Lift."
+    ],
+    "de": "The flat is furnished and has a lift."
+   },
+   {
+    "t": "tr",
+    "dir": "de",
+    "q": "Who pays for the electricity?",
+    "a": [
+     "Wer zahlt den Strom?",
+     "Wer bezahlt den Strom?"
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Die Betriebskosten sind nicht in der Miete dabei.",
+    "a": [
+     "The running costs are not included in the rent.",
+     "The service charges are not included in the rent.",
+     "The operating costs are not included in the rent.",
+     "The running costs aren't included in the rent."
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Am Samstag muss ich die ganze Wohnung putzen.",
+    "a": [
+     "On Saturday I have to clean the whole flat.",
+     "I have to clean the whole flat on Saturday.",
+     "On Saturday I must clean the whole flat.",
+     "On Saturday I have to clean the whole apartment.",
+     "I have to clean the whole apartment on Saturday."
+    ]
+   },
+   {
+    "t": "sch",
+    "q": "Write a short message to your landlord (2 sentences): the heating is not working, and ask when someone can come.",
+    "w": [
+     "Heizung"
+    ],
+    "a": [
+     "Sehr geehrter Herr Wagner, die Heizung in meiner Wohnung funktioniert nicht. Wann kann jemand kommen?"
+    ],
+    "h": "polite: Sehr geehrte/r …; Wann kann …?"
+   },
+   {
+    "t": "gap",
+    "q": "Wir wohnen im fünften Stock, aber zum Glück gibt es einen ___.",
+    "a": [
+     "Lift",
+     "Aufzug"
+    ],
+    "h": "elevator (Germany usually: Aufzug)"
+   },
+   {
+    "t": "les",
+    "q": "Neu im Haus: eine E-Mail an die Nachbarn",
+    "txt": [
+     "Liebe Nachbarinnen und Nachbarn,",
+     "ich heiße Sara Novak und bin am Samstag in die Wohnung 7 im dritten Stock eingezogen. Der Umzug ist leider ein bisschen laut gewesen – Entschuldigung!",
+     "Am Freitag um 18 Uhr lade ich alle auf ein Glas Wein auf meinen Balkon ein.",
+     "Liebe Grüße, Sara"
+    ],
+    "qs": [
+     {
+      "q": "Wann ist Sara eingezogen?",
+      "o": [
+       "am Samstag",
+       "am Freitag",
+       "am Sonntag"
+      ],
+      "a": 0,
+      "x": "„… bin am Samstag in die Wohnung 7 … eingezogen.“ – einziehen = to move in."
+     },
+     {
+      "q": "Wo wohnt Sara?",
+      "o": [
+       "im ersten Stock",
+       "im dritten Stock",
+       "im Erdgeschoss"
+      ],
+      "a": 1,
+      "x": "„… die Wohnung 7 im dritten Stock“."
+     },
+     {
+      "q": "Was macht Sara am Freitag?",
+      "o": [
+       "Sie putzt die Stiege.",
+       "Sie zieht wieder aus.",
+       "Sie lädt die Nachbarn ein."
+      ],
+      "a": 2,
+      "x": "„Am Freitag um 18 Uhr lade ich alle … auf meinen Balkon ein.“"
+     }
+    ]
+   },
+   {
+    "t": "dlg",
+    "q": "Der Mietvertrag: eine Frage an die Vermieterin",
+    "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
+    "r": [
+     [
+      "Vermieterin",
+      "Haben Sie den Mietvertrag schon gelesen?"
+     ],
+     [
+      "Du",
+      "[Ja, aber ich habe noch eine Frage.|Ja, ich habe noch eine Frage.|Ja, aber ich habe eine Frage.]",
+      "Say yes, but you still have a question."
+     ],
+     [
+      "Vermieterin",
+      "Bitte, fragen Sie!"
+     ],
+     [
+      "Du",
+      "[Wie hoch ist die Kaution?|Wie hoch ist die Kaution, bitte?|Wie viel ist die Kaution?]",
+      "Ask how high the deposit is."
+     ],
+     [
+      "Vermieterin",
+      "Drei Monatsmieten. Sie bekommen sie zurück, wenn Sie ausziehen."
+     ],
+     [
+      "Du",
+      "[Gut, dann unterschreibe ich.|Gut, dann unterschreibe ich jetzt.|Okay, dann unterschreibe ich.]",
+      "Say good, then you will sign."
+     ]
+    ]
    }
   ],
   "steps": [
@@ -51919,7 +52101,17 @@
      28,
      29,
      34,
-     40
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
     ]
    }
   ],
@@ -52660,6 +52852,228 @@
       "x": "„Am ersten Juni fängt sie in der Firma an.“ On Wednesday the firm only calls her (das Telefon klingelt)."
      }
     ]
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Ich",
+     "arbeite",
+     "seit",
+     "zwei",
+     "Jahren",
+     "in",
+     "dieser",
+     "Firma"
+    ],
+    "a": [
+     "Ich arbeite seit zwei Jahren in dieser Firma.",
+     "Seit zwei Jahren arbeite ich in dieser Firma.",
+     "In dieser Firma arbeite ich seit zwei Jahren."
+    ],
+    "de": "I have been working in this company for two years."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Morgen",
+     "habe",
+     "ich",
+     "ein",
+     "Vorstellungsgespräch",
+     "bei",
+     "einer",
+     "Bank"
+    ],
+    "a": [
+     "Morgen habe ich ein Vorstellungsgespräch bei einer Bank.",
+     "Ich habe morgen ein Vorstellungsgespräch bei einer Bank."
+    ],
+    "de": "Tomorrow I have a job interview at a bank."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Mein",
+     "Kollege",
+     "arbeitet",
+     "nur",
+     "Teilzeit"
+    ],
+    "a": [
+     "Mein Kollege arbeitet nur Teilzeit."
+    ],
+    "de": "My colleague only works part-time."
+   },
+   {
+    "t": "tr",
+    "dir": "de",
+    "q": "I would like to apply for this job.",
+    "a": [
+     "Ich möchte mich um diese Stelle bewerben.",
+     "Ich möchte mich für diese Stelle bewerben.",
+     "Ich möchte mich auf diese Stelle bewerben.",
+     "Ich würde mich gern um diese Stelle bewerben.",
+     "Ich würde mich gerne um diese Stelle bewerben.",
+     "Ich würde mich gern für diese Stelle bewerben."
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Meine Chefin hat mir zwei Tage Urlaub gegeben.",
+    "a": [
+     "My boss gave me two days off.",
+     "My boss has given me two days off.",
+     "My boss gave me two days of holiday.",
+     "My boss gave me two days of vacation.",
+     "My boss has given me two days of holiday."
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "In welcher Abteilung arbeitest du?",
+    "a": [
+     "Which department do you work in?",
+     "In which department do you work?",
+     "What department do you work in?",
+     "Which department are you working in?"
+    ]
+   },
+   {
+    "t": "sch",
+    "q": "Tell a new colleague (2 sentences) about your working hours: full-time or part-time, and how many hours a week.",
+    "w": [
+     "Teilzeit",
+     "Vollzeit"
+    ],
+    "a": [
+     "Ich arbeite Teilzeit, zwanzig Stunden pro Woche.",
+     "Ich arbeite Vollzeit. Das sind vierzig Stunden pro Woche."
+    ],
+    "h": "Ich arbeite …; … Stunden pro Woche – one of the two words is enough"
+   },
+   {
+    "t": "sch",
+    "q": "Explain to a friend (2 sentences) why you want a new job: for example salary, overtime or your boss.",
+    "w": [
+     "Gehalt",
+     "Überstunden"
+    ],
+    "a": [
+     "Ich möchte eine neue Stelle. Das Gehalt ist zu niedrig und ich mache zu viele Überstunden."
+    ],
+    "h": "Ich möchte …; Das Gehalt ist …; Ich mache …"
+   },
+   {
+    "t": "gap",
+    "q": "Nach der Schule hat Mehmet eine ___ als Koch gemacht.",
+    "a": [
+     "Ausbildung",
+     "Lehre"
+    ],
+    "h": "vocational training"
+   },
+   {
+    "t": "les",
+    "q": "Eine E-Mail aus der Personalabteilung",
+    "txt": [
+     "Liebe Kolleginnen und Kollegen,",
+     "bitte tragen Sie Ihren Urlaub für den Sommer bis 31. März in die Liste ein. In jeder Abteilung muss immer eine Person im Büro sein.",
+     "Überstunden aus dem Winter können Sie im Juli oder August als freie Tage nehmen.",
+     "Fragen? Bitte an Frau Leitner, Telefon 214."
+    ],
+    "qs": [
+     {
+      "q": "Bis wann soll man den Urlaub in die Liste eintragen?",
+      "o": [
+       "bis 31. März",
+       "bis Juli",
+       "bis August"
+      ],
+      "a": 0,
+      "x": "„… bis 31. März in die Liste ein.“"
+     },
+     {
+      "q": "Was kann man mit den Überstunden machen?",
+      "o": [
+       "mehr Gehalt bekommen",
+       "freie Tage nehmen",
+       "nichts"
+      ],
+      "a": 1,
+      "x": "„Überstunden … können Sie im Juli oder August als freie Tage nehmen.“"
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Tobias kündigt",
+    "txt": [
+     "Tobias hat im Jänner eine Stelle in einem Hotel in Kitzbühel angefangen. Die Arbeit ist hart: Er arbeitet oft zehn Stunden am Tag, und die Überstunden bekommt er nicht bezahlt.",
+     "Nach drei Monaten hat er genug. Er schreibt eine Kündigung und gibt sie seinem Chef. Jetzt sucht er eine Stelle in Innsbruck, näher bei seiner Familie."
+    ],
+    "qs": [
+     {
+      "q": "Wo arbeitet Tobias?",
+      "o": [
+       "in einem Hotel",
+       "in einer Bank",
+       "in einem Geschäft"
+      ],
+      "a": 0,
+      "x": "„… eine Stelle in einem Hotel in Kitzbühel …“"
+     },
+     {
+      "q": "Warum kündigt er?",
+      "o": [
+       "Er verdient zu viel.",
+       "Er möchte eine Ausbildung machen.",
+       "Die Arbeit ist hart und er bekommt die Überstunden nicht bezahlt."
+      ],
+      "a": 2,
+      "x": "„Die Arbeit ist hart … die Überstunden bekommt er nicht bezahlt.“"
+     },
+     {
+      "q": "Wo sucht er eine neue Stelle?",
+      "o": [
+       "in Kitzbühel",
+       "in Innsbruck",
+       "in Wien"
+      ],
+      "a": 1,
+      "x": "„Jetzt sucht er eine Stelle in Innsbruck …“"
+     }
+    ]
+   },
+   {
+    "t": "dlg",
+    "q": "Der erste Arbeitstag",
+    "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
+    "r": [
+     [
+      "Chefin",
+      "Willkommen in der Firma! Kennen Sie schon alle Kollegen?"
+     ],
+     [
+      "Du",
+      "[Nein, noch nicht alle.|Noch nicht alle.|Nein, noch nicht.]",
+      "Say not all of them yet."
+     ],
+     [
+      "Chefin",
+      "Kein Problem. Sie arbeiten in der Abteilung Verkauf, im zweiten Stock."
+     ],
+     [
+      "Du",
+      "[Wann habe ich Pause?|Wann ist die Pause?|Wann habe ich eine Pause?]",
+      "Ask when you have your break."
+     ],
+     [
+      "Chefin",
+      "Von zwölf bis halb eins."
+     ]
+    ]
    }
   ],
   "steps": [
@@ -52719,7 +53133,19 @@
      26,
      27,
      31,
-     36
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48
     ]
    }
   ],
@@ -53424,6 +53850,225 @@
       "x": "„Die Kosten zahlt die Krankenkasse.“ – Object first, subject after the verb (Wortstellung). In Austria you show your e-card (Germany: Gesundheitskarte)."
      }
     ]
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Ich",
+     "habe",
+     "seit",
+     "drei",
+     "Tagen",
+     "Halsschmerzen"
+    ],
+    "a": [
+     "Ich habe seit drei Tagen Halsschmerzen.",
+     "Seit drei Tagen habe ich Halsschmerzen."
+    ],
+    "de": "I have had a sore throat for three days."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Der",
+     "Zahnarzt",
+     "hat",
+     "heute",
+     "keinen",
+     "Termin",
+     "mehr",
+     "frei"
+    ],
+    "a": [
+     "Der Zahnarzt hat heute keinen Termin mehr frei.",
+     "Heute hat der Zahnarzt keinen Termin mehr frei."
+    ],
+    "de": "The dentist has no free appointment left today."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Bei",
+     "einem",
+     "Notfall",
+     "rufen",
+     "Sie",
+     "bitte",
+     "die",
+     "Rettung"
+    ],
+    "a": [
+     "Bei einem Notfall rufen Sie bitte die Rettung.",
+     "Bitte rufen Sie bei einem Notfall die Rettung.",
+     "Rufen Sie bei einem Notfall bitte die Rettung."
+    ],
+    "de": "In an emergency, please call the ambulance."
+   },
+   {
+    "t": "tr",
+    "dir": "de",
+    "q": "I have a cold.",
+    "a": [
+     "Ich habe eine Erkältung.",
+     "Ich bin erkältet."
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Nach der Operation muss sich mein Vater zwei Wochen erholen.",
+    "a": [
+     "After the operation my father has to recover for two weeks.",
+     "After the operation my father needs to recover for two weeks.",
+     "My father has to recover for two weeks after the operation.",
+     "After the surgery my father has to recover for two weeks."
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Die Krankenkasse zahlt die Untersuchung.",
+    "a": [
+     "The health insurance pays for the examination.",
+     "The health insurance covers the examination.",
+     "Health insurance pays for the examination.",
+     "The health insurance pays for the check-up.",
+     "The health insurance fund pays for the examination."
+    ]
+   },
+   {
+    "t": "sch",
+    "q": "You call a doctor's office. Say (2 sentences) what hurts and since when.",
+    "w": [
+     "Schmerzen",
+     "seit"
+    ],
+    "a": [
+     "Ich habe starke Rückenschmerzen. Die Schmerzen habe ich seit gestern."
+    ],
+    "h": "Ich habe …schmerzen; seit + day or time"
+   },
+   {
+    "t": "gap",
+    "q": "Ich bin allergisch gegen Katzen. Ich habe eine ___.",
+    "a": [
+     "Allergie",
+     "Katzenallergie"
+    ],
+    "h": "allergy"
+   },
+   {
+    "t": "gap",
+    "q": "Ich habe mich in den Finger geschnitten. Hast du ein ___?",
+    "a": [
+     "Pflaster"
+    ],
+    "h": "plaster, band-aid"
+   },
+   {
+    "t": "les",
+    "q": "Tipps gegen eine Erkältung",
+    "txt": [
+     "Sie haben Schnupfen und husten? Dann trinken Sie viel Tee und schlafen Sie genug.",
+     "Gehen Sie nicht zur Arbeit – so stecken Sie keine Kollegen an.",
+     "Haben Sie nach einer Woche noch Fieber oder starke Halsschmerzen? Dann gehen Sie zum Arzt oder zur Ärztin."
+    ],
+    "qs": [
+     {
+      "q": "Was soll man trinken?",
+      "o": [
+       "Kaffee",
+       "viel Tee",
+       "Saft"
+      ],
+      "a": 1,
+      "x": "„Dann trinken Sie viel Tee …“"
+     },
+     {
+      "q": "Wann soll man zum Arzt gehen?",
+      "o": [
+       "sofort am ersten Tag",
+       "nach einer Woche mit Fieber",
+       "nie"
+      ],
+      "a": 1,
+      "x": "„Haben Sie nach einer Woche noch Fieber …? Dann gehen Sie zum Arzt …“"
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Eva hat Zahnschmerzen",
+    "txt": [
+     "Eva hat seit Sonntag Zahnschmerzen. Am Montag ruft sie beim Zahnarzt an und bekommt gleich am Nachmittag einen Termin.",
+     "Der Zahnarzt macht eine Untersuchung und sagt: „Der Zahn ist nicht kaputt, aber Sie brauchen eine Füllung.“ Eva bekommt eine Spritze und spürt danach nichts mehr. Die Krankenkasse zahlt alles."
+    ],
+    "qs": [
+     {
+      "q": "Seit wann hat Eva Zahnschmerzen?",
+      "o": [
+       "seit Sonntag",
+       "seit Montag",
+       "seit einer Woche"
+      ],
+      "a": 0,
+      "x": "„Eva hat seit Sonntag Zahnschmerzen.“"
+     },
+     {
+      "q": "Was braucht Eva?",
+      "o": [
+       "einen neuen Zahn",
+       "eine Füllung",
+       "eine Operation"
+      ],
+      "a": 1,
+      "x": "„… Sie brauchen eine Füllung.“ – die Füllung = filling."
+     },
+     {
+      "q": "Wer zahlt?",
+      "o": [
+       "Eva",
+       "niemand",
+       "die Krankenkasse"
+      ],
+      "a": 2,
+      "x": "„Die Krankenkasse zahlt alles.“"
+     }
+    ]
+   },
+   {
+    "t": "dlg",
+    "q": "In der Apotheke",
+    "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
+    "r": [
+     [
+      "Apothekerin",
+      "Grüß Gott! Was kann ich für Sie tun?"
+     ],
+     [
+      "Du",
+      "[Ich habe Husten und Schnupfen.|Ich habe Schnupfen und Husten.|Ich habe eine Erkältung.|Ich bin erkältet.]",
+      "Say you have a cough and a cold."
+     ],
+     [
+      "Apothekerin",
+      "Haben Sie auch Fieber?"
+     ],
+     [
+      "Du",
+      "[Nein, kein Fieber.|Nein, ich habe kein Fieber.|Nein.]",
+      "Say no, no fever."
+     ],
+     [
+      "Apothekerin",
+      "Dann nehmen Sie diesen Tee und diese Tabletten. Gute Besserung!"
+     ],
+     [
+      "Du",
+      "[Danke schön!|Danke!|Vielen Dank!]",
+      "Say thank you."
+     ]
+    ]
    }
   ],
   "steps": [
@@ -53483,7 +54128,19 @@
      27,
      28,
      31,
-     34
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
     ]
    }
   ],
@@ -54272,6 +54929,239 @@
       "x": "„Am Ende bekommt Carla eine Bestätigung für den Antrag.“ The decision (der Bescheid) comes by post in about eight weeks."
      }
     ]
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Sie",
+     "müssen",
+     "das",
+     "Formular",
+     "hier",
+     "unterschreiben"
+    ],
+    "a": [
+     "Sie müssen das Formular hier unterschreiben.",
+     "Hier müssen Sie das Formular unterschreiben.",
+     "Das Formular müssen Sie hier unterschreiben."
+    ],
+    "de": "You have to sign the form here."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Mein",
+     "Reisepass",
+     "ist",
+     "nur",
+     "noch",
+     "einen",
+     "Monat",
+     "gültig"
+    ],
+    "a": [
+     "Mein Reisepass ist nur noch einen Monat gültig."
+    ],
+    "de": "My passport is only valid for one more month."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Die",
+     "Gebühr",
+     "für",
+     "den",
+     "neuen",
+     "Ausweis",
+     "beträgt",
+     "60",
+     "Euro"
+    ],
+    "a": [
+     "Die Gebühr für den neuen Ausweis beträgt 60 Euro."
+    ],
+    "de": "The fee for the new ID card is 60 euros."
+   },
+   {
+    "t": "tr",
+    "dir": "de",
+    "q": "Where can I register?",
+    "a": [
+     "Wo kann ich mich anmelden?"
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Die Frist für den Antrag endet am Freitag.",
+    "a": [
+     "The deadline for the application ends on Friday.",
+     "The deadline for the application is on Friday.",
+     "The deadline for the application is Friday.",
+     "The application deadline is Friday.",
+     "The application deadline ends on Friday."
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Bitte geben Sie eine Kopie von Ihrem Meldezettel ab.",
+    "a": [
+     "Please hand in a copy of your registration form.",
+     "Please submit a copy of your registration form.",
+     "Please hand in a copy of your proof of registration.",
+     "Please submit a copy of your proof of registration.",
+     "Please hand in a copy of your registration certificate."
+    ]
+   },
+   {
+    "t": "sch",
+    "q": "At an office: say in 2 sentences what you need (for example a new passport) and ask how high the fee is.",
+    "w": [
+     "Reisepass",
+     "Gebühr"
+    ],
+    "a": [
+     "Ich brauche einen neuen Reisepass. Wie hoch ist die Gebühr?"
+    ],
+    "h": "Ich brauche …; Wie hoch ist …?"
+   },
+   {
+    "t": "sch",
+    "q": "Write to the tax office (2 sentences): you have received a notice and you have a question about it.",
+    "w": [
+     "Bescheid",
+     "Frage"
+    ],
+    "a": [
+     "Sehr geehrte Damen und Herren, ich habe Ihren Bescheid bekommen. Ich habe noch eine Frage dazu."
+    ],
+    "h": "Sehr geehrte Damen und Herren, …"
+   },
+   {
+    "t": "gap",
+    "q": "Für das Konto brauche ich einen ___ mit Foto.",
+    "a": [
+     "Ausweis",
+     "Reisepass"
+    ],
+    "h": "ID card"
+   },
+   {
+    "t": "les",
+    "q": "Online einen Termin buchen",
+    "txt": [
+     "Sie brauchen einen neuen Reisepass? Buchen Sie online einen Termin.",
+     "Bringen Sie zum Termin Ihren alten Pass und ein aktuelles Foto mit. Die Gebühr zahlen Sie gleich am Schalter, bar oder mit Karte.",
+     "Den neuen Pass bekommen Sie nach etwa einer Woche mit der Post."
+    ],
+    "qs": [
+     {
+      "q": "Was muss man mitbringen?",
+      "o": [
+       "nur ein Foto",
+       "den alten Pass und ein Foto",
+       "den Meldezettel"
+      ],
+      "a": 1,
+      "x": "„Bringen Sie … Ihren alten Pass und ein aktuelles Foto mit.“"
+     },
+     {
+      "q": "Wie bekommt man den neuen Pass?",
+      "o": [
+       "mit der Post",
+       "am Schalter",
+       "online"
+      ],
+      "a": 0,
+      "x": "„Den neuen Pass bekommen Sie … mit der Post.“"
+     },
+     {
+      "q": "Wann zahlt man die Gebühr?",
+      "o": [
+       "nach einer Woche",
+       "beim Termin am Schalter",
+       "online vor dem Termin"
+      ],
+      "a": 1,
+      "x": "„Die Gebühr zahlen Sie gleich am Schalter …“"
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Mehmet und die Staatsbürgerschaft",
+    "txt": [
+     "Mehmet lebt seit zwölf Jahren in Graz. Jetzt möchte er die österreichische Staatsbürgerschaft beantragen.",
+     "Er braucht viele Dokumente: seine Geburtsurkunde, den Reisepass, Bestätigungen von seinem Arbeitgeber und einen Deutschtest. Der Antrag kostet auch Gebühren.",
+     "Mehmet sagt: „Das ist viel Arbeit, aber ich will hier wählen können.“"
+    ],
+    "qs": [
+     {
+      "q": "Wie lange lebt Mehmet schon in Graz?",
+      "o": [
+       "seit zwei Jahren",
+       "seit zwölf Jahren",
+       "seit zwanzig Jahren"
+      ],
+      "a": 1,
+      "x": "„Mehmet lebt seit zwölf Jahren in Graz.“"
+     },
+     {
+      "q": "Was will Mehmet beantragen?",
+      "o": [
+       "einen Reisepass",
+       "ein Visum",
+       "die Staatsbürgerschaft"
+      ],
+      "a": 2,
+      "x": "„… möchte er die österreichische Staatsbürgerschaft beantragen.“"
+     },
+     {
+      "q": "Warum macht er das?",
+      "o": [
+       "Er will wählen können.",
+       "Er braucht ein Konto.",
+       "Er will umziehen."
+      ],
+      "a": 0,
+      "x": "„… ich will hier wählen können.“ – wählen = to vote."
+     }
+    ]
+   },
+   {
+    "t": "dlg",
+    "q": "Am Telefon mit dem Finanzamt",
+    "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
+    "r": [
+     [
+      "Finanzamt",
+      "Finanzamt Linz, Grüß Gott."
+     ],
+     [
+      "Du",
+      "[Grüß Gott, ich habe eine Frage zu meinem Bescheid.|Guten Tag, ich habe eine Frage zu meinem Bescheid.|Ich habe eine Frage zu meinem Bescheid.]",
+      "Greet them and say you have a question about your notice."
+     ],
+     [
+      "Finanzamt",
+      "Gerne. Worum geht es?"
+     ],
+     [
+      "Du",
+      "[Bis wann muss ich die Steuer zahlen?|Bis wann muss ich zahlen?|Wann ist die Frist?]",
+      "Ask by when you have to pay the tax."
+     ],
+     [
+      "Finanzamt",
+      "Die Frist ist der 15. Mai."
+     ],
+     [
+      "Du",
+      "[Vielen Dank!|Danke schön!|Danke!]",
+      "Say thank you."
+     ]
+    ]
    }
   ],
   "steps": [
@@ -54331,7 +55221,19 @@
      27,
      30,
      32,
-     38
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
     ]
    }
   ],
@@ -55173,6 +56075,216 @@
       "x": "„Das nächste Mal kochen wir bei mir!“ – bei mir = at my place."
      }
     ]
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Am",
+     "Markt",
+     "kaufe",
+     "ich",
+     "frisches",
+     "Obst",
+     "und",
+     "Gemüse"
+    ],
+    "a": [
+     "Am Markt kaufe ich frisches Obst und Gemüse.",
+     "Ich kaufe am Markt frisches Obst und Gemüse.",
+     "Frisches Obst und Gemüse kaufe ich am Markt."
+    ],
+    "de": "At the market I buy fresh fruit and vegetables."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Zur",
+     "Vorspeise",
+     "nehme",
+     "ich",
+     "eine",
+     "Suppe"
+    ],
+    "a": [
+     "Zur Vorspeise nehme ich eine Suppe.",
+     "Ich nehme zur Vorspeise eine Suppe."
+    ],
+    "de": "For the starter I'll have a soup."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Das",
+     "Hendl",
+     "ist",
+     "heute",
+     "im",
+     "Sonderangebot"
+    ],
+    "a": [
+     "Das Hendl ist heute im Sonderangebot.",
+     "Heute ist das Hendl im Sonderangebot."
+    ],
+    "de": "The chicken is on special offer today."
+   },
+   {
+    "t": "tr",
+    "dir": "de",
+    "q": "Can I pay by card?",
+    "a": [
+     "Kann ich mit Karte zahlen?",
+     "Kann ich mit Karte bezahlen?",
+     "Kann ich mit der Karte zahlen?",
+     "Kann ich mit der Karte bezahlen?"
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Die Marillen sind heute besonders billig.",
+    "a": [
+     "The apricots are especially cheap today.",
+     "The apricots are particularly cheap today.",
+     "Today the apricots are especially cheap.",
+     "The apricots are very cheap today."
+    ]
+   },
+   {
+    "t": "sch",
+    "q": "You are in a restaurant. Order a main course and a drink (2 sentences).",
+    "w": [
+     "Hauptspeise"
+    ],
+    "a": [
+     "Zur Hauptspeise nehme ich das Schnitzel. Dazu hätte ich gern einen Apfelsaft."
+    ],
+    "h": "Ich nehme …; Ich hätte gern …"
+   },
+   {
+    "t": "sch",
+    "q": "Write a message to your flatmate (2 sentences): what should they buy at the supermarket?",
+    "w": [
+     "Butter",
+     "Gemüse"
+    ],
+    "a": [
+     "Kannst du bitte Butter und Gemüse kaufen? Die Karotten sind heute im Sonderangebot."
+    ],
+    "h": "Kannst du bitte … kaufen?"
+   },
+   {
+    "t": "gap",
+    "q": "Zum Kaffee gibt es Apfelstrudel mit ___.",
+    "a": [
+     "Schlagobers",
+     "Obers"
+    ],
+    "h": "whipped cream (Germany: Schlagsahne)"
+   },
+   {
+    "t": "les",
+    "q": "Ein Rezept: Marillenknödel",
+    "txt": [
+     "Für vier Personen brauchen Sie 500 g Topfen, zwei Eier, 150 g Mehl, Butter, Brösel und zwölf frische Marillen.",
+     "Machen Sie aus Topfen, Eiern und Mehl einen Teig. Legen Sie jede Marille in ein Stück Teig und kochen Sie die Knödel zehn Minuten in Wasser.",
+     "Zum Schluss rollen Sie die Knödel in Butter und Bröseln."
+    ],
+    "qs": [
+     {
+      "q": "Wie viele Marillen braucht man?",
+      "o": [
+       "vier",
+       "zwölf",
+       "fünfzehn"
+      ],
+      "a": 1,
+      "x": "„… und zwölf frische Marillen.“"
+     },
+     {
+      "q": "Wie lange kocht man die Knödel?",
+      "o": [
+       "zehn Minuten",
+       "eine Stunde",
+       "zwei Minuten"
+      ],
+      "a": 0,
+      "x": "„… kochen Sie die Knödel zehn Minuten in Wasser.“"
+     },
+     {
+      "q": "Was macht man zum Schluss?",
+      "o": [
+       "Man kocht die Marillen.",
+       "Man rollt die Knödel in Butter und Bröseln.",
+       "Man kauft Topfen."
+      ],
+      "a": 1,
+      "x": "„Zum Schluss rollen Sie die Knödel in Butter und Bröseln.“ – der Topfen (Austria) = der Quark (Germany)."
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Frühstück im Kaffeehaus",
+    "txt": [
+     "Am Sonntag frühstücken Paula und ihr Bruder im Kaffeehaus. Paula bestellt eine Melange und eine Semmel mit Butter und Marmelade.",
+     "Ihr Bruder nimmt ein großes Frühstück mit Ei, Schinken und frischem Obst. Die Rechnung macht 24 Euro. Paula zahlt und gibt dem Kellner zwei Euro Trinkgeld."
+    ],
+    "qs": [
+     {
+      "q": "Was trinkt Paula?",
+      "o": [
+       "einen Tee",
+       "eine Melange",
+       "einen Saft"
+      ],
+      "a": 1,
+      "x": "„Paula bestellt eine Melange …“ – die Melange = a Viennese coffee with milk foam."
+     },
+     {
+      "q": "Wie viel Trinkgeld gibt Paula?",
+      "o": [
+       "zwei Euro",
+       "vier Euro",
+       "nichts"
+      ],
+      "a": 0,
+      "x": "„… gibt dem Kellner zwei Euro Trinkgeld.“"
+     }
+    ]
+   },
+   {
+    "t": "dlg",
+    "q": "Beim Bäcker",
+    "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
+    "r": [
+     [
+      "Verkäuferin",
+      "Grüß Gott, was darf's sein?"
+     ],
+     [
+      "Du",
+      "[Vier Semmeln, bitte.|Ich hätte gern vier Semmeln.|Vier Semmeln bitte.]",
+      "Ask for four bread rolls."
+     ],
+     [
+      "Verkäuferin",
+      "Sonst noch etwas?"
+     ],
+     [
+      "Du",
+      "[Ist der Apfelstrudel frisch?|Ist der Strudel frisch?]",
+      "Ask whether the apple strudel is fresh."
+     ],
+     [
+      "Verkäuferin",
+      "Ja, ganz frisch, von heute in der Früh."
+     ],
+     [
+      "Du",
+      "[Dann nehme ich ein Stück.|Dann ein Stück, bitte.|Gut, dann nehme ich ein Stück.]",
+      "Say then you will take a piece."
+     ]
+    ]
    }
   ],
   "steps": [
@@ -55233,7 +56345,18 @@
      27,
      33,
      34,
-     41
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52
     ]
    }
   ],
@@ -56142,6 +57265,211 @@
       "x": "„Heuer machen wir sicher noch eine Radtour!“ – heuer (Austria; Germany: dieses Jahr) = this year."
      }
     ]
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Am",
+     "Wochenende",
+     "fahren",
+     "wir",
+     "mit",
+     "dem",
+     "Zug",
+     "nach",
+     "Salzburg"
+    ],
+    "a": [
+     "Am Wochenende fahren wir mit dem Zug nach Salzburg.",
+     "Wir fahren am Wochenende mit dem Zug nach Salzburg."
+    ],
+    "de": "At the weekend we are going to Salzburg by train."
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Hast",
+     "du",
+     "schon",
+     "die",
+     "Vignette",
+     "für",
+     "heuer",
+     "gekauft"
+    ],
+    "a": [
+     "Hast du schon die Vignette für heuer gekauft?",
+     "Hast du die Vignette für heuer schon gekauft?"
+    ],
+    "de": "Have you already bought the motorway sticker for this year?"
+   },
+   {
+    "t": "ord",
+    "w": [
+     "Ich",
+     "trainiere",
+     "zweimal",
+     "pro",
+     "Woche",
+     "im",
+     "Verein"
+    ],
+    "a": [
+     "Ich trainiere zweimal pro Woche im Verein.",
+     "Zweimal pro Woche trainiere ich im Verein.",
+     "Im Verein trainiere ich zweimal pro Woche."
+    ],
+    "de": "I train twice a week at the club."
+   },
+   {
+    "t": "tr",
+    "dir": "de",
+    "q": "We are going to the cinema tonight.",
+    "a": [
+     "Wir gehen heute Abend ins Kino.",
+     "Heute Abend gehen wir ins Kino."
+    ]
+   },
+   {
+    "t": "tr",
+    "dir": "fi",
+    "q": "Auf der Autobahn gibt es heute einen langen Stau.",
+    "a": [
+     "There is a long traffic jam on the motorway today.",
+     "Today there is a long traffic jam on the motorway.",
+     "There's a long traffic jam on the motorway today.",
+     "There is a long traffic jam on the highway today."
+    ]
+   },
+   {
+    "t": "sch",
+    "q": "Invite a friend (2 sentences) to a concert or an exhibition: what and when.",
+    "w": [
+     "Ticket"
+    ],
+    "a": [
+     "Hast du am Samstag Zeit? Ich habe zwei Tickets für ein Konzert."
+    ],
+    "h": "Hast du … Zeit?; Ich habe zwei Tickets für …"
+   },
+   {
+    "t": "gap",
+    "q": "Ohne ___ darf man nicht Auto fahren.",
+    "a": [
+     "Führerschein"
+    ],
+    "h": "driving licence"
+   },
+   {
+    "t": "les",
+    "q": "Die Festspiele in Bregenz",
+    "txt": [
+     "Jedes Jahr im Sommer gibt es in Bregenz die Festspiele. Die Bühne steht direkt im Bodensee.",
+     "Sophie und ihr Freund haben schon im Februar zwei Tickets gekauft. Am Abend fahren sie mit dem Zug nach Bregenz. Die Vorstellung beginnt um 21 Uhr und dauert fast drei Stunden.",
+     "Danach fährt kein Zug mehr nach Hause – deshalb schlafen sie in einem kleinen Hotel."
+    ],
+    "qs": [
+     {
+      "q": "Wo steht die Bühne?",
+      "o": [
+       "im Bodensee",
+       "in einem Theater",
+       "neben dem Hotel"
+      ],
+      "a": 0,
+      "x": "„Die Bühne steht direkt im Bodensee.“"
+     },
+     {
+      "q": "Wann haben sie die Tickets gekauft?",
+      "o": [
+       "im Sommer",
+       "im Februar",
+       "am Abend"
+      ],
+      "a": 1,
+      "x": "„… haben schon im Februar zwei Tickets gekauft.“"
+     },
+     {
+      "q": "Warum schlafen sie im Hotel?",
+      "o": [
+       "Das Hotel ist billig.",
+       "Nach der Vorstellung fährt kein Zug mehr.",
+       "Sie wollen im See schwimmen."
+      ],
+      "a": 1,
+      "x": "„Danach fährt kein Zug mehr nach Hause – deshalb …“"
+     }
+    ]
+   },
+   {
+    "t": "les",
+    "q": "Ein Plakat vom Laufverein",
+    "txt": [
+     "Laufverein Donau: Neue Mitglieder willkommen!",
+     "Wir trainieren jeden Dienstag und Donnerstag um 18:30 Uhr im Prater. Für Anfängerinnen und Anfänger gibt es eine eigene Gruppe.",
+     "Im Sommer gehen wir auch zusammen schwimmen. Der Beitrag kostet 60 Euro pro Jahr."
+    ],
+    "qs": [
+     {
+      "q": "Wann trainiert der Verein?",
+      "o": [
+       "jeden Tag",
+       "dienstags und donnerstags",
+       "nur am Wochenende"
+      ],
+      "a": 1,
+      "x": "„Wir trainieren jeden Dienstag und Donnerstag …“"
+     },
+     {
+      "q": "Was macht der Verein im Sommer?",
+      "o": [
+       "Er geht zusammen schwimmen.",
+       "Er macht eine Reise.",
+       "Er trainiert nicht."
+      ],
+      "a": 0,
+      "x": "„Im Sommer gehen wir auch zusammen schwimmen.“"
+     },
+     {
+      "q": "Wie viel kostet der Verein?",
+      "o": [
+       "60 Euro pro Monat",
+       "nichts",
+       "60 Euro pro Jahr"
+      ],
+      "a": 2,
+      "x": "„Der Beitrag kostet 60 Euro pro Jahr.“"
+     }
+    ]
+   },
+   {
+    "t": "dlg",
+    "q": "An der Tankstelle",
+    "h": "Deine Zeilen auf Deutsch schreiben – kurze Antworten reichen",
+    "r": [
+     [
+      "Kassierin",
+      "Grüß Gott! Welche Zapfsäule?"
+     ],
+     [
+      "Du",
+      "[Nummer drei.|Die Nummer drei, bitte.|Drei, bitte.]",
+      "Say pump number three."
+     ],
+     [
+      "Kassierin",
+      "Das macht 62 Euro. Brauchen Sie auch eine Vignette?"
+     ],
+     [
+      "Du",
+      "[Ja, eine Vignette für heuer, bitte.|Ja, bitte, eine Vignette für heuer.|Ja, eine Vignette, bitte.]",
+      "Say yes, a motorway sticker for this year, please."
+     ],
+     [
+      "Kassierin",
+      "Bitte schön. Gute Fahrt!"
+     ]
+    ]
    }
   ],
   "steps": [
@@ -56203,7 +57531,17 @@
      32,
      43,
      38,
-     44
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54
     ]
    }
   ],
