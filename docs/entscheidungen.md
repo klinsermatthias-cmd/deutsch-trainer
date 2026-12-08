@@ -149,3 +149,7 @@
 ## 8.12.2026 – Gesamtprüfung: Bericht M nach main (E-1207-71)
 - `docs/pruefungen/2026-12-gesamtpruefung/M-inhalte-dt.md` von `pruefung/2026-12` übernommen, keine App-Änderung.
 - Gesamtliste mit Umsetzungsprotokoll: Opi-Repo `docs/pruefungen/2026-12-gesamtpruefung/ergebnis.md`.
+
+## 8.12.2026 – B1-Wortliste ins private Repo (D-1207-9)
+- `docs/b1-woerter-fehlend.txt` (Auszug der Goethe/ÖSD-B1-Liste, urheberrechtlich geschützt) aus dem öffentlichen Repo entfernt; liegt jetzt im privaten Repo `lernprotokoll-privat` unter `deutsch-trainer/b1-woerter-fehlend.txt`.
+- Git-Verlauf bleibt unverändert (Matthias). Verweis in `ablauf-thema.md:7` angepasst; Archiv und Prüfbericht bleiben als Verlauf.
