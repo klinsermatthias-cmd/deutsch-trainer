@@ -145,3 +145,7 @@
 ## 7.12.2026 – D-1207-2: neue Textsorten je Kapitel
 - Je Grammatik-Thema eine neue `les`- oder `dlg`-Übung hinten angehängt (25 Übungen, d01–d16), damit jedes Kapitel Lese- und Dialogübungen hat (Audit des Hauptchats).
 - Neue Wörter im Wörterbuch: „Hülle“, „Gästeliste“ (`GLOSS_EXTRA`). Nur angehängt, keine Indizes geändert.
+
+## 8.12.2026 – Gesamtprüfung: Bericht M nach main (E-1207-71)
+- `docs/pruefungen/2026-12-gesamtpruefung/M-inhalte-dt.md` von `pruefung/2026-12` übernommen, keine App-Änderung.
+- Gesamtliste mit Umsetzungsprotokoll: Opi-Repo `docs/pruefungen/2026-12-gesamtpruefung/ergebnis.md`.
